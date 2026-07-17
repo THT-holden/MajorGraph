@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>未来之城 · MajorGraph</title>
+<link rel="stylesheet" href="../shared/style.css" />
+<style>
+.showcase-hero{min-height:68vh;display:grid;align-items:center;background:
+  radial-gradient(circle at 72% 35%,rgba(99,199,217,.18),transparent 30%),
+  radial-gradient(circle at 28% 70%,rgba(216,170,91,.14),transparent 35%)}
+.showcase-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.city-window{min-height:360px;position:relative;overflow:hidden;background:
+  linear-gradient(180deg,rgba(8,19,27,.2),rgba(5,9,13,.96)),
+  radial-gradient(circle at 50% 65%,#276373 0 2%,transparent 34%)}
+.city-window:before{content:"";position:absolute;inset:20% 8% 0;background:
+  repeating-linear-gradient(90deg,transparent 0 8%,rgba(99,199,217,.16) 8% 9%),
+  repeating-linear-gradient(0deg,transparent 0 14%,rgba(216,170,91,.12) 14% 15%);
+  clip-path:polygon(0 100%,0 58%,10% 58%,10% 35%,20% 35%,20% 70%,31% 70%,31% 20%,43% 20%,43% 56%,56% 56%,56% 8%,69% 8%,69% 65%,82% 65%,82% 42%,92% 42%,92% 72%,100% 72%,100% 100%)}
+.city-copy{position:absolute;left:24px;right:24px;bottom:24px;z-index:1}
+.entry-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.entry-grid .card{min-height:120px}
+@media(max-width:860px){.showcase-grid,.entry-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.showcase-grid,.entry-grid{grid-template-columns:1fr}.showcase-hero{min-height:auto}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="../index.html">MajorGraph <b>专业星图</b></a>
+  <nav class="nav">
+    <a href="../index.html">首页</a>
+    <a href="../assessment/index.html">测评</a>
+    <a href="../kg/index.html">知识星球</a>
+    <a href="index.html" class="active">未来之城</a>
+  </nav>
+</div></div>
+
+<header class="showcase-hero">
+  <div class="wrap showcase-grid">
+    <div>
+      <div class="kicker">Future City · Playable</div>
+      <h1>未来之城</h1>
+      <p class="lead">一座会回应选择的实验城：观察、取舍、看见后果——用可玩的方式重新靠近专业兴趣。</p>
+      <div class="actions">
+        <a class="btn" href="city/game/index.html">试玩第一卷 · 入城</a>
+        <a class="btn ghost" href="city/index.html">打开城市档案馆</a>
+      </div>
+    </div>
+    <div class="card city-window" aria-label="未来城市概念画面">
+      <div class="city-copy"><div class="kicker">A city shaped by choices</div><h2>城市不是背景，是反馈系统</h2></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="showcase">
+  <section class="sec">
+    <div class="section-head">
+      <div><div class="kicker">Why play</div><h2>这城想告诉你什么</h2></div>
+    </div>
+    <div class="grid c3">
+      <div class="card"><div class="num">设定</div><p class="muted">末日边缘的实验城。专业不是标签，而是看待问题与作出取舍的方式。</p></div>
+      <div class="card"><div class="num">意义</div><p class="muted">在安全、公平与效率之间做决定，比只听“这个专业好”更接近真实体验。</p></div>
+      <div class="card"><div class="num">兴趣</div><p class="muted">如果玩完还想再改一次选择，说明兴趣正在被你自己找回来。</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="section-head">
+      <div><div class="kicker">Entries</div><h2>从这里进</h2></div>
+    </div>
+    <div class="entry-grid">
+      <a class="card" href="city/game/index.html" style="text-decoration:none;color:inherit">
+        <b style="color:var(--gold)">剧情游戏</b>
+        <p class="muted">第一卷《入城》：能力选择、街区探索与结局。</p>
+      </a>
+      <a class="card" href="city/index.html" style="text-decoration:none;color:inherit">
+        <b style="color:var(--gold)">城市档案馆</b>
+        <p class="muted">地图、人物、纪念物、薪火卡，随手翻。</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>和专业星图怎么串</h2>
+    <div class="grid c3">
+      <div class="card"><div class="num">测评</div><p class="muted">先了解兴趣与偏好，留下一封结果信。</p></div>
+      <div class="card"><div class="num">知识星球</div><p class="muted">再认识专家、看作品，并可进入对话。</p></div>
+      <div class="card"><div class="num">未来之城</div><p class="muted">最后在可玩的城市情境里练习专业判断。</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer wrap">未来之城 · 先玩起来，再认真选</footer>
+</body>
+</html>

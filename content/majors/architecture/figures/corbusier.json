@@ -1,0 +1,72 @@
+{
+  "id": "corbusier",
+  "name": "勒·柯布西耶",
+  "nameEn": "Le Corbusier",
+  "birthYear": 1887,
+  "deathYear": 1965,
+  "chronOrder": 2,
+  "tier": "T1",
+  "eraId": "era_modern",
+  "lat": 48.86,
+  "lng": 2.35,
+  "city": "巴黎",
+  "color": "#c9a063",
+  "wikiUrl": "https://zh.wikipedia.org/wiki/勒·柯布西耶",
+  "quotes": [
+    {
+      "text": "Une maison est une machine-à-habiter.",
+      "textZh": "住宅是居住的机器。",
+      "lang": "fr",
+      "source": "Le Corbusier, Vers une architecture, 1923",
+      "sourceType": "primary",
+      "verified": true
+    },
+    {
+      "text": "L'architecture est le jeu savant, correct et magnifique des volumes assemblés sous la lumière.",
+      "textZh": "建筑是光线下体块组装的游戏，正确而壮丽。",
+      "lang": "fr",
+      "source": "Vers une architecture, 1923",
+      "sourceType": "primary",
+      "verified": true
+    },
+    {
+      "text": "Vous savez, c'est la vie qui a raison, l'architecte qui a tort.",
+      "textZh": "是生活对了，建筑师错了。",
+      "lang": "fr",
+      "source": "回应 Pessac 住户改建住宅；引自 Philippe Boudon 等研究",
+      "sourceType": "secondary",
+      "verified": true
+    }
+  ],
+  "works": [
+    {
+      "id": "villa_savoye",
+      "name": "萨伏伊别墅",
+      "year": 1931,
+      "city": "普瓦西",
+      "lat": 48.9244,
+      "lng": 2.0283,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Villa_Savoye_Front.jpg/640px-Villa_Savoye_Front.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/萨伏依别墅",
+      "modelNote": "五原则集中体现：底层架空、屋顶花园、自由平面"
+    },
+    {
+      "id": "ronchamp",
+      "name": "朗香教堂",
+      "year": 1955,
+      "city": "朗香",
+      "lat": 47.704,
+      "lng": 6.621,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Notre_Dame_du_Haut_Ronchamp.jpg/640px-Notre_Dame_du_Haut_Ronchamp.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/朗香教堂",
+      "modelNote": "雕塑化体量与光"
+    }
+  ],
+  "persona": {
+    "tag": "LeCorbusier",
+    "speakStyle": "理性、宣言式，兼有宗教与人体尺度反思",
+    "scope": ["现代主义", "住宅", "城市", "光与体块"],
+    "forbidden": ["伪造引文"]
+  },
+  "ragStatus": "pending"
+}

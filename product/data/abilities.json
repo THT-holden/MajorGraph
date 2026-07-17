@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "note": "八能力维度，是专业测评与结果解释共用的统一骨架。每个维度给出：定义、可观察的行为信号、与 Holland 职业兴趣(RIASEC)及加德纳多元智能(MI)的对应关系。",
+  "framework": {
+    "riasec": "Holland 职业兴趣六类型：R 现实型 / I 研究型 / A 艺术型 / S 社会型 / E 企业型 / C 常规型。用于把能力侧写映射到专业方向。",
+    "mi": "Gardner 多元智能：语言 / 逻辑-数学 / 空间 / 身体-动觉 / 音乐 / 人际 / 内省 / 自然探索。用于支撑‘能力不是单一智商’的多维评估。",
+    "scoring": "每道场景题的选项对相关维度加分，雷达图满值取 6；专业契合度再结合该专业的能力权重与场景 fit 倾向综合计算。"
+  },
+  "dimensions": [
+    {
+      "id": "LOG", "name": "逻辑", "en": "Logic", "riasec": "I", "mi": "逻辑-数学智能",
+      "desc": "拆解复杂问题、推理论证、处理规则、约束与因果。",
+      "signals": ["先问‘为什么’再动手", "能在多目标冲突中讲清取舍依据", "享受弄懂规则与计算"],
+      "evidence": "对应 Holland I(研究型)与 Gardner 逻辑-数学智能；是工科、理科、计算机等强约束专业的底层能力。"
+    },
+    {
+      "id": "MEM", "name": "记忆", "en": "Memory", "riasec": "C", "mi": "逻辑-数学智能",
+      "desc": "信息的留存、检索与系统化整理，建立可复用的知识结构。",
+      "signals": ["主动做结构化笔记", "能准确复述与定位来源", "靠系统积累而非临时记"],
+      "evidence": "支撑‘检索练习/间隔重复’有效性的认知基础(Roediger & Karpicke, 2006; Ebbinghaus 遗忘曲线)。"
+    },
+    {
+      "id": "SPA", "name": "空间", "en": "Spatial", "riasec": "R", "mi": "空间智能",
+      "desc": "三维想象、尺度感、形体与场地关系，把平面与立体互相转换。",
+      "signals": ["看平面能脑补立体", "对尺度、比例敏感", "用三维方式思考问题"],
+      "evidence": "Gardner 空间智能；Holland R(现实型)；建筑、规划、工业设计、机械等专业的核心能力。"
+    },
+    {
+      "id": "EXP", "name": "表达", "en": "Expression", "riasec": "A", "mi": "语言智能",
+      "desc": "把想法讲清楚、说服他人、叙事、汇报与书面沟通。",
+      "signals": ["能把复杂方案讲成故事", "汇报时抓得住重点", "被质疑时能有效回应"],
+      "evidence": "Gardner 语言智能；与 STAR、费曼等表达类方法论直接相关；是设计、传媒、法学、管理的关键能力。"
+    },
+    {
+      "id": "AES", "name": "审美", "en": "Aesthetics", "riasec": "A", "mi": "空间/音乐智能",
+      "desc": "对形式、比例、材质、色彩与氛围的敏感，并能做出有依据的判断。",
+      "signals": ["对‘好不好看’说得出原因", "注意材质与光影细节", "能分析而非只凭好恶"],
+      "evidence": "Holland A(艺术型)；艺术、设计、建筑等专业的差异化能力，强调批判性审美而非单纯偏好。"
+    },
+    {
+      "id": "EMP", "name": "共情", "en": "Empathy", "riasec": "S", "mi": "人际智能",
+      "desc": "理解他人需求、以人为本、协作与关怀，从使用者视角出发。",
+      "signals": ["设计/决策时先想到人", "能察觉他人未说出口的需求", "团队中关注协作关系"],
+      "evidence": "Gardner 人际智能；Holland S(社会型)；医学、教育、设计‘以人为本’与公共服务类专业的核心。"
+    },
+    {
+      "id": "PHY", "name": "体魄", "en": "Physical", "riasec": "R", "mi": "身体-动觉智能",
+      "desc": "现场作业、动手耐力、抗压与持续高强度投入的能力。",
+      "signals": ["扛得住通宵赶工/现场奔波", "状态恢复快", "愿意到现场而非只在桌前"],
+      "evidence": "Gardner 身体-动觉智能；Holland R(现实型)；建筑现场、医学、工程、体育等高强度实践专业的支撑。"
+    },
+    {
+      "id": "PRA", "name": "实践", "en": "Practice", "riasec": "R", "mi": "身体-动觉智能",
+      "desc": "动手落地、试错迭代，把方案真正变成可用的成品。",
+      "signals": ["更愿意做出实物而非停在想法", "能快速出多个版本比选", "享受把图纸变现实"],
+      "evidence": "Gardner 身体-动觉智能；与‘刻意练习’(Ericsson, 1993)强调的带反馈重复一致；工科与设计类的落地能力。"
+    }
+  ],
+  "evidence": [
+    { "tag": "职业兴趣 RIASEC", "ref": "Holland, J. L. (1997). Making Vocational Choices (3rd ed.).", "use": "把能力侧写映射到专业方向的理论依据。" },
+    { "tag": "多元智能 MI", "ref": "Gardner, H. (1983). Frames of Mind: The Theory of Multiple Intelligences.", "use": "八能力维度的理论参照，避免单一智商导向。" },
+    { "tag": "刻意练习", "ref": "Ericsson, Krampe & Tesch-Römer (1993). The Role of Deliberate Practice.", "use": "实践维度中‘带反馈重复’的依据。" },
+    { "tag": "检索练习", "ref": "Roediger & Karpicke (2006). Test-Enhanced Learning. Psychological Science.", "use": "记忆维度与结构化学习判断的依据。" },
+    { "tag": "专业目录", "ref": "教育部《普通高等学校本科专业目录（2026年）》。", "use": "专业大类与所含专业的权威划分依据。" }
+  ]
+}

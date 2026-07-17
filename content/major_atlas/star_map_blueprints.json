@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "purpose": "把国家专业目录转译为 MajorGraph 的多专业星图搭建规则。",
+  "sourceAtlas": "content/major_atlas/national_undergraduate_atlas.json",
+  "globalModel": {
+    "universe": "13 个国家门类",
+    "constellation": "门类下的专业类",
+    "route": "具体专业的专家线路图",
+    "figureNode": "专家、学者、工程师、艺术家或关键实践者",
+    "edgeTypes": ["chron_next", "influenced_by", "teacher_of", "method_transfer", "china_bridge", "application_bridge"],
+    "rightTopAgent": {
+      "entry": "我想与谁对话",
+      "optionsFrom": "当前专业 figures/*.json",
+      "answerRules": ["只依据已入库来源", "引用必须带 citations 或 source", "没有资料时明确说缺口", "不得替学生做志愿决定"]
+    }
+  },
+  "routeTemplate": {
+    "minimumFigures": 6,
+    "recommendedFigures": 8,
+    "requiredRoles": [
+      "源流奠基者",
+      "核心方法创建者",
+      "范式转折者",
+      "中国桥接者",
+      "当代应用者",
+      "面向未来的交叉人物"
+    ],
+    "requiredPerFigure": [
+      "1 个代表作品、成果或地标",
+      "2 条带 source 的原话或可核验表述",
+      "人物经纬度或主要活动地",
+      "persona.speakStyle",
+      "与上一位或关键人物的关系边"
+    ]
+  },
+  "buildOrder": [
+    {
+      "phase": "A",
+      "name": "国家目录星图",
+      "output": "门类和专业类导航，先不承诺人物对话",
+      "status": "done_in_content_atlas"
+    },
+    {
+      "phase": "B",
+      "name": "第二批专业样板",
+      "output": "计算机类、经济学类、临床医学类各 6-8 人候选线路",
+      "status": "seeded_needs_source_verification"
+    },
+    {
+      "phase": "C",
+      "name": "专家 Agent",
+      "output": "每个专业右上角 Agent 选择器，按人物 persona 和 RAG 文献回答",
+      "status": "requires_product_task"
+    }
+  ],
+  "majorClassHeuristics": [
+    {
+      "majorClass": "计算机类",
+      "whyNow": "工学中最适合演示算法、系统、网络、AI 的技术谱系",
+      "routeAxis": "计算思想 -> 体系结构 -> 软件工程 -> 互联网 -> 人工智能"
+    },
+    {
+      "majorClass": "经济学类",
+      "whyNow": "适合高中生理解市场、政策、金融与公共选择",
+      "routeAxis": "古典经济学 -> 边际革命 -> 宏观经济 -> 制度与发展 -> 行为和数据"
+    },
+    {
+      "majorClass": "临床医学类",
+      "whyNow": "强需求且专业边界清晰，适合展示科学、诊疗与伦理",
+      "routeAxis": "医学传统 -> 解剖和实验 -> 病原学 -> 临床教育 -> 循证医学"
+    },
+    {
+      "majorClass": "建筑类",
+      "whyNow": "已有可运行样板",
+      "routeAxis": "现代主义 -> 中国建筑史 -> 后现代批判 -> 人本城市 -> 当代实践"
+    }
+  ]
+}

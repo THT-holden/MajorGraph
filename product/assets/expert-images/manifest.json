@@ -1,0 +1,101 @@
+{
+  "architecture": {
+    "密斯·凡德罗": "/product/assets/expert-images/architecture-0-密斯_凡德罗-portrait.jpg",
+    "勒·柯布西耶": "/product/assets/expert-images/architecture-1-勒_柯布西耶-portrait.jpg",
+    "梁思成": "/product/assets/expert-images/architecture-2-梁思成-portrait.jpg",
+    "贝聿铭": "/product/assets/expert-images/architecture-3-贝聿铭-portrait.jpg",
+    "文丘里": "/product/assets/expert-images/architecture-4-文丘里-portrait.jpg",
+    "弗兰姆普敦": "/product/assets/expert-images/architecture-5-弗兰姆普敦-portrait.jpg",
+    "扬·盖尔": "/product/assets/expert-images/architecture-6-扬_盖尔-portrait.jpg",
+    "安藤忠雄": "/product/assets/expert-images/architecture-7-安藤忠雄-portrait.jpg",
+    "扎哈·哈迪德": "/product/assets/expert-images/architecture-8-扎哈_哈迪德-portrait.jpg"
+  },
+  "computer_science": {
+    "艾伦·图灵": "/product/assets/expert-images/computer_science-0-艾伦_图灵-portrait.jpg",
+    "冯·诺依曼": "/product/assets/expert-images/computer_science-1-冯_诺依曼-portrait.jpg",
+    "香农": "/product/assets/expert-images/computer_science-2-香农-portrait.jpg",
+    "迪杰斯特拉": "/product/assets/expert-images/computer_science-3-迪杰斯特拉-portrait.jpg",
+    "恩格尔巴特": "/product/assets/expert-images/computer_science-4-恩格尔巴特-portrait.jpg",
+    "蒂姆·伯纳斯-李": "/product/assets/expert-images/computer_science-5-蒂姆_伯纳斯-李-portrait.jpg",
+    "林纳斯·托瓦兹": "/product/assets/expert-images/computer_science-6-林纳斯_托瓦兹-portrait.jpg",
+    "李飞飞": "/product/assets/expert-images/computer_science-7-李飞飞-portrait.jpg",
+    "杰弗里·辛顿": "/product/assets/expert-images/computer_science-8-杰弗里_辛顿-portrait.jpg"
+  },
+  "economics": {
+    "亚当·斯密": "/product/assets/expert-images/economics-0-亚当_斯密-portrait.jpg",
+    "李嘉图": "/product/assets/expert-images/economics-1-李嘉图-portrait.jpg",
+    "马克思": "/product/assets/expert-images/economics-2-马克思-portrait.jpg",
+    "马歇尔": "/product/assets/expert-images/economics-3-马歇尔-portrait.jpg",
+    "凯恩斯": "/product/assets/expert-images/economics-4-凯恩斯-portrait.jpg",
+    "哈耶克": "/product/assets/expert-images/economics-5-哈耶克-portrait.jpg",
+    "萨缪尔森": "/product/assets/expert-images/economics-6-萨缪尔森-portrait.jpg",
+    "阿马蒂亚·森": "/product/assets/expert-images/economics-7-阿马蒂亚_森-portrait.jpg",
+    "埃莉诺·奥斯特罗姆": "/product/assets/expert-images/economics-8-埃莉诺_奥斯特罗姆-portrait.jpg"
+  },
+  "clinical_medicine": {
+    "希波克拉底": "/product/assets/expert-images/clinical_medicine-0-希波克拉底-portrait.jpg",
+    "盖伦": "/product/assets/expert-images/clinical_medicine-1-盖伦-portrait.jpg",
+    "维萨里": "/product/assets/expert-images/clinical_medicine-2-维萨里-portrait.jpg",
+    "巴斯德": "/product/assets/expert-images/clinical_medicine-3-巴斯德-portrait.jpg",
+    "李斯特": "/product/assets/expert-images/clinical_medicine-4-李斯特-portrait.jpg",
+    "奥斯勒": "/product/assets/expert-images/clinical_medicine-5-奥斯勒-portrait.jpg",
+    "南丁格尔": "/product/assets/expert-images/clinical_medicine-6-南丁格尔-portrait.jpg",
+    "屠呦呦": "/product/assets/expert-images/clinical_medicine-7-屠呦呦-portrait.jpg",
+    "科克伦": "/product/assets/expert-images/clinical_medicine-8-科克伦-portrait.jpg"
+  },
+  "law": {
+    "汉谟拉比": "/product/assets/expert-images/law-0-汉谟拉比-portrait.jpg",
+    "亚里士多德": "/product/assets/expert-images/law-1-亚里士多德-portrait.jpg",
+    "孟德斯鸠": "/product/assets/expert-images/law-2-孟德斯鸠-portrait.jpg",
+    "贝卡里亚": "/product/assets/expert-images/law-3-贝卡里亚-portrait.jpg",
+    "边沁": "/product/assets/expert-images/law-4-边沁-portrait.jpg",
+    "霍姆斯": "/product/assets/expert-images/law-5-霍姆斯-portrait.jpg",
+    "凯尔森": "/product/assets/expert-images/law-6-凯尔森-portrait.jpg",
+    "哈特": "/product/assets/expert-images/law-7-哈特-portrait.jpg",
+    "罗尔斯": "/product/assets/expert-images/law-8-罗尔斯-portrait.jpg"
+  },
+  "education": {
+    "孔子": "/product/assets/expert-images/education-0-孔子-portrait.jpg",
+    "夸美纽斯": "/product/assets/expert-images/education-1-夸美纽斯-portrait.jpg",
+    "卢梭": "/product/assets/expert-images/education-2-卢梭-portrait.jpg",
+    "杜威": "/product/assets/expert-images/education-3-杜威-portrait.jpg",
+    "蒙台梭利": "/product/assets/expert-images/education-4-蒙台梭利-portrait.jpg",
+    "皮亚杰": "/product/assets/expert-images/education-5-皮亚杰-portrait.jpg",
+    "维果茨基": "/product/assets/expert-images/education-6-维果茨基-portrait.jpg",
+    "布鲁纳": "/product/assets/expert-images/education-7-布鲁纳-portrait.jpg",
+    "陶行知": "/product/assets/expert-images/education-8-陶行知-portrait.jpg"
+  },
+  "psychology": {
+    "冯特": "/product/assets/expert-images/psychology-0-冯特-portrait.jpg",
+    "威廉·詹姆斯": "/product/assets/expert-images/psychology-1-威廉_詹姆斯-portrait.jpg",
+    "弗洛伊德": "/product/assets/expert-images/psychology-2-弗洛伊德-portrait.jpg",
+    "华生": "/product/assets/expert-images/psychology-3-华生-portrait.jpg",
+    "斯金纳": "/product/assets/expert-images/psychology-4-斯金纳-portrait.jpg",
+    "皮亚杰": "/product/assets/expert-images/psychology-5-皮亚杰-portrait.jpg",
+    "马斯洛": "/product/assets/expert-images/psychology-6-马斯洛-portrait.jpg",
+    "卡尼曼": "/product/assets/expert-images/psychology-7-卡尼曼-portrait.jpg",
+    "班杜拉": "/product/assets/expert-images/psychology-8-班杜拉-portrait.jpg"
+  },
+  "design": {
+    "威廉·莫里斯": "/product/assets/expert-images/design-0-威廉_莫里斯-portrait.jpg",
+    "包豪斯 / 格罗皮乌斯": "/product/assets/expert-images/design-1-包豪斯_格罗皮乌斯-portrait.jpg",
+    "迪特·拉姆斯": "/product/assets/expert-images/design-2-迪特_拉姆斯-portrait.jpg",
+    "保罗·兰德": "/product/assets/expert-images/design-3-保罗_兰德-portrait.jpg",
+    "原研哉": "/product/assets/expert-images/design-4-原研哉-portrait.jpg",
+    "深泽直人": "/product/assets/expert-images/design-5-深泽直人-portrait.jpg",
+    "唐纳德·诺曼": "/product/assets/expert-images/design-6-唐纳德_诺曼-portrait.jpg",
+    "苏珊·凯尔": "/product/assets/expert-images/design-7-苏珊_凯尔-portrait.jpg",
+    "维克多·帕帕奈克": "/product/assets/expert-images/design-8-维克多_帕帕奈克-portrait.jpg"
+  },
+  "environment": {
+    "蕾切尔·卡森": "/product/assets/expert-images/environment-0-蕾切尔_卡森-portrait.jpg",
+    "麦克哈格": "/product/assets/expert-images/environment-1-麦克哈格-portrait.jpg",
+    "洛夫洛克": "/product/assets/expert-images/environment-2-洛夫洛克-portrait.jpg",
+    "格罗·布伦特兰": "/product/assets/expert-images/environment-3-格罗_布伦特兰-portrait.jpg",
+    "埃莉诺·奥斯特罗姆": "/product/assets/expert-images/environment-4-埃莉诺_奥斯特罗姆-portrait.jpg",
+    "约翰·霍尔德伦": "/product/assets/expert-images/environment-5-约翰_霍尔德伦-portrait.jpg",
+    "王如松": "/product/assets/expert-images/environment-6-王如松-portrait.jpg",
+    "曲格平": "/product/assets/expert-images/environment-7-曲格平-portrait.jpg",
+    "马军": "/product/assets/expert-images/environment-8-马军-portrait.jpg"
+  }
+}

@@ -1,0 +1,1420 @@
+{
+  "updated": "2026-07-16",
+  "sources": [
+    {
+      "file": "hippocrates-72583.txt",
+      "expert": "希波克拉底",
+      "majorId": "clinical_medicine",
+      "book": "The Genuine Works of Hippocrates (Adams tr.)",
+      "license": "Gutenberg #72583 public domain",
+      "chunks": 40,
+      "bytes": 1182743
+    },
+    {
+      "file": "morris-3261.txt",
+      "expert": "威廉·莫里斯",
+      "majorId": "design",
+      "book": "News from Nowhere",
+      "license": "Gutenberg #3261 public domain",
+      "chunks": 40,
+      "bytes": 450589
+    },
+    {
+      "file": "smith-3300.txt",
+      "expert": "亚当·斯密",
+      "majorId": "economics",
+      "book": "The Wealth of Nations",
+      "license": "Gutenberg #3300 public domain",
+      "chunks": 40,
+      "bytes": 2468951
+    },
+    {
+      "file": "dewey-852.txt",
+      "expert": "杜威",
+      "majorId": "education",
+      "book": "Democracy and Education",
+      "license": "Gutenberg #852 public domain",
+      "chunks": 40,
+      "bytes": 862383
+    },
+    {
+      "file": "aristotle-politics-6762.txt",
+      "expert": "亚里士多德",
+      "majorId": "law",
+      "book": "Politics",
+      "license": "Gutenberg #6762 public domain",
+      "chunks": 40,
+      "bytes": 604414
+    },
+    {
+      "file": "confucius-analects-4094.txt",
+      "expert": "孔子",
+      "majorId": "education",
+      "book": "The Analects (Legge)",
+      "license": "Gutenberg #4094 public domain",
+      "chunks": 40,
+      "bytes": 270911
+    },
+    {
+      "file": "rousseau-emile-5427.txt",
+      "expert": "卢梭",
+      "majorId": "education",
+      "book": "Emile",
+      "license": "Gutenberg #5427 public domain",
+      "chunks": 40,
+      "bytes": 1411203
+    },
+    {
+      "file": "montesquieu-laws-27573.txt",
+      "expert": "孟德斯鸠",
+      "majorId": "law",
+      "book": "The Spirit of Laws",
+      "license": "Gutenberg #27573 public domain",
+      "chunks": 40,
+      "bytes": 767618
+    },
+    {
+      "file": "james-psych-57628.txt",
+      "expert": "威廉·詹姆斯",
+      "majorId": "psychology",
+      "book": "The Principles of Psychology",
+      "license": "Gutenberg #57628 public domain",
+      "chunks": 40,
+      "bytes": 1698113
+    },
+    {
+      "file": "ricardo-33310.txt",
+      "expert": "李嘉图",
+      "majorId": "economics",
+      "book": "Principles of Political Economy and Taxation",
+      "license": "Gutenberg #33310 public domain",
+      "chunks": 40,
+      "bytes": 714507
+    },
+    {
+      "file": "smith-moral-19733.txt",
+      "expert": "亚当·斯密",
+      "majorId": "economics",
+      "book": "The Theory of Moral Sentiments",
+      "license": "Gutenberg #19733 public domain",
+      "chunks": 40,
+      "bytes": 572227
+    },
+    {
+      "file": "marx-capital-61.txt",
+      "expert": "马克思",
+      "majorId": "economics",
+      "book": "Capital Volume I",
+      "license": "Gutenberg #61 public domain",
+      "chunks": 40,
+      "bytes": 94137
+    },
+    {
+      "file": "aristotle-ethics-8438.txt",
+      "expert": "亚里士多德",
+      "majorId": "law",
+      "book": "The Nicomachean Ethics",
+      "license": "Gutenberg #8438 public domain",
+      "chunks": 40,
+      "bytes": 671627
+    },
+    {
+      "file": "aristotle-poetics-1974.txt",
+      "expert": "亚里士多德",
+      "majorId": "law",
+      "book": "Poetics",
+      "license": "Gutenberg #1974 public domain",
+      "chunks": 40,
+      "bytes": 108334
+    },
+    {
+      "file": "dewey-howwethink-37423.txt",
+      "expert": "杜威",
+      "majorId": "education",
+      "book": "How We Think",
+      "license": "Gutenberg #37423 public domain",
+      "chunks": 40,
+      "bytes": 431545
+    },
+    {
+      "file": "rousseau-contract-46333.txt",
+      "expert": "卢梭",
+      "majorId": "education",
+      "book": "The Social Contract",
+      "license": "Gutenberg #46333 public domain",
+      "chunks": 40,
+      "bytes": 709846
+    },
+    {
+      "file": "james-varieties-30107.txt",
+      "expert": "威廉·詹姆斯",
+      "majorId": "psychology",
+      "book": "The Varieties of Religious Experience",
+      "license": "Gutenberg #30107 public domain",
+      "chunks": 40,
+      "bytes": 1514115
+    },
+    {
+      "file": "morris-hopes-443.txt",
+      "expert": "威廉·莫里斯",
+      "majorId": "design",
+      "book": "Hopes and Fears for Art",
+      "license": "Gutenberg #443 public domain",
+      "chunks": 40,
+      "bytes": 237628
+    },
+    {
+      "file": "nightingale-12439.txt",
+      "expert": "南丁格尔",
+      "majorId": "clinical_medicine",
+      "book": "Notes on Nursing",
+      "license": "Gutenberg #12439 public domain",
+      "chunks": 40,
+      "bytes": 253372
+    },
+    {
+      "file": "beccaria-26371.txt",
+      "expert": "贝卡里亚",
+      "majorId": "law",
+      "book": "Crimes and Punishments",
+      "license": "Gutenberg #26371 public domain",
+      "chunks": 40,
+      "bytes": 311799
+    },
+    {
+      "file": "bentham-55440.txt",
+      "expert": "边沁",
+      "majorId": "law",
+      "book": "Principles of Morals and Legislation",
+      "license": "Gutenberg #55440 public domain",
+      "chunks": 40,
+      "bytes": 645547
+    },
+    {
+      "file": "galen-13040.txt",
+      "expert": "盖伦",
+      "majorId": "clinical_medicine",
+      "book": "On the Natural Faculties",
+      "license": "Gutenberg #13040 public domain",
+      "chunks": 40,
+      "bytes": 907745
+    },
+    {
+      "file": "freud-15489.txt",
+      "expert": "弗洛伊德",
+      "majorId": "psychology",
+      "book": "Interpretation of Dreams",
+      "license": "Gutenberg #15489 public domain",
+      "chunks": 40,
+      "bytes": 344436
+    },
+    {
+      "file": "holmes-commonlaw-2449.txt",
+      "expert": "霍姆斯",
+      "majorId": "law",
+      "book": "The Common Law",
+      "license": "Gutenberg #2449 public domain",
+      "chunks": 40,
+      "bytes": 765083
+    },
+    {
+      "file": "hammurabi-17150.txt",
+      "expert": "汉谟拉比",
+      "majorId": "law",
+      "book": "Oldest Code of Laws (Hammurabi)",
+      "license": "Gutenberg #17150 public domain",
+      "chunks": 40,
+      "bytes": 122760
+    },
+    {
+      "file": "shannon-1948.txt",
+      "expert": "香农",
+      "majorId": "computer_science",
+      "book": "A Mathematical Theory of Communication",
+      "license": "Bell System Technical Journal 1948 OA PDF extract",
+      "chunks": 40,
+      "bytes": 165682
+    },
+    {
+      "file": "turing-1950.txt",
+      "expert": "艾伦·图灵",
+      "majorId": "computer_science",
+      "book": "Computing Machinery and Intelligence",
+      "license": "Mind 1950 OA PDF extract",
+      "chunks": 40,
+      "bytes": 69082
+    },
+    {
+      "file": "engelbart-1962.txt",
+      "expert": "恩格尔巴特",
+      "majorId": "computer_science",
+      "book": "Augmenting Human Intellect",
+      "license": "Doug Engelbart Institute open HTML",
+      "chunks": 40,
+      "bytes": 287147
+    },
+    {
+      "file": "brundtland-ocf.txt",
+      "expert": "格罗·布伦特兰",
+      "majorId": "environment",
+      "book": "Our Common Future",
+      "license": "UN WCED public report PDF extract",
+      "chunks": 40,
+      "bytes": 237965
+    },
+    {
+      "file": "montessori-method-39863.txt",
+      "expert": "蒙台梭利",
+      "majorId": "education",
+      "book": "The Montessori Method",
+      "license": "Gutenberg #39863 public domain",
+      "chunks": 40,
+      "bytes": 736622
+    },
+    {
+      "file": "marshall-principles.txt",
+      "expert": "马歇尔",
+      "majorId": "economics",
+      "book": "Principles of Economics (partial HTML)",
+      "license": "Econlib PD HTML strip — prefer full IA download",
+      "chunks": 40,
+      "bytes": 28439
+    },
+    {
+      "file": "keynes-general-theory.txt",
+      "expert": "凯恩斯",
+      "majorId": "economics",
+      "book": "The General Theory of Employment, Interest and Money",
+      "license": "marxists.org transcription; check local copyright",
+      "chunks": 40,
+      "bytes": 516250
+    },
+    {
+      "file": "lister-antiseptic.txt",
+      "expert": "李斯特",
+      "majorId": "clinical_medicine",
+      "book": "On the Antiseptic Principle of the Practice of Surgery",
+      "license": "Wikisource public domain",
+      "chunks": 40,
+      "bytes": 28291
+    },
+    {
+      "file": "comenius-great-didactic.txt",
+      "expert": "夸美纽斯",
+      "majorId": "education",
+      "book": "The Great Didactic (Keatinge tr.)",
+      "license": "Internet Archive OCR public domain",
+      "chunks": 40,
+      "bytes": 848179
+    },
+    {
+      "file": "watson-behaviorist.txt",
+      "expert": "华生",
+      "majorId": "psychology",
+      "book": "Psychology from the Standpoint of a Behaviorist",
+      "license": "Internet Archive OCR; verify edition PD",
+      "chunks": 40,
+      "bytes": 1123299
+    },
+    {
+      "file": "wundt-physio-psych.txt",
+      "expert": "冯特",
+      "majorId": "psychology",
+      "book": "Principles of Physiological Psychology",
+      "license": "Internet Archive OCR public domain",
+      "chunks": 40,
+      "bytes": 1110282
+    },
+    {
+      "file": "osler-medicine-1892.txt",
+      "expert": "奥斯勒",
+      "majorId": "clinical_medicine",
+      "book": "The Principles and Practice of Medicine (1892)",
+      "license": "Internet Archive OCR public domain",
+      "chunks": 40,
+      "bytes": 4060118
+    },
+    {
+      "file": "marshall-principles-full.txt",
+      "expert": "马歇尔",
+      "majorId": "economics",
+      "book": "Principles of Economics (Econlib chapters)",
+      "license": "Econlib public domain HTML chapters",
+      "chunks": 40,
+      "bytes": 857995
+    },
+    {
+      "file": "rousseau-inequality-11136.txt",
+      "expert": "卢梭",
+      "majorId": "education",
+      "book": "Discourse on Inequality",
+      "license": "Gutenberg #11136 public domain",
+      "chunks": 40,
+      "bytes": 156733
+    },
+    {
+      "file": "rousseau-confessions-391.txt",
+      "expert": "卢梭",
+      "majorId": "education",
+      "book": "The Confessions",
+      "license": "Gutenberg #391 public domain",
+      "chunks": 40,
+      "bytes": 217136
+    },
+    {
+      "file": "montesquieu-persian-2448.txt",
+      "expert": "孟德斯鸠",
+      "majorId": "law",
+      "book": "Persian Letters",
+      "license": "Gutenberg #2448 public domain",
+      "chunks": 40,
+      "bytes": 568988
+    },
+    {
+      "file": "dewey-school-society-29222.txt",
+      "expert": "杜威",
+      "majorId": "education",
+      "book": "The School and Society",
+      "license": "Gutenberg #29222 public domain",
+      "chunks": 40,
+      "bytes": 148608
+    },
+    {
+      "file": "james-talks-teachers-16287.txt",
+      "expert": "威廉·詹姆斯",
+      "majorId": "psychology",
+      "book": "Talks to Teachers on Psychology",
+      "license": "Gutenberg #16287 public domain",
+      "chunks": 40,
+      "bytes": 388076
+    },
+    {
+      "file": "morris-signs-3481.txt",
+      "expert": "威廉·莫里斯",
+      "majorId": "design",
+      "book": "Signs of Change",
+      "license": "Gutenberg #3481 public domain",
+      "chunks": 40,
+      "bytes": 1008650
+    },
+    {
+      "file": "marx-manifesto-1232.txt",
+      "expert": "马克思",
+      "majorId": "economics",
+      "book": "Manifesto of the Communist Party",
+      "license": "Gutenberg #1232 public domain",
+      "chunks": 40,
+      "bytes": 288325
+    },
+    {
+      "file": "marx-wagelabour-11327.txt",
+      "expert": "马克思",
+      "majorId": "economics",
+      "book": "Wage-Labour and Capital",
+      "license": "Gutenberg #11327 public domain",
+      "chunks": 40,
+      "bytes": 387395
+    },
+    {
+      "file": "aristotle-rhetoric-19745.txt",
+      "expert": "亚里士多德",
+      "majorId": "law",
+      "book": "Rhetoric",
+      "license": "Gutenberg #19745 public domain",
+      "chunks": 40,
+      "bytes": 916874
+    },
+    {
+      "file": "bentham-fragment-46311.txt",
+      "expert": "边沁",
+      "majorId": "law",
+      "book": "A Fragment on Government",
+      "license": "Gutenberg #46311 public domain",
+      "chunks": 40,
+      "bytes": 578659
+    },
+    {
+      "file": "comenius-orbis-28299.txt",
+      "expert": "夸美纽斯",
+      "majorId": "education",
+      "book": "The Orbis Pictus",
+      "license": "Gutenberg #28299 public domain",
+      "chunks": 40,
+      "bytes": 310117
+    },
+    {
+      "file": "montessori-handbook-38839.txt",
+      "expert": "蒙台梭利",
+      "majorId": "education",
+      "book": "Dr. Montessori's Own Handbook",
+      "license": "Gutenberg #38839 public domain",
+      "chunks": 40,
+      "bytes": 104709
+    },
+    {
+      "file": "freud-psychopathology-14969.txt",
+      "expert": "弗洛伊德",
+      "majorId": "psychology",
+      "book": "Psychopathology of Everyday Life",
+      "license": "Gutenberg #14969 public domain",
+      "chunks": 40,
+      "bytes": 291874
+    },
+    {
+      "file": "freud-three-contrib-48219.txt",
+      "expert": "弗洛伊德",
+      "majorId": "psychology",
+      "book": "Three Contributions to the Theory of Sex",
+      "license": "Gutenberg #48219 public domain",
+      "chunks": 40,
+      "bytes": 436704
+    },
+    {
+      "file": "confucius-shu-king.txt",
+      "expert": "孔子",
+      "majorId": "education",
+      "book": "The Shu King (Chinese Classics, Legge)",
+      "license": "Gutenberg #24130 public domain",
+      "chunks": 40,
+      "bytes": 136333
+    },
+    {
+      "file": "hammurabi-avalon.txt",
+      "expert": "汉谟拉比",
+      "majorId": "law",
+      "book": "Code of Hammurabi (Avalon/King)",
+      "license": "Yale Avalon Project public domain",
+      "chunks": 40,
+      "bytes": 62325
+    },
+    {
+      "file": "pasteur-fermentation-63355.txt",
+      "expert": "巴斯德",
+      "majorId": "clinical_medicine",
+      "book": "Studies on Fermentation",
+      "license": "Gutenberg #63355 public domain",
+      "chunks": 40,
+      "bytes": 878946
+    },
+    {
+      "file": "smith-essays-13034.txt",
+      "expert": "亚当·斯密",
+      "majorId": "economics",
+      "book": "Essays on Philosophical Subjects",
+      "license": "Gutenberg #13034 public domain",
+      "chunks": 40,
+      "bytes": 353300
+    },
+    {
+      "file": "nightingale-military-52877.txt",
+      "expert": "南丁格尔",
+      "majorId": "clinical_medicine",
+      "book": "Subsidiary Notes on Female Nursing in Military Hospitals",
+      "license": "Gutenberg #52877 public domain",
+      "chunks": 40,
+      "bytes": 427501
+    },
+    {
+      "file": "nightingale-life-lessons-74935.txt",
+      "expert": "南丁格尔",
+      "majorId": "clinical_medicine",
+      "book": "Lessons from the Life of Florence Nightingale",
+      "license": "Gutenberg #74935 public domain (about Nightingale)",
+      "chunks": 40,
+      "bytes": 76530
+    }
+  ],
+  "coverage": [
+    {
+      "key": "architecture:密斯·凡德罗",
+      "name": "密斯·凡德罗",
+      "literatureCount": 4,
+      "titles": [
+        "Mies van der Rohe",
+        "少即是多：现代建筑语汇",
+        "范斯沃斯住宅与极简争议",
+        "伊利诺伊理工教学传统"
+      ]
+    },
+    {
+      "key": "architecture:勒·柯布西耶",
+      "name": "勒·柯布西耶",
+      "literatureCount": 4,
+      "titles": [
+        "走向新建筑",
+        "走向新建筑：五要点",
+        "光辉城市与规划教训",
+        "多米诺体系"
+      ]
+    },
+    {
+      "key": "architecture:梁思成",
+      "name": "梁思成",
+      "literatureCount": 4,
+      "titles": [
+        "中国建筑史",
+        "中国建筑史：体系化",
+        "营造法式传统",
+        "文物建筑保护"
+      ]
+    },
+    {
+      "key": "architecture:贝聿铭",
+      "name": "贝聿铭",
+      "literatureCount": 4,
+      "titles": [
+        "I. M. Pei: Complete Works",
+        "光作为建筑材料",
+        "香山饭店与场所",
+        "博物馆与公共性"
+      ]
+    },
+    {
+      "key": "architecture:文丘里",
+      "name": "文丘里",
+      "literatureCount": 4,
+      "titles": [
+        "建筑的复杂性与矛盾性",
+        "建筑的复杂性与矛盾性",
+        "向拉斯维加斯学习",
+        "母亲住宅实践"
+      ]
+    },
+    {
+      "key": "architecture:弗兰姆普敦",
+      "name": "弗兰姆普敦",
+      "literatureCount": 4,
+      "titles": [
+        "建构文化研究",
+        "建构文化研究",
+        "批判的地域主义",
+        "现代建筑史再读"
+      ]
+    },
+    {
+      "key": "architecture:扬·盖尔",
+      "name": "扬·盖尔",
+      "literatureCount": 4,
+      "titles": [
+        "交往与空间",
+        "交往与空间",
+        "人性化的城市",
+        "公共空间研究方法"
+      ]
+    },
+    {
+      "key": "architecture:安藤忠雄",
+      "name": "安藤忠雄",
+      "literatureCount": 4,
+      "titles": [
+        "建筑家安藤忠雄",
+        "光之教堂与清水混凝土",
+        "几何与自然",
+        "实践中的学习"
+      ]
+    },
+    {
+      "key": "architecture:扎哈·哈迪德",
+      "name": "扎哈·哈迪德",
+      "literatureCount": 4,
+      "titles": [
+        "Zaha Hadid: Complete Works",
+        "纸上建筑与形式研究",
+        "参数化与建造",
+        "公共文化建筑"
+      ]
+    },
+    {
+      "key": "computer_science:艾伦·图灵",
+      "name": "艾伦·图灵",
+      "literatureCount": 4,
+      "titles": [
+        "Computing Machinery and Intelligence",
+        "计算机械与智能",
+        "图灵机与可计算性",
+        "密码与计算的社会面"
+      ]
+    },
+    {
+      "key": "computer_science:冯·诺依曼",
+      "name": "冯·诺依曼",
+      "literatureCount": 4,
+      "titles": [
+        "The Computer and the Brain",
+        "计算机与人脑",
+        "存储程序思想",
+        "科学中的模型思维"
+      ]
+    },
+    {
+      "key": "computer_science:香农",
+      "name": "香农",
+      "literatureCount": 4,
+      "titles": [
+        "A Mathematical Theory of Communication",
+        "通信的数学理论",
+        "信道容量与编码",
+        "逻辑与开关网络"
+      ]
+    },
+    {
+      "key": "computer_science:迪杰斯特拉",
+      "name": "迪杰斯特拉",
+      "literatureCount": 4,
+      "titles": [
+        "A Discipline of Programming",
+        "编程的纪律",
+        "图算法与最短路径",
+        "结构化编程"
+      ]
+    },
+    {
+      "key": "computer_science:恩格尔巴特",
+      "name": "恩格尔巴特",
+      "literatureCount": 4,
+      "titles": [
+        "Augmenting Human Intellect",
+        "增强人类智力",
+        "1968 母演示",
+        "工具与组织共进化"
+      ]
+    },
+    {
+      "key": "computer_science:蒂姆·伯纳斯-李",
+      "name": "蒂姆·伯纳斯-李",
+      "literatureCount": 4,
+      "titles": [
+        "Weaving the Web",
+        "编织万维网",
+        "Web 设计原则",
+        "网络与社会"
+      ]
+    },
+    {
+      "key": "computer_science:林纳斯·托瓦兹",
+      "name": "林纳斯·托瓦兹",
+      "literatureCount": 4,
+      "titles": [
+        "Just for Fun",
+        "开源文化与 Linux",
+        "内核工程权衡",
+        "分布式协作"
+      ]
+    },
+    {
+      "key": "computer_science:李飞飞",
+      "name": "李飞飞",
+      "literatureCount": 4,
+      "titles": [
+        "The Worlds I See",
+        "ImageNet 与视觉",
+        "以人为本的 AI",
+        "视觉学习路径"
+      ]
+    },
+    {
+      "key": "computer_science:杰弗里·辛顿",
+      "name": "杰弗里·辛顿",
+      "literatureCount": 4,
+      "titles": [
+        "Deep Learning",
+        "深度学习源流",
+        "连接主义启发",
+        "能力与风险"
+      ]
+    },
+    {
+      "key": "economics:亚当·斯密",
+      "name": "亚当·斯密",
+      "literatureCount": 4,
+      "titles": [
+        "国富论",
+        "国富论：分工与市场",
+        "道德情操论",
+        "公共品与政府角色"
+      ]
+    },
+    {
+      "key": "economics:李嘉图",
+      "name": "李嘉图",
+      "literatureCount": 4,
+      "titles": [
+        "政治经济学及赋税原理",
+        "比较优势",
+        "地租与分配",
+        "货币与价值线索"
+      ]
+    },
+    {
+      "key": "economics:马克思",
+      "name": "马克思",
+      "literatureCount": 4,
+      "titles": [
+        "资本论",
+        "资本论：商品与剩余价值",
+        "历史唯物主义导读",
+        "异化与现代劳动"
+      ]
+    },
+    {
+      "key": "economics:马歇尔",
+      "name": "马歇尔",
+      "literatureCount": 4,
+      "titles": [
+        "经济学原理",
+        "经济学原理：供需",
+        "弹性与福利",
+        "局部均衡方法"
+      ]
+    },
+    {
+      "key": "economics:凯恩斯",
+      "name": "凯恩斯",
+      "literatureCount": 4,
+      "titles": [
+        "就业、利息和货币通论",
+        "通论：有效需求",
+        "财政与乘数",
+        "宏观争论遗产"
+      ]
+    },
+    {
+      "key": "economics:哈耶克",
+      "name": "哈耶克",
+      "literatureCount": 4,
+      "titles": [
+        "通往奴役之路",
+        "通往奴役之路",
+        "知识与价格",
+        "自发秩序"
+      ]
+    },
+    {
+      "key": "economics:萨缪尔森",
+      "name": "萨缪尔森",
+      "literatureCount": 4,
+      "titles": [
+        "经济学",
+        "经济学教科书传统",
+        "公共品与外部性",
+        "新古典综合争议"
+      ]
+    },
+    {
+      "key": "economics:阿马蒂亚·森",
+      "name": "阿马蒂亚·森",
+      "literatureCount": 4,
+      "titles": [
+        "以自由看待发展",
+        "以自由看待发展",
+        "能力方法",
+        "理性与正义"
+      ]
+    },
+    {
+      "key": "economics:埃莉诺·奥斯特罗姆",
+      "name": "埃莉诺·奥斯特罗姆",
+      "literatureCount": 4,
+      "titles": [
+        "公共事务的治理之道",
+        "公共池塘资源",
+        "制度分析框架",
+        "多中心治理"
+      ]
+    },
+    {
+      "key": "clinical_medicine:希波克拉底",
+      "name": "希波克拉底",
+      "literatureCount": 4,
+      "titles": [
+        "Hippocratic Writings",
+        "希波克拉底誓言传统",
+        "箴言与临床智慧",
+        "空气、水与地方"
+      ]
+    },
+    {
+      "key": "clinical_medicine:盖伦",
+      "name": "盖伦",
+      "literatureCount": 4,
+      "titles": [
+        "On the Natural Faculties",
+        "论自然官能",
+        "解剖与体液传统",
+        "医学史启示"
+      ]
+    },
+    {
+      "key": "clinical_medicine:维萨里",
+      "name": "维萨里",
+      "literatureCount": 4,
+      "titles": [
+        "人体的构造",
+        "人体的构造",
+        "观察反对盲从",
+        "解剖教学传统"
+      ]
+    },
+    {
+      "key": "clinical_medicine:巴斯德",
+      "name": "巴斯德",
+      "literatureCount": 4,
+      "titles": [
+        "Germ Theory and Its Applications",
+        "微生物理论",
+        "灭菌与食品",
+        "科学准备"
+      ]
+    },
+    {
+      "key": "clinical_medicine:李斯特",
+      "name": "李斯特",
+      "literatureCount": 4,
+      "titles": [
+        "On the Antiseptic Principle",
+        "抗菌外科原则",
+        "从理论到病房",
+        "患者安全遗产"
+      ]
+    },
+    {
+      "key": "clinical_medicine:奥斯勒",
+      "name": "奥斯勒",
+      "literatureCount": 4,
+      "titles": [
+        "The Principles and Practice of Medicine",
+        "床旁教学",
+        "内科学原则",
+        "医生人文"
+      ]
+    },
+    {
+      "key": "clinical_medicine:南丁格尔",
+      "name": "南丁格尔",
+      "literatureCount": 4,
+      "titles": [
+        "护理札记",
+        "护理札记",
+        "数据与玫瑰图",
+        "医院管理"
+      ]
+    },
+    {
+      "key": "clinical_medicine:屠呦呦",
+      "name": "屠呦呦",
+      "literatureCount": 4,
+      "titles": [
+        "青蒿及青蒿素类药物",
+        "青蒿素发现路径",
+        "中医药现代化启示",
+        "科研伦理与坚持"
+      ]
+    },
+    {
+      "key": "clinical_medicine:科克伦",
+      "name": "科克伦",
+      "literatureCount": 4,
+      "titles": [
+        "Effectiveness and Efficiency",
+        "有效性与效率",
+        "循证医学传统",
+        "临床决策边界"
+      ]
+    },
+    {
+      "key": "law:汉谟拉比",
+      "name": "汉谟拉比",
+      "literatureCount": 4,
+      "titles": [
+        "汉谟拉比法典",
+        "成文法的公开性",
+        "罚则与威慑",
+        "法律史方法"
+      ]
+    },
+    {
+      "key": "law:亚里士多德",
+      "name": "亚里士多德",
+      "literatureCount": 4,
+      "titles": [
+        "政治学",
+        "政治学与法治",
+        "尼各马可伦理学",
+        "修辞与论证"
+      ]
+    },
+    {
+      "key": "law:孟德斯鸠",
+      "name": "孟德斯鸠",
+      "literatureCount": 4,
+      "titles": [
+        "论法的精神",
+        "论法的精神",
+        "政制类型比较",
+        "商业与宽和"
+      ]
+    },
+    {
+      "key": "law:贝卡里亚",
+      "name": "贝卡里亚",
+      "literatureCount": 4,
+      "titles": [
+        "论犯罪与刑罚",
+        "论犯罪与刑罚",
+        "威慑与确定性",
+        "人道刑法遗产"
+      ]
+    },
+    {
+      "key": "law:边沁",
+      "name": "边沁",
+      "literatureCount": 4,
+      "titles": [
+        "道德与立法原理导论",
+        "功利与立法",
+        "法典化理想",
+        "改革者方法"
+      ]
+    },
+    {
+      "key": "law:霍姆斯",
+      "name": "霍姆斯",
+      "literatureCount": 4,
+      "titles": [
+        "普通法",
+        "普通法",
+        "预测理论",
+        "言论与限度"
+      ]
+    },
+    {
+      "key": "law:凯尔森",
+      "name": "凯尔森",
+      "literatureCount": 4,
+      "titles": [
+        "纯粹法理论",
+        "纯粹法理论",
+        "效力与实效",
+        "国际与国内法"
+      ]
+    },
+    {
+      "key": "law:哈特",
+      "name": "哈特",
+      "literatureCount": 4,
+      "titles": [
+        "法律的概念",
+        "法律的概念",
+        "开放结构",
+        "与自然法之争"
+      ]
+    },
+    {
+      "key": "law:罗尔斯",
+      "name": "罗尔斯",
+      "literatureCount": 4,
+      "titles": [
+        "正义论",
+        "正义论",
+        "两个正义原则",
+        "政治自由主义线索"
+      ]
+    },
+    {
+      "key": "education:孔子",
+      "name": "孔子",
+      "literatureCount": 4,
+      "titles": [
+        "论语",
+        "论语：教与学",
+        "仁与礼",
+        "为政与修身"
+      ]
+    },
+    {
+      "key": "education:夸美纽斯",
+      "name": "夸美纽斯",
+      "literatureCount": 4,
+      "titles": [
+        "大教学论",
+        "大教学论",
+        "泛智理想",
+        "学校制度想象"
+      ]
+    },
+    {
+      "key": "education:卢梭",
+      "name": "卢梭",
+      "literatureCount": 4,
+      "titles": [
+        "爱弥儿",
+        "爱弥儿",
+        "社会契约线索",
+        "自然与社会"
+      ]
+    },
+    {
+      "key": "education:杜威",
+      "name": "杜威",
+      "literatureCount": 4,
+      "titles": [
+        "民主主义与教育",
+        "民主主义与教育",
+        "思维与探究",
+        "学校与社会"
+      ]
+    },
+    {
+      "key": "education:蒙台梭利",
+      "name": "蒙台梭利",
+      "literatureCount": 4,
+      "titles": [
+        "童年的秘密",
+        "童年的秘密",
+        "有准备的环境",
+        "教师角色"
+      ]
+    },
+    {
+      "key": "education:皮亚杰",
+      "name": "皮亚杰",
+      "literatureCount": 4,
+      "titles": [
+        "儿童的语言与思维",
+        "儿童语言与思维",
+        "发生认识论",
+        "实验观察法"
+      ]
+    },
+    {
+      "key": "education:维果茨基",
+      "name": "维果茨基",
+      "literatureCount": 4,
+      "titles": [
+        "思维与语言",
+        "思维与语言",
+        "最近发展区",
+        "文化历史路径"
+      ]
+    },
+    {
+      "key": "education:布鲁纳",
+      "name": "布鲁纳",
+      "literatureCount": 4,
+      "titles": [
+        "教育过程",
+        "教育过程",
+        "表征模式",
+        "课程设计"
+      ]
+    },
+    {
+      "key": "education:陶行知",
+      "name": "陶行知",
+      "literatureCount": 4,
+      "titles": [
+        "陶行知教育文集",
+        "生活即教育",
+        "平民教育",
+        "创造教育"
+      ]
+    },
+    {
+      "key": "psychology:冯特",
+      "name": "冯特",
+      "literatureCount": 4,
+      "titles": [
+        "生理心理学原理",
+        "生理心理学原理",
+        "莱比锡实验室",
+        "意识元素争论"
+      ]
+    },
+    {
+      "key": "psychology:威廉·詹姆斯",
+      "name": "威廉·詹姆斯",
+      "literatureCount": 4,
+      "titles": [
+        "心理学原理",
+        "心理学原理",
+        "实用主义线索",
+        "宗教经验多种"
+      ]
+    },
+    {
+      "key": "psychology:弗洛伊德",
+      "name": "弗洛伊德",
+      "literatureCount": 4,
+      "titles": [
+        "梦的解析",
+        "梦的解析",
+        "精神分析概念",
+        "科学争议"
+      ]
+    },
+    {
+      "key": "psychology:华生",
+      "name": "华生",
+      "literatureCount": 4,
+      "titles": [
+        "Behaviorism",
+        "行为主义宣言",
+        "条件作用应用",
+        "方法遗产"
+      ]
+    },
+    {
+      "key": "psychology:斯金纳",
+      "name": "斯金纳",
+      "literatureCount": 4,
+      "titles": [
+        "科学与人类行为",
+        "操作条件作用",
+        "科学与人类行为",
+        "教学机器启示"
+      ]
+    },
+    {
+      "key": "psychology:皮亚杰",
+      "name": "皮亚杰",
+      "literatureCount": 4,
+      "titles": [
+        "儿童心理学",
+        "儿童心理学",
+        "发生认识",
+        "方法与局限"
+      ]
+    },
+    {
+      "key": "psychology:马斯洛",
+      "name": "马斯洛",
+      "literatureCount": 4,
+      "titles": [
+        "动机与人格",
+        "动机与人格",
+        "健康人格研究",
+        "人本主义语境"
+      ]
+    },
+    {
+      "key": "psychology:卡尼曼",
+      "name": "卡尼曼",
+      "literatureCount": 4,
+      "titles": [
+        "思考，快与慢",
+        "思考快与慢",
+        "前景理论线索",
+        "决策改进"
+      ]
+    },
+    {
+      "key": "psychology:班杜拉",
+      "name": "班杜拉",
+      "literatureCount": 4,
+      "titles": [
+        "Social Learning Theory",
+        "社会学习",
+        "自我效能",
+        "三元互惠"
+      ]
+    },
+    {
+      "key": "design:威廉·莫里斯",
+      "name": "威廉·莫里斯",
+      "literatureCount": 4,
+      "titles": [
+        "News from Nowhere",
+        "无处可寻的新闻",
+        "工艺美术主张",
+        "设计伦理"
+      ]
+    },
+    {
+      "key": "design:包豪斯 / 格罗皮乌斯",
+      "name": "包豪斯 / 格罗皮乌斯",
+      "literatureCount": 4,
+      "titles": [
+        "The New Architecture and the Bauhaus",
+        "包豪斯宣言精神",
+        "基础课传统",
+        "社会住房与类型"
+      ]
+    },
+    {
+      "key": "design:迪特·拉姆斯",
+      "name": "迪特·拉姆斯",
+      "literatureCount": 4,
+      "titles": [
+        "Less but Better",
+        "少但更好",
+        "博朗产品语法",
+        "十原则导读"
+      ]
+    },
+    {
+      "key": "design:保罗·兰德",
+      "name": "保罗·兰德",
+      "literatureCount": 4,
+      "titles": [
+        "Thoughts on Design",
+        "设计思考",
+        "企业识别",
+        "现代主义平面"
+      ]
+    },
+    {
+      "key": "design:原研哉",
+      "name": "原研哉",
+      "literatureCount": 4,
+      "titles": [
+        "设计中的设计",
+        "设计中的设计",
+        "无印良品视觉",
+        "信息设计"
+      ]
+    },
+    {
+      "key": "design:深泽直人",
+      "name": "深泽直人",
+      "literatureCount": 4,
+      "titles": [
+        "Without Thought",
+        "无意识设计",
+        "±0 与日常",
+        "方法：观察"
+      ]
+    },
+    {
+      "key": "design:唐纳德·诺曼",
+      "name": "唐纳德·诺曼",
+      "literatureCount": 4,
+      "titles": [
+        "设计心理学",
+        "设计心理学",
+        "情感化设计",
+        "复杂世界中的设计"
+      ]
+    },
+    {
+      "key": "design:苏珊·凯尔",
+      "name": "苏珊·凯尔",
+      "literatureCount": 4,
+      "titles": [
+        "Icons",
+        "图标设计",
+        "Macintosh 遗产",
+        "界面可读性"
+      ]
+    },
+    {
+      "key": "design:维克多·帕帕奈克",
+      "name": "维克多·帕帕奈克",
+      "literatureCount": 4,
+      "titles": [
+        "为真实的世界设计",
+        "为真实世界设计",
+        "负责任设计",
+        "批判消费主义"
+      ]
+    },
+    {
+      "key": "environment:蕾切尔·卡森",
+      "name": "蕾切尔·卡森",
+      "literatureCount": 4,
+      "titles": [
+        "寂静的春天",
+        "寂静的春天",
+        "生态相互联系",
+        "环境传播"
+      ]
+    },
+    {
+      "key": "environment:麦克哈格",
+      "name": "麦克哈格",
+      "literatureCount": 4,
+      "titles": [
+        "Design with Nature",
+        "与自然一起设计",
+        "景观规划方法",
+        "城市与区域"
+      ]
+    },
+    {
+      "key": "environment:洛夫洛克",
+      "name": "洛夫洛克",
+      "literatureCount": 4,
+      "titles": [
+        "Gaia",
+        "盖亚假说",
+        "地球系统科学",
+        "气候讨论启示"
+      ]
+    },
+    {
+      "key": "environment:格罗·布伦特兰",
+      "name": "格罗·布伦特兰",
+      "literatureCount": 4,
+      "titles": [
+        "Our Common Future",
+        "我们共同的未来",
+        "治理与国际合作",
+        "代际公平"
+      ]
+    },
+    {
+      "key": "environment:埃莉诺·奥斯特罗姆",
+      "name": "埃莉诺·奥斯特罗姆",
+      "literatureCount": 4,
+      "titles": [
+        "公共事务的治理之道",
+        "公地治理",
+        "制度多样性",
+        "环境政策迁移"
+      ]
+    },
+    {
+      "key": "environment:约翰·霍尔德伦",
+      "name": "约翰·霍尔德伦",
+      "literatureCount": 4,
+      "titles": [
+        "Energy",
+        "能源与环境",
+        "气候政策科学",
+        "IPAT 线索"
+      ]
+    },
+    {
+      "key": "environment:王如松",
+      "name": "王如松",
+      "literatureCount": 4,
+      "titles": [
+        "城市生态学",
+        "城市生态学",
+        "生态城市",
+        "工程与生态结合"
+      ]
+    },
+    {
+      "key": "environment:曲格平",
+      "name": "曲格平",
+      "literatureCount": 4,
+      "titles": [
+        "中国环境保护事业",
+        "中国环境保护事业",
+        "政策工具",
+        "历史经验"
+      ]
+    },
+    {
+      "key": "environment:马军",
+      "name": "马军",
+      "literatureCount": 4,
+      "titles": [
+        "中国水危机",
+        "中国水危机",
+        "污染地图方法",
+        "环境公益行动"
+      ]
+    }
+  ]
+}

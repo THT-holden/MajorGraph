@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "experts": {
+    "architecture:勒·柯布西耶": {
+      "name": "勒·柯布西耶",
+      "major": "architecture",
+      "slug": "architecture-corbusier",
+      "skill_path": "content/major_atlas/skills/architecture-corbusier/SKILL.md",
+      "manifest_path": "content/major_atlas/skills/architecture-corbusier/manifest.json",
+      "source_count": 18
+    },
+    "architecture:梁思成": {
+      "name": "梁思成",
+      "major": "architecture",
+      "slug": "architecture-liang-sicheng",
+      "skill_path": "content/major_atlas/skills/architecture-liang-sicheng/SKILL.md",
+      "manifest_path": "content/major_atlas/skills/architecture-liang-sicheng/manifest.json",
+      "source_count": 18
+    },
+    "architecture:文丘里": {
+      "name": "文丘里",
+      "major": "architecture",
+      "slug": "architecture-venturi",
+      "skill_path": "content/major_atlas/skills/architecture-venturi/SKILL.md",
+      "manifest_path": "content/major_atlas/skills/architecture-venturi/manifest.json",
+      "source_count": 18
+    }
+  }
+}

@@ -1,0 +1,10 @@
+﻿archive/**
+dist/**
+**/__pycache__/**
+node_modules/
+.env
+.env.local
+*.pdf
+content/**/ingest/pdfs/**
+content/**/ingest/raw/**
+.edge-headless-profile/

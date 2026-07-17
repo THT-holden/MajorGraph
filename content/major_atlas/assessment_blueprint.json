@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "source": "docs/RESEARCH_FOUNDATION.md",
+  "updatedAt": "2026-07-16",
+  "purpose": "九专业综合题库研发蓝图。当前为科研化规格，不替代商业版权量表原文。",
+  "disclaimer": "探索工具，不替代志愿填报、升学规划或专业咨询；禁止输出‘唯一适合’判决。",
+  "framework": {
+    "universal": ["RIASEC_full_profile", "SCCT_self_efficacy", "SCCT_outcome_expectations", "supports_barriers", "learning_preference"],
+    "domainLayer": ["task_judgment", "professional_boundary"],
+    "scoring": {
+      "interest": "full-profile similarity preferred over high-point only",
+      "output": ["fitBands", "strengths", "risks", "nextExperiences", "confidenceBoundary"],
+      "forbidden": ["single_major_destiny", "medical_diagnosis", "legal_advice"]
+    }
+  },
+  "pilotQuestionMix": {
+    "perMajor": 24,
+    "distribution": {
+      "interest_activity": 6,
+      "self_efficacy": 6,
+      "outcome_expectation": 4,
+      "task_judgment": 4,
+      "supports_barriers": 2,
+      "ethics_boundary": 2
+    }
+  },
+  "requiredItemFields": [
+    "id",
+    "construct",
+    "majorDomain",
+    "type",
+    "scene",
+    "options",
+    "sourceIds",
+    "version",
+    "reviewStatus"
+  ],
+  "majors": [
+    {
+      "id": "architecture",
+      "name": "建筑类",
+      "riasecHint": ["A", "R", "I"],
+      "coreObjects": ["空间", "建造", "城市", "人的使用"],
+      "pilotStatus": "existing_day_script_needs_construct_tags"
+    },
+    {
+      "id": "computer_science",
+      "name": "计算机类",
+      "riasecHint": ["I", "R", "C"],
+      "coreObjects": ["算法", "系统", "抽象", "工程可靠性"],
+      "pilotStatus": "v1_product_file_ready"
+    },
+    {
+      "id": "economics",
+      "name": "经济学类",
+      "riasecHint": ["I", "E", "C"],
+      "coreObjects": ["选择", "激励", "制度", "分配"],
+      "pilotStatus": "blueprint_only"
+    },
+    {
+      "id": "clinical_medicine",
+      "name": "临床医学类",
+      "riasecHint": ["I", "S", "R"],
+      "coreObjects": ["证据", "诊疗", "照护", "职业伦理"],
+      "pilotStatus": "blueprint_only",
+      "boundary": "不得给出个体诊断建议"
+    },
+    {
+      "id": "law",
+      "name": "法学类",
+      "riasecHint": ["E", "S", "I"],
+      "coreObjects": ["规则", "权利", "程序", "论证"],
+      "pilotStatus": "blueprint_only",
+      "boundary": "不得给出个案法律意见"
+    },
+    {
+      "id": "education",
+      "name": "教育学类",
+      "riasecHint": ["S", "A", "E"],
+      "coreObjects": ["学习", "课程", "评价", "公平"],
+      "pilotStatus": "blueprint_only"
+    },
+    {
+      "id": "psychology",
+      "name": "心理学类",
+      "riasecHint": ["I", "S", "A"],
+      "coreObjects": ["测量", "实验", "发展", "行为"],
+      "pilotStatus": "blueprint_only",
+      "boundary": "不得给出临床心理诊断"
+    },
+    {
+      "id": "design",
+      "name": "设计学类",
+      "riasecHint": ["A", "E", "R"],
+      "coreObjects": ["用户", "形式", "体验", "迭代"],
+      "pilotStatus": "blueprint_only"
+    },
+    {
+      "id": "environment",
+      "name": "环境科学与工程类",
+      "riasecHint": ["I", "R", "S"],
+      "coreObjects": ["系统边界", "污染路径", "监测", "治理"],
+      "pilotStatus": "blueprint_only"
+    }
+  ],
+  "validationGates": [
+    "expert_content_review",
+    "student_cognitive_interview",
+    "item_analysis",
+    "fairness_check",
+    "disclosure_on_report"
+  ]
+}

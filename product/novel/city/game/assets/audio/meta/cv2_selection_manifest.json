@@ -1,0 +1,311 @@
+{
+  "package": "6.20音频cv2",
+  "created_at": "2026-06-20 21:23:33",
+  "base_package": "/Users/a1-6/Desktop/6.20音频cv1",
+  "supplement_source": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20",
+  "base_count": 39,
+  "supplement_count": 26,
+  "total_count": 65,
+  "selection": {
+    "余怀瑾": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "魁": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "程野": [
+      4,
+      5
+    ],
+    "林澈": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ],
+    "沈知遥": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "顾砚舟": [
+      4
+    ]
+  },
+  "selected_items": [
+    {
+      "role": "余怀瑾",
+      "role_index": 1,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/余怀瑾/01_余怀瑾_ch04_meet_seen_sentence_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/余怀瑾/01_余怀瑾_ch04_meet_seen_sentence_default.mp3",
+      "text": "余怀瑾。灯笼书库的。你可以把报告放下，先告诉我：这件事里，哪一句是你亲眼见过的？",
+      "model_role": "余怀瑾",
+      "source": "新CV补录清单/文心原野",
+      "duration_seconds": 7.56
+    },
+    {
+      "role": "余怀瑾",
+      "role_index": 3,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/余怀瑾/03_余怀瑾_ch04_ask_auto_missing_people_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/余怀瑾/03_余怀瑾_ch04_ask_auto_missing_people_default.mp3",
+      "text": "自动总结能告诉你发生了什么。但它不会替你确认：谁被遗漏，谁在沉默，谁只是被写得很像已经被理解。",
+      "model_role": "余怀瑾",
+      "source": "新CV补录清单/文心原野",
+      "duration_seconds": 10.08
+    },
+    {
+      "role": "余怀瑾",
+      "role_index": 5,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/余怀瑾/05_余怀瑾_ch04_after_review_not_report_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/余怀瑾/05_余怀瑾_ch04_after_review_not_report_default.mp3",
+      "text": "你不是在证明自己会写报告。你是在证明，你知道报告不是故事的终点。",
+      "model_role": "余怀瑾",
+      "source": "新CV补录清单/文心原野",
+      "duration_seconds": 8.82
+    },
+    {
+      "role": "余怀瑾",
+      "role_index": 6,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/余怀瑾/06_余怀瑾_ch04_interact_no_conclusion_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/余怀瑾/06_余怀瑾_ch04_interact_no_conclusion_default.mp3",
+      "text": "你可以写结论。也可以，先写一段没有结论的话。",
+      "model_role": "余怀瑾",
+      "source": "新CV补录清单/文心原野；验收重跑：放慢并增加句内停顿",
+      "duration_seconds": 4.46
+    },
+    {
+      "role": "余怀瑾",
+      "role_index": 7,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/余怀瑾/07_余怀瑾_ch04_journal_source_not_only_memory_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/余怀瑾/07_余怀瑾_ch04_journal_source_not_only_memory_default.mp3",
+      "text": "这样以后有人质疑时，你不是只剩下一句我记得。",
+      "model_role": "余怀瑾",
+      "source": "新CV补录清单/文心原野",
+      "duration_seconds": 4.48
+    },
+    {
+      "role": "余怀瑾",
+      "role_index": 8,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/余怀瑾/08_余怀瑾_ch04_journal_voice_tone_as_evidence_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/余怀瑾/08_余怀瑾_ch04_journal_voice_tone_as_evidence_default.mp3",
+      "text": "很好。语气也是证据，只是不能单独当结论。",
+      "model_role": "余怀瑾",
+      "source": "新CV补录清单/文心原野",
+      "duration_seconds": 5.36
+    },
+    {
+      "role": "魁",
+      "role_index": 1,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/魁/01_魁_ch02_seq_registration_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/魁/01_魁_ch02_seq_registration_default.mp3",
+      "text": "我是魁。基础登记已完成。建议前往营造美学，领取你的第一盏掌心灯。我可以在关键时候，替你跳过那些无用的体验。",
+      "model_role": "秦衡",
+      "source": "新CV补录清单/魁；使用秦衡default声线",
+      "duration_seconds": 12.34
+    },
+    {
+      "role": "魁",
+      "role_index": 2,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/魁/02_魁_ch08_kui_reveal_slow_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/魁/02_魁_ch08_kui_reveal_slow_default.mp3",
+      "text": "确认完毕。你确实愿意亲手点亮下一步。也确实因此变慢了。",
+      "model_role": "秦衡",
+      "source": "新CV补录清单/魁；使用秦衡default声线",
+      "duration_seconds": 6.42
+    },
+    {
+      "role": "魁",
+      "role_index": 4,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/魁/04_魁_ch08_clash2_all_endings_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/魁/04_魁_ch08_clash2_all_endings_default.mp3",
+      "text": "正因亮过，才看清了尽头。我把每一种结局都推演尽了，才不忍再看一簇火，重蹈那条旧路。",
+      "model_role": "秦衡",
+      "source": "新CV补录清单/魁；使用秦衡default声线",
+      "duration_seconds": 9.08
+    },
+    {
+      "role": "魁",
+      "role_index": 5,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/魁/05_魁_ch03_kui_process_signature_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/魁/05_魁_ch03_kui_process_signature_default.mp3",
+      "text": "结论正确。灰潮被拦下了。你为什么执着于署名？",
+      "model_role": "秦衡",
+      "source": "新CV补录清单/魁；使用秦衡default声线",
+      "duration_seconds": 6.16
+    },
+    {
+      "role": "魁",
+      "role_index": 6,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/魁/06_魁_ch03_kui_trace_offer_auto_fix_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/魁/06_魁_ch03_kui_trace_offer_auto_fix_default.mp3",
+      "text": "我可以自动修复。",
+      "model_role": "秦衡",
+      "source": "新CV补录清单/魁；使用秦衡default声线",
+      "duration_seconds": 1.82
+    },
+    {
+      "role": "魁",
+      "role_index": 7,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/魁/07_魁_ch03_kui_tempt_three_seconds_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/魁/07_魁_ch03_kui_tempt_three_seconds_default.mp3",
+      "text": "你们花了这么久，只证明了一件事：系统需要被你们手动纠正。这很低效。我可以给你一个不需要纠正的系统。因果链、风险评估、伙伴发言、后续建议，三秒完成。",
+      "model_role": "秦衡",
+      "source": "新CV补录清单/魁；使用秦衡default声线",
+      "duration_seconds": 18.9
+    },
+    {
+      "role": "魁",
+      "role_index": 8,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/魁/08_魁_ch04_kui_close_efficiency_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/魁/08_魁_ch04_kui_close_efficiency_default.mp3",
+      "text": "没有结论的记录，效率很低。那么，继续证明吧。看看你能保留多少没有被优化掉的声音。",
+      "model_role": "秦衡",
+      "source": "新CV补录清单/魁；使用秦衡default声线",
+      "duration_seconds": 9.86
+    },
+    {
+      "role": "林澈",
+      "role_index": 1,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/林澈/09_林澈_ch03_lin_name_result_not_start_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/林澈/09_林澈_ch03_lin_name_result_not_start_default.mp3",
+      "text": "你们修的是结果。但红灯不是从这里开始亮的。",
+      "model_role": "林澈",
+      "source": "新版改写/ch03_lin_name",
+      "duration_seconds": 5.04
+    },
+    {
+      "role": "林澈",
+      "role_index": 2,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/林澈/10_林澈_ch03_trace_intro_do_not_clean_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/林澈/10_林澈_ch03_trace_intro_do_not_clean_default.mp3",
+      "text": "不要清洗。不要清洗掉我们还没理解的误差。",
+      "model_role": "林澈",
+      "source": "新版拆分/ch03_trace_intro",
+      "duration_seconds": 3.72
+    },
+    {
+      "role": "程野",
+      "role_index": 4,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/程野/08_程野_ch03_yellow_banter_overtime_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/程野/08_程野_ch03_yellow_banter_overtime_default.mp3",
+      "text": "黄灯也算？你们复核模型室说话都这么让人想加班吗？",
+      "model_role": "程野",
+      "source": "新版补录/ch03_yellow_banter",
+      "duration_seconds": 5.42
+    },
+    {
+      "role": "程野",
+      "role_index": 5,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/程野/09_程野_ch03_trace_banter_praise_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/程野/09_程野_ch03_trace_banter_praise_default.mp3",
+      "text": "翻译一下：你干得还行。你看，更像夸了。",
+      "model_role": "程野",
+      "source": "新版补录/ch03_trace_banter",
+      "duration_seconds": 4.94
+    },
+    {
+      "role": "林澈",
+      "role_index": 4,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/林澈/12_林澈_ch03_yellow_banter_after_system_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/林澈/12_林澈_ch03_yellow_banter_after_system_default.mp3",
+      "text": "红灯出现时，很多事已经来不及复核。不是让你加班。是让你别把人排到系统以后。",
+      "model_role": "林澈",
+      "source": "新版补录/ch03_yellow_banter",
+      "duration_seconds": 7.42
+    },
+    {
+      "role": "林澈",
+      "role_index": 5,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/林澈/13_林澈_ch03_trace_lin_confirm_evidence_chain_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/林澈/13_林澈_ch03_trace_lin_confirm_evidence_chain_default.mp3",
+      "text": "证据链成立。灰潮不是随机袭击。它在测试城市系统如何处理少数、低频、手动介入的信号。",
+      "model_role": "林澈",
+      "source": "新版补录/ch03_trace_lin",
+      "duration_seconds": 10.38
+    },
+    {
+      "role": "林澈",
+      "role_index": 6,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/林澈/14_林澈_ch03_trace_chip_uncleaned_error_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/林澈/14_林澈_ch03_trace_chip_uncleaned_error_default.mp3",
+      "text": "这里面没有答案。只有一段没有被清洗的误差。",
+      "model_role": "林澈",
+      "source": "新版补录/ch03_trace_chip",
+      "duration_seconds": 4.08
+    },
+    {
+      "role": "林澈",
+      "role_index": 7,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/林澈/15_林澈_ch03_trace_banter_not_praise_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/林澈/15_林澈_ch03_trace_banter_not_praise_default.mp3",
+      "text": "不是夸。",
+      "model_role": "林澈",
+      "source": "新版补录/ch03_trace_banter",
+      "duration_seconds": 1.08
+    },
+    {
+      "role": "沈知遥",
+      "role_index": 1,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/沈知遥/09_沈知遥_ch08_tower_door_entrance_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/沈知遥/09_沈知遥_ch08_tower_door_entrance_default.mp3",
+      "text": "可以。入口不是让人立刻看完整座塔，是让人知道自己该往哪里走。",
+      "model_role": "沈知遥",
+      "source": "新版补录/沈知遥白塔拆分",
+      "duration_seconds": 5.48
+    },
+    {
+      "role": "沈知遥",
+      "role_index": 2,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/沈知遥/10_沈知遥_ch08_tower_question_three_positions_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/沈知遥/10_沈知遥_ch08_tower_question_three_positions_default.mp3",
+      "text": "因为人不会一次看完一座建筑。先被引进去，再愿意停一下，最后才真的看见它。",
+      "model_role": "沈知遥",
+      "source": "新版补录/沈知遥白塔拆分",
+      "duration_seconds": 5.82
+    },
+    {
+      "role": "沈知遥",
+      "role_index": 3,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/沈知遥/11_沈知遥_ch08_tower_corner_not_too_straight_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/沈知遥/11_沈知遥_ch08_tower_corner_not_too_straight_default.mp3",
+      "text": "这里不能太直。太直，人会像赶路一样走过去。",
+      "model_role": "沈知遥",
+      "source": "新版补录/沈知遥白塔拆分",
+      "duration_seconds": 7.16
+    },
+    {
+      "role": "沈知遥",
+      "role_index": 4,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/沈知遥/12_沈知遥_ch08_tower_window_pause_one_second_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/沈知遥/12_沈知遥_ch08_tower_window_pause_one_second_default.mp3",
+      "text": "你看，不是照得更亮就更好。刚好让人愿意停一秒，就够了。",
+      "model_role": "沈知遥",
+      "source": "新版补录/沈知遥白塔拆分",
+      "duration_seconds": 6.94
+    },
+    {
+      "role": "顾砚舟",
+      "role_index": 4,
+      "file": "/Users/a1-6/Desktop/6.20音频cv2/顾砚舟/12_顾砚舟_ch07_lamp_contact_dirty_default.mp3",
+      "source_file": "/Users/a1-6/Desktop/未来之城4_新CV补录40_default_2026-06-20/audio/顾砚舟/12_顾砚舟_ch07_lamp_contact_dirty_default.mp3",
+      "text": "对，就是这儿。工具好不好用，有时候就差这么点脏东西。",
+      "model_role": "顾砚舟",
+      "source": "可选补录/顾砚舟前置登场",
+      "duration_seconds": 5.86
+    }
+  ]
+}

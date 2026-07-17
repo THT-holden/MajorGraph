@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "title": "测评与知识库研究证据台账",
+  "updatedAt": "2026-07-16",
+  "method": "Agent Reach: Exa web_search_exa + doctor 确认可用后端",
+  "entries": [
+    {
+      "id": "interest-meta-2024",
+      "topic": "兴趣—专业一致性与学业结果",
+      "citation": "de Vries, N., Meeter, M., & Huizinga, M. (2024). Does interest fit between student and study program lead to better outcomes? A meta-analysis...",
+      "url": "https://doi.org/10.1016/j.edurev.2024.100619",
+      "use": "题库解释：兴趣匹配正向但较小；完整剖面更优；结果受个体差异调节。"
+    },
+    {
+      "id": "interest-hitrate-2020",
+      "topic": "兴趣量表预测专业/职业选择命中率",
+      "citation": "Hanna, A., & Rounds, J. (2020). How accurate are interest inventories? A quantitative review...",
+      "url": "https://doi.org/10.1037/bul0000269",
+      "use": "约 50.3% hit rate：有价值但不能单独决策。"
+    },
+    {
+      "id": "scct-25",
+      "topic": "SCCT 兴趣/选择/表现模型",
+      "citation": "Lent, R. W., & Brown, S. D. (2019). Social cognitive career theory at 25...",
+      "url": "https://stelar.edc.org/sites/default/files/2022-12/Social%20cognitive%20career%20theory%20at%2025_JVB_print%20online.pdf",
+      "use": "题库构念：自我效能、结果期待、支持与障碍。"
+    },
+    {
+      "id": "scct-measure",
+      "topic": "SCCT 构念测量指南",
+      "citation": "Lent, R. W., & Brown, S. D. (2006). On conceptualizing and assessing social cognitive constructs...",
+      "url": "https://doi.org/10.1177/1069072705281364",
+      "use": "领域特异编题，避免通用人格套用。"
+    },
+    {
+      "id": "moe-catalog-2026",
+      "topic": "教育部本科专业目录 2026",
+      "citation": "教育部《普通高等学校本科专业目录》",
+      "url": "http://www.moe.gov.cn/srcsite/A08/moe_1034/s3882/202604/W020260427440749576927.pdf",
+      "use": "九专业代码与谱系口径。"
+    },
+    {
+      "id": "ceeaa-standard",
+      "topic": "工程教育认证通用标准",
+      "citation": "中国工程教育专业认证协会 工程教育认证标准（毕业要求）",
+      "url": "https://csgpc.org/ueditor/php/upload/file/20240511/1715411712688535.pdf",
+      "use": "计算机情境题映射：问题分析、设计、研究、工具、伦理、终身学习。"
+    },
+    {
+      "id": "med-standard-2022",
+      "topic": "中国本科医学教育标准—临床医学（2022）",
+      "citation": "教育部临床医学专业认证工作委员会",
+      "url": "https://wcame.meduc.cn/uploads/soft/20230308/%E4%B8%AD%E5%9B%BD%E6%9C%AC%E7%A7%91%E5%8C%BB%E5%AD%A6%E6%95%99%E8%82%B2%E6%A0%87%E5%87%86%E2%80%94%E2%80%94%E4%B8%B4%E5%BA%8A%E5%8C%BB%E5%AD%A6%E4%B8%93%E4%B8%9A%EF%BC%882022%E7%89%88%EF%BC%89.pdf",
+      "use": "医学专业边界与科学/临床/社会/职业素养四域。"
+    },
+    {
+      "id": "pd-gutenberg",
+      "topic": "公版语料来源",
+      "citation": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/",
+      "use": "合法全文：过期版权作品；例如亚当·斯密《国富论》。"
+    },
+    {
+      "id": "pd-hathi",
+      "topic": "公版/开放数字书库",
+      "citation": "HathiTrust Digital Library",
+      "url": "https://www.hathitrust.org/",
+      "use": "公版判定与开放阅读；仍须逐书检查访问与版权状态。"
+    },
+    {
+      "id": "ragas",
+      "topic": "RAG 评测维度",
+      "citation": "Es et al. (2024). RAGAS: Automated Evaluation of Retrieval Augmented Generation. EACL Demo.",
+      "url": "https://aclanthology.org/2024.eacl-demo.16/",
+      "use": "faithfulness / answer relevance / context relevance；引用必须可追溯。"
+    }
+  ]
+}

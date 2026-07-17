@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>未来之城 · 原型档案馆</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="showcase/showcase.css?v=202606211805" />
+</head>
+<body class="blueprint-bg">
+<div style="position:fixed;left:12px;bottom:12px;z-index:9999">
+  <a href="../index.html" style="display:inline-block;padding:8px 12px;border-radius:999px;background:rgba(7,16,20,.78);border:1px solid rgba(255,255,255,.22);color:#eaf8fa;text-decoration:none;font:13px/1.2 system-ui">← 返回 MajorGraph</a>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="#home">
+    <span class="brand-mark">⌬</span>
+    <span class="brand-cn">未来之城</span>
+    <span class="brand-en">CITY OF FUTURES · ARCHIVE</span>
+  </a>
+  <nav class="tabs" id="tabs"></nav>
+  <a class="play-cta" id="gameLink" href="#">▶ 进入剧情</a>
+</header>
+
+<main id="main">
+  <!-- 首页：大图 + 文案逐帧混剪短片（3 秒一帧，连续淡入） -->
+  <section class="panel active" id="panel-home" data-tab="home">
+    <div class="home-montage tech-frame">
+      <div class="montage-layers" id="montageLayers"></div>
+      <div class="grid-overlay subtle"></div>
+      <div class="home-montage-shade"></div>
+      <div class="home-montage-copy">
+        <h1>在灰潮里，你仍要为热爱留一盏灯</h1>
+        <p class="hero-desc">高中生选专业 × AI 时代守初心 · 末日「未来之城」 · 燧与魁的双线叙事。</p>
+        <p class="home-montage-cap" id="montageCap"></p>
+        <div class="hero-actions">
+          <a class="btn primary" id="gameLink2" href="#">立即试玩 · 第一卷入城</a>
+        </div>
+      </div>
+      <div class="home-montage-code" id="montageCode">FCFM-MONTAGE</div>
+      <div class="montage-progress"><i id="montageProg"></i></div>
+    </div>
+    <div class="home-entries" id="homeEntries"></div>
+  </section>
+
+  <!-- 地图：交互俯瞰 + 三视图 + 城市图鉴 -->
+  <section class="panel" id="panel-map" data-tab="map">
+    <div class="section-head">
+      <h2><span class="hash">§01</span> 五大街区 · 总览图纸</h2>
+      <p>顺着俯瞰图上真实街区轮廓框选；点击查看节点透视与内景。</p>
+    </div>
+    <div class="map-layout">
+      <div class="map-stage tech-frame">
+        <img class="map-base" id="mapBase" alt="俯瞰图纸" />
+        <svg class="map-svg" id="mapSvg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="map-zone-labels" id="mapLabels"></div>
+        <div class="map-stamp" id="mapStamp">FCFM-MAP-BIRD · v006</div>
+      </div>
+    </div>
+
+    <div class="zone-detail" id="zoneDetail" hidden>
+      <div class="zone-detail-head">
+        <h3 id="zdName">·</h3>
+        <span class="code" id="zdCode">·</span>
+        <button type="button" class="btn ghost btn-sm" id="zdClose">关闭</button>
+      </div>
+      <div class="zone-detail-body">
+        <div class="zd-node tech-frame"><img id="zdNode" alt="节点透视" /><span class="sheet-tag" id="zdNodeTag">·</span></div>
+        <div class="zd-meta">
+          <p class="zd-desc" id="zdDesc"></p>
+          <p class="zd-ability"><label>能力方向</label><b id="zdAbility"></b></p>
+          <div class="zd-interiors" id="zdInteriors"></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section-block">
+      <div class="section-head"><h2><span class="hash">§02</span> 城市母版 · 三视图</h2><p>立面 / 剖透视 / 总平，与上方俯瞰图共同构成街区母版。</p></div>
+      <div class="quad-grid three-view" id="quadGrid"></div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-head"><h2><span class="hash">§03</span> 城市视角图鉴 · 12 帧</h2><p>从入城门桥到火种广场到灰潮长廊的环境基调。</p></div>
+      <div class="gallery-strip" id="galleryStrip"></div>
+    </section>
+  </section>
+
+  <!-- 人物 -->
+  <section class="panel" id="panel-characters" data-tab="characters">
+    <div class="section-head">
+      <h2><span class="hash">§04</span> 人物原型 · 街区档案</h2>
+      <p>按街区分组。点击 Q 版头像方框切换详情：左下 Q 版 · 中部设定文段 · 右侧大立绘。</p>
+    </div>
+
+    <nav class="char-district-nav" id="charDistrictNav"></nav>
+
+    <div class="char-stage tech-frame" id="charStage">
+      <div class="char-roster" id="charRoster"></div>
+      <article class="char-detail" id="charDetail"></article>
+    </div>
+  </section>
+
+  <!-- 纪念物 -->
+  <section class="panel" id="panel-mementos" data-tab="mementos">
+    <div class="section-head">
+      <h2><span class="hash">§05</span> 伙伴纪念物 · 三视图卷宗</h2>
+      <p>每件证物一句话注脚；同街区两两并置，图框统一技术绘风。</p>
+    </div>
+    <div class="memento-grid" id="mementoGrid"></div>
+  </section>
+
+  <!-- 薪火卡 -->
+  <section class="panel" id="panel-cards" data-tab="cards">
+    <div class="section-head">
+      <h2><span class="hash">§06</span> 薪火知识卡 · 蓝图卡背</h2>
+      <p>小游戏与问答收录的专业知识。每个街区先放出若干张，问号为待解锁条目。</p>
+    </div>
+    <div class="cards-wrap" id="cardGrid"></div>
+  </section>
+
+  <!-- 小说 -->
+  <section class="panel" id="panel-novel" data-tab="novel">
+    <div class="section-head">
+      <h2><span class="hash">§07</span> 小说正文 · 未来之城</h2>
+      <p>选择卷与章节阅读，共五卷。</p>
+    </div>
+    <div class="novel-layout">
+      <aside class="novel-side">
+        <div class="novel-vol-tabs" id="novelVolTabs"></div>
+        <div class="novel-chapters" id="novelChapters"></div>
+      </aside>
+      <article class="novel-reader tech-frame" id="novelReader">
+        <div class="novel-reader-head" id="novelReaderHead"></div>
+        <div class="novel-reader-body" id="novelReaderBody"></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" type="button" id="lbClose">✕</button>
+  <img id="lbImg" alt="" />
+  <div class="lb-cap" id="lbCap"></div>
+  <div class="lb-code" id="lbCode"></div>
+</div>
+
+<script charset="UTF-8" src="showcase/showcase-data.js?v=202606211805"></script>
+<script charset="UTF-8" src="showcase/archive-gen.js?v=202606211805"></script>
+<script charset="UTF-8" src="showcase/novel-content-gen.js?v=202606211805"></script>
+<script charset="UTF-8" src="showcase/showcase.js?v=202606211805"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>文献对话 · MajorGraph</title>
+<link rel="stylesheet" href="../shared/style.css" />
+<style>
+.chat-layout{display:grid;grid-template-columns:1fr;gap:16px;margin-top:12px}
+@media(min-width:900px){.chat-layout{grid-template-columns:1fr 280px}}
+.chat-log{min-height:180px;max-height:48vh;overflow:auto;margin:0 0 12px;padding:12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg2)}
+.chat-log p{margin:0 0 14px;line-height:1.7;white-space:pre-wrap}
+.chat-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between}
+.sources-panel{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg2);padding:12px;max-height:70vh;overflow:auto}
+.sources-panel h3{margin:0 0 8px;font-size:14px}
+.sources-panel .count{font-size:12px;color:var(--muted);margin-bottom:10px}
+.source-item{display:block;padding:8px 0;border-top:1px solid var(--line);font-size:12px;line-height:1.45;color:var(--ink);text-decoration:none}
+.source-item:first-of-type{border-top:0}
+.source-item:hover{color:var(--accent,#d8aa5b)}
+.source-item .sid{opacity:.65;font-size:11px}
+.source-item .sum{margin-top:4px;color:var(--muted)}
+.cite-block{margin-top:8px;padding:8px 10px;border-radius:8px;background:rgba(216,170,91,.08);border:1px solid rgba(216,170,91,.2);font-size:12px}
+.cite-block a{color:var(--accent,#d8aa5b);word-break:break-all}
+.mode-tag{font-size:11px;opacity:.7;margin-left:6px}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="../index.html">MajorGraph <b>专业星图</b></a>
+  <nav class="nav">
+    <a href="../index.html">首页</a>
+    <a href="../assessment/index.html">测评</a>
+    <a href="index.html" id="backLink">知识星球</a>
+    <a href="../novel/index.html">未来之城</a>
+  </nav>
+</div></div>
+<main class="wrap card" style="margin-top:32px;max-width:960px">
+  <div class="chat-head">
+    <div>
+      <div class="kicker" id="majorLabel">文献对话</div>
+      <h2 id="ttl" style="margin:.2em 0">文献对话</h2>
+    </div>
+    <a class="btn ghost" id="backExpert" href="index.html">返回专家卡</a>
+  </div>
+  <p class="muted" id="hint" style="max-width:36em"></p>
+  <div class="chat-layout">
+    <div>
+      <div class="chat-log" id="log"></div>
+      <input id="q" placeholder="例如：五要点是什么？旧城保护怎么看？" style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink)"/>
+      <button class="btn" style="margin-top:10px" id="send">发送</button>
+    </div>
+    <aside class="sources-panel" id="sourcesPanel">
+      <h3>来源</h3>
+      <div class="count" id="sourceCount">加载中…</div>
+      <div id="sourceList"></div>
+    </aside>
+  </div>
+</main>
+<script>
+(async function () {
+  const qs = new URLSearchParams(location.search);
+  const majorId = qs.get("major") || "architecture";
+  const expertName = qs.get("expert") || "";
+  const expertIndex = Number(qs.get("i") || "0");
+  const ARCH_MAP = {
+    "密斯·凡德罗": "mies",
+    "勒·柯布西耶": "corbusier",
+    "梁思成": "liang",
+    "贝聿铭": "pei",
+    "文丘里": "venturi",
+    "弗兰姆普敦": "frampton",
+    "扬·盖尔": "gehl",
+    "安藤忠雄": "ando"
+  };
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+  const logEl = document.getElementById("log");
+  const sourceList = document.getElementById("sourceList");
+  const sourceCount = document.getElementById("sourceCount");
+  const back = `index.html?major=${encodeURIComponent(majorId)}`;
+  document.getElementById("backLink").href = back;
+  document.getElementById("backExpert").href = back;
+
+  let atlas, major, expert, sourcesMeta = null;
+  try {
+    atlas = await fetch("/content/major_atlas/showcase.json").then(r => r.json());
+    major = atlas.majors.find(m => m.id === majorId) || atlas.majors[0];
+    expert = major.experts.find(e => e.name === expertName) || major.experts[expertIndex] || major.experts[0];
+  } catch (e) {
+    logEl.innerHTML = `<p>加载失败：${esc(e.message || e)}</p>`;
+    return;
+  }
+
+  const figureId = (major.id === "architecture" && ARCH_MAP[expert.name])
+    ? ARCH_MAP[expert.name]
+    : `showcase:${major.id}:${major.experts.indexOf(expert)}`;
+
+  document.getElementById("majorLabel").textContent = `${major.name} · ${expert.name}`;
+  document.getElementById("ttl").textContent = `与「${expert.name}」文献对话`;
+  document.title = `${expert.name} · 文献对话`;
+  document.getElementById("hint").textContent = expert.quote
+    ? `「${expert.quote}」`
+    : (major.agent?.style || "");
+
+  logEl.innerHTML = `<p class="muted" style="font-size:12px;margin-bottom:10px">公开文献分析视角，非本人发言。右侧可查看来源。</p><p><b>${esc(expert.name)}</b>\n${esc(expert.why || "可以开始提问。")}</p>`;
+
+  function renderSources(meta) {
+    sourcesMeta = meta;
+    if (!meta || !meta.sources || !meta.sources.length) {
+      sourceCount.textContent = "暂无扩展来源索引（仅展示语料）";
+      sourceList.innerHTML = "";
+      return;
+    }
+    sourceCount.textContent = `${meta.sourceCount} 条 · ${meta.skillActive ? "已启用视角 Skill" : "未启用 Skill"}`;
+    sourceList.innerHTML = meta.sources.map(s => {
+      const href = s.url || "#";
+      const external = href.startsWith("http") ? ` target="_blank" rel="noopener"` : "";
+      return `<a class="source-item" href="${esc(href)}"${external}>
+        <div><b>${esc(s.title || "未命名")}</b></div>
+        <div class="sid">${esc(s.source_id || "")} · ${esc(s.type || "")}</div>
+        <div class="sum">${esc(s.summary || "")}</div>
+      </a>`;
+    }).join("");
+  }
+
+  function renderCitations(citations) {
+    if (!citations || !citations.length) return "";
+    const items = citations.slice(0, 3).map(c => {
+      const url = c.url || c.source || "";
+      const label = c.title || c.source_id || "来源";
+      if (url && url.startsWith("http")) {
+        return `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`;
+      }
+      return esc(label);
+    }).join(" · ");
+    return `<div class="cite-block">${items}</div>`;
+  }
+
+  try {
+    const srcRes = await fetch(`/api/kg/sources?major=${encodeURIComponent(majorId)}&expert=${encodeURIComponent(expert.name)}`);
+    if (srcRes.ok) renderSources(await srcRes.json());
+    else sourceCount.textContent = "来源索引加载失败";
+  } catch (_) {
+    sourceCount.textContent = "来源索引不可用";
+  }
+
+  async function ask() {
+    const question = document.getElementById("q").value.trim();
+    if (!question) return;
+    document.getElementById("q").value = "";
+    logEl.innerHTML += `<p><b>你</b>\n${esc(question)}</p>`;
+    logEl.scrollTop = logEl.scrollHeight;
+    try {
+      const res = await fetch("/api/kg-chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          majorId: major.id,
+          figureId,
+          expertName: expert.name,
+          question,
+          showcase: {
+            name: expert.name,
+            role: expert.role,
+            work: expert.work,
+            quote: expert.quote,
+            why: expert.why,
+            agent: major.agent
+          }
+        })
+      });
+      const data = await res.json();
+      logEl.innerHTML += `<p><b>${esc(expert.name)}</b>\n${esc(data.reply || data.error || "无回复")}</p>`;
+      logEl.innerHTML += renderCitations(data.citations);
+      if (data.sourcesIndex) renderSources(data.sourcesIndex);
+    } catch (e) {
+      logEl.innerHTML += `<p><b>系统</b>\n暂时无法回复：${esc(e.message || e)}</p>`;
+    }
+    logEl.scrollTop = logEl.scrollHeight;
+  }
+
+  document.getElementById("send").onclick = ask;
+  document.getElementById("q").addEventListener("keydown", e => {
+    if (e.key === "Enter") ask();
+  });
+})();
+</script>
+</body>
+</html>
+

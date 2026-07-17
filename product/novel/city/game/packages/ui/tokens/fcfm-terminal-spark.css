@@ -1,0 +1,28 @@
+:root {
+  --fc-bg-void: #05070b;
+  --fc-panel-deep: rgba(9, 13, 18, 0.88);
+  --fc-panel-glass: rgba(17, 22, 29, 0.72);
+  --fc-panel-warm: rgba(58, 41, 18, 0.48);
+  --fc-line-soft: rgba(233, 225, 206, 0.16);
+  --fc-line-bright: rgba(255, 184, 91, 0.58);
+  --fc-line-cold: rgba(126, 184, 255, 0.52);
+  --fc-text-main: #f6f1e8;
+  --fc-text-muted: #a8a195;
+  --fc-spark: #f7a848;
+  --fc-spark-2: #ffd18a;
+  --fc-sequence: #7eb8ff;
+  --fc-sequence-deep: #172841;
+  --fc-success: #7ad9a3;
+  --fc-danger: #ef6a6a;
+  --fc-shadow-strong: 0 28px 80px rgba(0, 0, 0, 0.48);
+  --fc-shadow-warm: 0 0 26px rgba(247, 168, 72, 0.24);
+  --fc-radius-panel: 14px;
+  --fc-radius-control: 10px;
+  --fc-motion-fast: 160ms;
+  --fc-motion-mid: 280ms;
+  --fc-motion-long: 720ms;
+  --fc-font-ui: "PingFang SC", "Hiragino Sans GB", "Source Han Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --fc-font-dialogue: "LXGW WenKai Screen", "Songti SC", "STSong", "Noto Serif SC", "Kaiti SC", "STKaiti", "PingFang SC", serif;
+  --fc-font-cinematic: "FZKai-Z03", "Kaiti SC", "STKaiti", "LXGW WenKai Screen", "Songti SC", "STSong", "Noto Serif SC", serif;
+  --fc-font-mono: "SFMono-Regular", "JetBrains Mono", "IBM Plex Mono", "Menlo", monospace;
+}

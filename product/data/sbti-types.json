@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "name": "SBTI",
+  "note": "Space·Build·Think·Express 四轴魔改，非 MBTI 官方体系；仅供自我探索。",
+  "axes": [
+    { "pos": "S", "neg": "O", "posLabel": "空间", "negLabel": "人间", "rule": "SPA+AES vs EMP+EXP" },
+    { "pos": "B", "neg": "M", "posLabel": "动手", "negLabel": "推演", "rule": "PRA+PHY vs LOG+MEM" },
+    { "pos": "T", "neg": "F", "posLabel": "理性", "negLabel": "共情", "rule": "LOG vs EMP" },
+    { "pos": "I", "neg": "E", "posLabel": "内省", "negLabel": "外放", "rule": "MEM+AES vs EXP+EMP" }
+  ],
+  "types": {
+    "SBTI": { "name": "筑境师", "tagline": "先在脑子里建成，再落到纸上与现场。" },
+    "SBTE": { "name": "展境者", "tagline": "空间感强，也擅长把方案讲明白。" },
+    "SBFI": { "name": "感境者", "tagline": "对氛围与使用者感受异常敏锐。" },
+    "SBFE": { "name": "融境者", "tagline": "能把美感、功能与故事揉在一起。" },
+    "SMTI": { "name": "理境师", "tagline": "用结构与规范组织空间，冷静可靠。" },
+    "SMTE": { "name": "述境师", "tagline": "逻辑清楚，表达也利落。" },
+    "SMFI": { "name": "默境者", "tagline": "少说话，但看得细、想得深。" },
+    "SMFE": { "name": "问境者", "tagline": "爱追问为什么，也愿意听别人说。" },
+    "OBTI": { "name": "场域师", "tagline": "更关心人怎么用空间，而不是形式本身。" },
+    "OBTE": { "name": "协境者", "tagline": "擅长在团队里把想法对齐。" },
+    "OBFI": { "name": "暖境者", "tagline": "设计时总先想到谁在使用。" },
+    "OBFE": { "name": "桥境者", "tagline": "能在人与方案之间搭起沟通。" },
+    "OMTI": { "name": "策境师", "tagline": "偏策略与系统，适合规划与统筹。" },
+    "OMTE": { "name": "言策者", "tagline": "能把复杂约束讲成可执行的步骤。" },
+    "OMFI": { "name": "守境者", "tagline": "重视记忆、脉络与长期价值。" },
+    "OMFE": { "name": "传境者", "tagline": "既懂整理，也愿分享。" }
+  }
+}

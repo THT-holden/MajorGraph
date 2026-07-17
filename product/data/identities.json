@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "note": "通用身份池：跨专业复用。根据测评中最突出的能力维度判定一个‘通用身份’，结果展示为「身份 · 专业」。每个专业可在自己的数据里再定义隐藏身份(彩蛋)。",
+  "theory": "身份判定建立在八能力维度之上，并对应 Holland 职业兴趣(RIASEC) 与 Prediger 两大职业轴(人↔物 / 念↔据)，使趣味身份仍可追溯到职业心理学结构。",
+  "universal": [
+    { "ability": "SPA", "tag": "Spatialist", "name": "空间者", "verdict": "你天生用三维方式思考世界，脑子里随时能转动一个模型。", "axis": "物 · 据偏念" },
+    { "ability": "AES", "tag": "Aesthete", "name": "审美者", "verdict": "你对形式、光影与氛围有近乎本能的判断，且说得出为什么。", "axis": "念 · 偏人" },
+    { "ability": "PRA", "tag": "Maker", "name": "实干者", "verdict": "你相信‘做出来’胜过‘想出来’，手比嘴快。", "axis": "物 · 据" },
+    { "ability": "LOG", "tag": "Logician", "name": "推演者", "verdict": "你信因果胜过信感觉，喜欢把混乱拆成清楚的结构。", "axis": "据 · 偏物" },
+    { "ability": "EXP", "tag": "Storyteller", "name": "叙事者", "verdict": "你能把复杂的想法，讲成别人愿意听下去的故事。", "axis": "念 · 人" },
+    { "ability": "EMP", "tag": "Empath", "name": "共情者", "verdict": "你总是先看见人，再看见事，天然站在使用者那一边。", "axis": "人" },
+    { "ability": "MEM", "tag": "Archivist", "name": "拾忆者", "verdict": "你把世界整理成可随时调取的档案，靠积累取胜。", "axis": "据" },
+    { "ability": "PHY", "tag": "Marathoner", "name": "耐力者", "verdict": "你扛得住别人扛不住的强度，能把热情烧得很久。", "axis": "物" }
+  ],
+  "secondaryFlavor": {
+    "SPA": "再加一分空间感，", "AES": "再加一分审美直觉，", "PRA": "再加一分动手欲，",
+    "LOG": "再加一分逻辑，", "EXP": "再加一分表达欲，", "EMP": "再加一分共情，",
+    "MEM": "再加一分系统记忆，", "PHY": "再加一分耐力，"
+  },
+  "evidence": [
+    { "tag": "RIASEC", "ref": "Holland, J. L. (1997). Making Vocational Choices (3rd ed.).", "use": "身份与职业兴趣类型的对应。" },
+    { "tag": "Prediger 两轴", "ref": "Prediger, D. J. (1982). Dimensions Underlying Holland's Hexagon. JVB, 21, 259-287.", "use": "人↔物 / 念↔据 两轴，为身份提供职业心理学结构。" }
+  ]
+}

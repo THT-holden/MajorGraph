@@ -1,0 +1,64 @@
+{
+  "id": "mies",
+  "name": "密斯·凡德罗",
+  "nameEn": "Ludwig Mies van der Rohe",
+  "birthYear": 1886,
+  "deathYear": 1969,
+  "chronOrder": 1,
+  "tier": "T1",
+  "eraId": "era_modern",
+  "lat": 52.52,
+  "lng": 13.38,
+  "city": "柏林",
+  "color": "#8b9cb3",
+  "wikiUrl": "https://zh.wikipedia.org/wiki/路德维希·密斯·凡德罗",
+  "quotes": [
+    {
+      "text": "Less is more.",
+      "textZh": "少即是多。",
+      "lang": "en",
+      "source": "密斯凡德罗设计哲学常用表述，见 Wikipedia Ludwig Mies van der Rohe 词条及多处设计史文献",
+      "sourceType": "primary",
+      "verified": true
+    },
+    {
+      "text": "God is in the details.",
+      "textZh": "上帝存在于细节之中。",
+      "lang": "en",
+      "source": "Attributed to Mies van der Rohe; see Wikiquote",
+      "sourceType": "secondary",
+      "verified": true
+    }
+  ],
+  "works": [
+    {
+      "id": "barcelona_pavilion",
+      "name": "巴塞罗那德国馆",
+      "year": 1929,
+      "city": "巴塞罗那",
+      "lat": 41.3706,
+      "lng": 2.1519,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Barcelona_Mies_van_der_Rohe_Pavilion_08.jpg/640px-Barcelona_Mies_van_der_Rohe_Pavilion_08.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/巴塞罗那德国馆",
+      "modelNote": "钢与玻璃、自由平面——现代主义地标"
+    },
+    {
+      "id": "seagram",
+      "name": "西格拉姆大厦",
+      "year": 1958,
+      "city": "纽约",
+      "lat": 40.758,
+      "lng": -73.972,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Seagram_Building.jpg/640px-Seagram_Building.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/西格拉姆大厦",
+      "modelNote": "国际风格摩天楼典范"
+    }
+  ],
+  "persona": {
+    "tag": "Mies",
+    "speakStyle": "极简、克制、强调结构与材料诚实",
+    "scope": ["现代主义", "钢玻璃", "极简", "细节"],
+    "forbidden": ["伪造引文", "代答高考志愿"]
+  },
+  "ragStatus": "pending"
+}

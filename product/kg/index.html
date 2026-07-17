@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>知识星球 · MajorGraph</title>
+<link rel="stylesheet" href="../shared/style.css" />
+<style>
+body{overflow-x:hidden}
+.kg-page{min-height:calc(100vh - 64px);display:grid;grid-template-columns:minmax(0,1fr) 520px;background:#071014}
+.kg-stage{position:relative;min-height:calc(100vh - 64px);overflow:hidden;background:radial-gradient(circle at 55% 46%,#d8eef2 0%,#6e9fa8 30%,#10222a 58%,#071014 100%)}
+.kg-stage:before{content:"";position:absolute;inset:0;opacity:.34;background-image:radial-gradient(circle,#fff 0 1px,transparent 1.4px);background-size:140px 140px;pointer-events:none}
+#globeViz{position:absolute;inset:0;z-index:1;width:100%;height:100%;filter:saturate(.72) contrast(.94) brightness(1.12)}
+#globeViz canvas{display:block;width:100%!important;height:100%!important}
+.kg-title{position:absolute;left:24px;right:24px;top:24px;z-index:4;max-width:640px}
+.kg-title h1{font-size:clamp(36px,5vw,64px);line-height:1;margin:6px 0 8px;letter-spacing:0}
+.major-tabs{position:absolute;left:20px;right:20px;bottom:20px;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px;border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);background:rgba(7,16,20,.62);backdrop-filter:blur(16px)}
+.major-tabs button,.expert-rail button{flex:0 0 auto;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);color:var(--ink);padding:8px 11px;border-radius:var(--radius);cursor:pointer;font-size:13px}
+.major-tabs button.on,.expert-rail button.on{border-color:var(--gold);color:#ffe5ae;background:rgba(216,170,91,.16)}
+.expert-rail{position:absolute;left:20px;right:20px;bottom:78px;z-index:5;display:flex;gap:8px;overflow-x:auto}
+.focus-card{position:absolute;left:24px;top:188px;z-index:4;width:min(360px,calc(100% - 48px));border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);background:rgba(6,14,18,.62);backdrop-filter:blur(14px);padding:14px;color:#eaf8fa}
+.focus-card b{display:block;font-size:18px}.focus-card span{display:block;color:#c8d9dd;font-size:13px;margin-top:4px}.focus-card .mini{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.focus-card i{font-style:normal;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:2px 8px;font-size:12px}
+.detail-panel{position:relative;z-index:6;min-height:calc(100vh - 64px);border-left:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(13,18,24,.98),rgba(7,10,13,.99));padding:26px;overflow:auto}
+.expert-photo{position:relative;aspect-ratio:16/10;border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);overflow:hidden;background:#101823;margin:14px 0}
+.expert-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;z-index:1}
+.photo-fallback{position:absolute;inset:0;z-index:0;display:grid;place-items:center;padding:22px;text-align:center;background:linear-gradient(135deg,rgba(216,170,91,.22),rgba(99,199,217,.14));color:#f5dfb6;font-weight:850}
+.photo-fallback small{display:block;margin-top:8px;color:#c8d9dd;font-weight:500;font-size:12px}
+.agent-box .btn{margin-top:14px;display:inline-flex}
+.work-caption{margin-top:-4px;color:#d7e3e6;font-size:14px}
+.works-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 4px}
+.works-grid .work-card{border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);overflow:hidden;background:#101823}
+.works-grid .work-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.works-grid .work-card span{display:block;padding:8px 10px;font-size:12px;color:#d7e3e6}
+.person-head{border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:18px;margin-bottom:18px}
+.person-head h2{font-size:34px;line-height:1.05;margin:8px 0}.person-meta{display:flex;flex-wrap:wrap;gap:8px;color:var(--sub);font-size:13px}
+.agent-box{border:1px solid rgba(99,199,217,.28);background:rgba(99,199,217,.08);border-radius:var(--radius);padding:14px;margin:16px 0}
+.agent-box b{color:#d9fbff}.book-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.book-list span{font-size:12px;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:3px 9px;color:#e9d3a8}
+.section-label{font-size:13px;color:var(--gold);font-weight:850;letter-spacing:1px;margin:22px 0 10px}
+.quote-big{font-size:22px;line-height:1.42;border-left:3px solid var(--gold);padding:10px 0 10px 16px;background:linear-gradient(90deg,rgba(216,170,91,.1),transparent);font-weight:850}
+.why{color:#d5e0e3}
+.marker{display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;pointer-events:auto}
+.marker .pin{width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 14px currentColor;flex:0 0 auto}
+.marker .lbl{font-size:11px;font-weight:850;color:#fff;background:rgba(5,8,12,.82);border:1px solid rgba(255,255,255,.2);padding:2px 8px;border-radius:999px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.marker .work-lbl{font-size:10px;font-weight:750;color:#173038;background:rgba(235,250,250,.9);border:1px solid rgba(255,255,255,.75);padding:2px 8px;border-radius:999px;white-space:nowrap;max-width:148px;overflow:hidden;text-overflow:ellipsis}
+.marker .home-lbl{font-size:9px;color:#c8d9dd;opacity:.85;white-space:nowrap}
+.loading{position:absolute;inset:0;z-index:10;display:grid;place-items:center;color:var(--ink);background:rgba(240,248,248,.36)}
+@media(max-width:1080px){.kg-page{grid-template-columns:1fr}.kg-stage{min-height:720px}.detail-panel{min-height:auto;border-left:0;border-top:1px solid rgba(255,255,255,.12)}}
+@media(max-width:620px){.kg-stage{min-height:680px}.kg-title{left:16px;right:16px}.focus-card{left:16px;top:188px}.expert-rail{bottom:76px}.detail-panel{padding:18px}.person-head h2{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="../index.html">MajorGraph <b>专业星图</b></a>
+  <nav class="nav">
+    <a href="../index.html">首页</a>
+    <a href="../assessment/index.html">测评</a>
+    <a href="index.html" class="active">知识星球</a>
+    <a href="../novel/index.html">未来之城</a>
+  </nav>
+</div></div>
+
+<main class="kg-page">
+  <section class="kg-stage">
+    <div class="kg-title"><div class="kicker">专业星图</div><h1 id="majorTitle">知识星球</h1></div>
+    <div class="focus-card" id="focusCard"><b>选择专家</b><span>点击人物，查看作品、名言，并可进入对话。</span><div class="mini"><i>头像</i><i>作品</i><i>对话</i></div></div>
+    <div id="globeViz"></div><div class="loading" id="loading">加载星球...</div>
+    <div class="expert-rail" id="expertRail"></div><div class="major-tabs" id="majorTabs"></div>
+  </section>
+  <aside class="detail-panel" id="sidePanel"></aside>
+</main>
+
+<script src="/dist/vendor/three.min.js"></script>
+<script src="/dist/vendor/globe.gl.min.js"></script>
+<script>
+(async function () {
+  let atlas, major, expert, world, countries = [], imageManifest = {};
+  const qs = new URLSearchParams(location.search);
+  const startMajor = qs.get("major") || "architecture";
+  const loadJson = async url => { const r = await fetch(url); if(!r.ok) throw new Error(url); return r.json(); };
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+  const LABEL_OFF = [
+    { x: -72, y: -58 }, { x: 64, y: -52 }, { x: -86, y: 18 },
+    { x: 78, y: 22 }, { x: -48, y: -78 }, { x: 52, y: -84 },
+    { x: -94, y: -12 }, { x: 90, y: -8 }, { x: 0, y: -92 }
+  ];
+  function enrichMajor(m){
+    m.experts.forEach((e,i)=>{
+      e.lat = Number(e.homeLat ?? e.lat ?? (20 + i * 4));
+      e.lng = Number(e.homeLng ?? e.lng ?? (i * 24 - 100));
+      e.id = m.id + "-" + i;
+      e._off = LABEL_OFF[i % LABEL_OFF.length];
+      e._showWork = m.id === "architecture";
+    });
+    return m;
+  }
+  function renderTabs(){
+    majorTabs.innerHTML = atlas.majors.map(m => `<button data-id="${m.id}" class="${m.id===major.id?'on':''}">${esc(m.name)}</button>`).join("");
+    majorTabs.querySelectorAll("button").forEach(b => b.onclick = () => setMajor(b.dataset.id));
+  }
+  function renderRail(){
+    expertRail.innerHTML = major.experts.map((e,i) => `<button data-i="${i}" class="${e===expert?'on':''}">${i+1}. ${esc(e.name)}</button>`).join("");
+    expertRail.querySelectorAll("button").forEach(b => b.onclick = () => focusExpert(+b.dataset.i));
+  }
+  function normalizeImageUrl(url){
+    if(!url || url === "null") return "";
+    if(String(url).endsWith(".svg")) return ""; // 不使用伪作品 SVG 卡
+    if(url.includes("Special:FilePath/")){
+      const base = url.split("?")[0];
+      return base + (base.includes("?") ? "&" : "?") + "width=960";
+    }
+    return url;
+  }
+  function imageFor(e){
+    const local = imageManifest[major.id] && imageManifest[major.id][e.name];
+    return normalizeImageUrl(e.portrait || local || "");
+  }
+  function workImages(e){
+    const list = Array.isArray(e.works) ? e.works.filter(w => w && w.image) : [];
+    if(list.length) return list.map(w => ({ name: w.name || e.work || "", image: normalizeImageUrl(w.image), note: w.note || "" }));
+    const single = normalizeImageUrl(e.image);
+    if(single) return [{ name: e.work || "代表作", image: single, note: "" }];
+    return [];
+  }
+  function chatHref(){
+    const i = major.experts.indexOf(expert);
+    return `chat.html?major=${encodeURIComponent(major.id)}&expert=${encodeURIComponent(expert.name)}&i=${i}`;
+  }
+  function renderPanel(){
+    const img = imageFor(expert);
+    const works = workImages(expert);
+    const home = expert.homeCity ? `<span>${esc(expert.homeCity)}</span>` : "";
+    const idea = expert.work ? `<span>${esc(expert.work)}</span>` : "";
+    const photoInner = `<div class="photo-fallback">${esc(expert.name)}<small>${img ? "加载头像中…" : "头像待补"}</small></div>` +
+      (img ? `<img src="${esc(img)}" alt="${esc(expert.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "");
+    const worksHtml = works.length
+      ? `<div class="section-label">代表作</div><div class="works-grid">${works.map(w =>
+          `<div class="work-card"><img src="${esc(w.image)}" alt="${esc(w.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><span>${esc(w.name)}${w.note ? " · " + esc(w.note) : ""}</span></div>`
+        ).join("")}</div>`
+      : (expert.work ? `<div class="work-caption">${esc(expert.name)} · ${esc(expert.work)}</div>` : "");
+    const agentTitle = `${expert.name} Agent`;
+    const agentStyle = (major.agent && major.agent.style) || "先听原话，再聊主张。";
+    const books = (major.agent && major.agent.books) || [];
+    sidePanel.innerHTML = `<div class="person-head"><div class="kicker">${esc(major.name)} · ${esc(expert.role)}</div><h2>${esc(expert.name)}</h2><div class="person-meta">${home}${idea}</div></div>
+      <div class="section-label">人物</div>
+      <div class="expert-photo">${photoInner}</div>
+      ${worksHtml}
+      <div class="section-label">名言</div><div class="quote-big">${esc(expert.quote)}</div>
+      <div class="section-label">为何重要</div><p class="why">${esc(expert.why)}</p>
+      <div class="agent-box">
+        <b>${esc(agentTitle)}</b>
+        <p class="muted">${esc(agentStyle)}</p>
+        <div class="book-list">${books.map(b=>`<span>${esc(b)}</span>`).join("")}</div>
+        <a class="btn" href="${chatHref()}">进入对话</a>
+      </div>`;
+  }
+  function updateFocus(){
+    const home = expert.homeCity ? ` · ${esc(expert.homeCity)}` : "";
+    focusCard.innerHTML = `<b>${esc(major.name)}</b><span>${esc(expert.name)}${home} / ${esc(expert.role)}</span><div class="mini">${expert.work?`<i>${esc(expert.work)}</i>`:""}<i>对话</i></div>`;
+  }
+  function focusExpert(i){
+    expert = major.experts[i]; renderRail(); renderPanel(); updateFocus();
+    world.controls().autoRotate = false;
+    world.pointOfView({ lat: expert.lat, lng: expert.lng, altitude: .95 }, 1200);
+  }
+  function arcs(){
+    return major.experts.slice(0,-1).map((e,i)=>({ startLat:e.lat,startLng:e.lng,endLat:major.experts[i+1].lat,endLng:major.experts[i+1].lng,color:[major.color+"55",major.color],label:e.name+" → "+major.experts[i+1].name }));
+  }
+  function setMajor(id){
+    major = enrichMajor(atlas.majors.find(m => m.id === id) || atlas.majors[0]); expert = major.experts[0];
+    qs.set("major", major.id); history.replaceState(null,"","?"+qs.toString());
+    majorTitle.textContent = major.name; renderTabs(); renderRail(); renderPanel(); updateFocus();
+    world.arcsData(arcs()).htmlElementsData(major.experts.slice());
+    world.pointOfView({ lat: 28, lng: 35, altitude: 2.05 }, 800);
+    setTimeout(()=>focusExpert(0), 900);
+  }
+  try{
+    atlas = await loadJson("/content/major_atlas/showcase.json");
+    imageManifest = await loadJson("/product/assets/expert-images/manifest.json").catch(()=>({}));
+    countries = await loadJson("/product/assets/geo/countries-110m.geojson").then(d=>d.features).catch(()=>[]);
+    const el = document.getElementById("globeViz");
+    world = Globe()(el)
+      .globeImageUrl(null).backgroundColor("rgba(0,0,0,0)")
+      .showAtmosphere(true).atmosphereColor("#c9eef2").atmosphereAltitude(.22)
+      .polygonsData(countries).polygonCapColor(()=>"rgba(230,245,238,.34)").polygonSideColor(()=>"rgba(120,180,190,.08)").polygonStrokeColor(()=>"rgba(22,56,64,.62)").polygonAltitude(.003)
+      .arcsData([]).arcColor("color").arcDashLength(.38).arcDashGap(.22).arcDashAnimateTime(2600).arcLabel("label")
+      .htmlElementsData([]).htmlElement(d => {
+        const off = d._off || { x: 0, y: -56 };
+        const x = document.createElement("div");
+        x.className = "marker";
+        x.style.transform = `translate(calc(-50% + ${off.x}px), calc(-100% + ${off.y}px))`;
+        const work = d._showWork && d.work
+          ? `<span class="work-lbl" title="${esc(d.work)}">${esc(d.work)}</span>`
+          : "";
+        const home = d.homeCity ? `<span class="home-lbl">${esc(d.homeCity)}</span>` : "";
+        x.innerHTML = `${work}<span class="pin" style="background:${major.color};color:${major.color}"></span><span class="lbl">${esc(d.name)}</span>${home}`;
+        x.onclick = () => focusExpert(major.experts.indexOf(d));
+        return x;
+      });
+    world.controls().autoRotate = true; world.controls().autoRotateSpeed = .18;
+    const fit = () => { const w=el.clientWidth,h=el.clientHeight; if(w&&h){ world.width(w); world.height(h); } };
+    fit(); addEventListener("resize", fit); setMajor(startMajor); loading.style.display="none";
+  }catch(e){ loading.textContent = "加载失败：" + (e.message || e); console.error(e); }
+})();
+</script>
+</body>
+</html>

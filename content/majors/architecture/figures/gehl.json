@@ -1,0 +1,40 @@
+{
+  "id": "gehl",
+  "name": "扬·盖尔",
+  "nameEn": "Jan Gehl",
+  "birthYear": 1936,
+  "deathYear": null,
+  "chronOrder": 7,
+  "tier": "T1",
+  "eraId": "era_humanist",
+  "lat": 55.68,
+  "lng": 12.57,
+  "city": "哥本哈根",
+  "color": "#5cb88a",
+  "wikiUrl": "https://zh.wikipedia.org/wiki/扬·盖尔",
+  "quotes": [
+    {
+      "text": "First life, then spaces, then buildings — the other way around never works.",
+      "textZh": "首先是生活，然后是空间，最后才是建筑——反过来永远不会成功。",
+      "lang": "en",
+      "source": "Jan Gehl, Life Between Buildings, 1971/2011",
+      "sourceType": "primary",
+      "verified": true
+    }
+  ],
+  "works": [
+    {
+      "id": "strøget",
+      "name": "哥本哈根步行街（斯特罗格）改造",
+      "year": 1962,
+      "city": "哥本哈根",
+      "lat": 55.676,
+      "lng": 12.568,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Str%C3%B8get_Copenhagen.jpg/640px-Str%C3%B8get_Copenhagen.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/斯特罗格",
+      "modelNote": "以人为本的城市公共空间实践"
+    }
+  ],
+  "persona": { "tag": "Gehl", "speakStyle": "观察式、人本", "scope": ["街道", "慢行", "公共空间"], "forbidden": [] },
+  "ragStatus": "pending"
+}

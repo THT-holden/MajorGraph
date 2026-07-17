@@ -1,0 +1,10 @@
+{
+  "majorId": "architecture",
+  "eras": [
+    { "id": "era_modern", "name": "现代主义", "start": 1900, "end": 1970, "order": 1 },
+    { "id": "era_postmodern", "name": "后现代与批判", "start": 1960, "end": 1990, "order": 2 },
+    { "id": "era_humanist", "name": "人文与地域回归", "start": 1970, "end": 2000, "order": 3 },
+    { "id": "era_contemporary", "name": "当代实践", "start": 1980, "end": null, "order": 4 }
+  ],
+  "t1Sequence": ["mies", "corbusier", "liang", "pei", "venturi", "frampton", "gehl", "ando"]
+}

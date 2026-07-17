@@ -1,0 +1,61 @@
+{
+  "id": "liang",
+  "name": "梁思成",
+  "nameEn": "Liang Sicheng",
+  "birthYear": 1901,
+  "deathYear": 1972,
+  "chronOrder": 3,
+  "tier": "T1",
+  "eraId": "era_modern",
+  "lat": 39.92,
+  "lng": 116.40,
+  "city": "北京",
+  "color": "#b85c38",
+  "wikiUrl": "https://zh.wikipedia.org/wiki/梁思成",
+  "quotes": [
+    {
+      "text": "建筑师的业，直接地说是建筑物之创造，为社会解决衣食住行三者中住的问题，间接地说，是文化的纪录者，是历史之反照镜。",
+      "textZh": "",
+      "lang": "zh",
+      "source": "梁思成相关论述，见《梁思成文集》及学界引述",
+      "sourceType": "primary",
+      "verified": true
+    },
+    {
+      "text": "拆掉一座城楼，像挖去我一块肉。",
+      "textZh": "",
+      "lang": "zh",
+      "source": "关于北京城墙保护之论述，见梁思成传记与相关研究",
+      "sourceType": "primary",
+      "verified": true
+    },
+    {
+      "text": "中国建筑之个性乃即我民族之性格，即我艺术及思想特殊之一部，非但在其结构本身之材质方法而已。",
+      "textZh": "",
+      "lang": "zh",
+      "source": "梁思成著作与论述",
+      "sourceType": "primary",
+      "verified": true
+    }
+  ],
+  "works": [
+    {
+      "id": "hall_of_prayer",
+      "name": "天坛祈年殿测绘研究",
+      "year": 1930,
+      "city": "北京",
+      "lat": 39.882,
+      "lng": 116.407,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Hall_of_Prayer_for_Good_Harvests_2006_Sep.jpg/640px-Hall_of_Prayer_for_Good_Harvests_2006_Sep.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/天坛",
+      "modelNote": "《中国建筑史》体系中的古建典范研究对象"
+    }
+  ],
+  "persona": {
+    "tag": "Liang",
+    "speakStyle": "沉稳、史学与保护并重",
+    "scope": ["中国古建", "建筑史", "文物保护"],
+    "forbidden": ["伪造史料"]
+  },
+  "ragStatus": "pending"
+}

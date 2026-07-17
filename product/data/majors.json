@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "note": "测评入口专业索引。建筑与计算机可完整测评；其余专业先进入星球展示，题库按 RESEARCH_FOUNDATION 逐个补齐。",
+  "catalogSource": "教育部《普通高等学校本科专业目录（2026年）》",
+  "categories": [
+    { "id": "architecture", "name": "建筑类", "code": "0828", "district": "空间、城市、建造", "color": "#d8aa5b", "status": "ready", "tagline": "研究人如何居住、聚集、纪念与行动。", "file": "majors/architecture.json" },
+    { "id": "computer_science", "name": "计算机类", "code": "0809", "district": "算法、系统、智能", "color": "#63c7d9", "status": "ready", "tagline": "把问题翻译成可计算的系统。", "file": "majors/computer_science.json" },
+    { "id": "economics", "name": "经济学类", "code": "0201", "district": "选择、市场、制度", "color": "#f0c98c", "status": "coming", "tagline": "研究约束下的选择与秩序。" },
+    { "id": "clinical_medicine", "name": "临床医学类", "code": "1002", "district": "人体、疾病、诊疗", "color": "#78c98d", "status": "coming", "tagline": "把知识变成诊断与照护。" },
+    { "id": "law", "name": "法学类", "code": "0301", "district": "规则、权利、秩序", "color": "#8fb3ff", "status": "coming", "tagline": "用规则处理冲突与权力。" },
+    { "id": "education", "name": "教育学类", "code": "0401", "district": "学习、发展、成长", "color": "#c9a8ff", "status": "coming", "tagline": "研究人如何学习和成长。" },
+    { "id": "psychology", "name": "心理学类", "code": "0711", "district": "心智、行为、测量", "color": "#ff9bb3", "status": "coming", "tagline": "理解感知、情绪与行为。" },
+    { "id": "design", "name": "设计学类", "code": "1305", "district": "形式、体验、媒介", "color": "#ffb86c", "status": "coming", "tagline": "把功能和体验转为形式。" },
+    { "id": "environment", "name": "环境科学与工程类", "code": "0825", "district": "生态、污染、治理", "color": "#7edb9a", "status": "coming", "tagline": "监测、修复与治理环境问题。" }
+  ]
+}

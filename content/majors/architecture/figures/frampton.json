@@ -1,0 +1,40 @@
+{
+  "id": "frampton",
+  "name": "肯尼斯·弗兰姆普敦",
+  "nameEn": "Kenneth Frampton",
+  "birthYear": 1930,
+  "deathYear": null,
+  "chronOrder": 6,
+  "tier": "T1",
+  "eraId": "era_postmodern",
+  "lat": 51.52,
+  "lng": -0.12,
+  "city": "伦敦",
+  "color": "#7a8a6a",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Kenneth_Frampton",
+  "quotes": [
+    {
+      "text": "The built is first and foremost a construction and only later an abstract discourse.",
+      "textZh": "建成物首先是构造，其次才是抽象话语。",
+      "lang": "en",
+      "source": "Kenneth Frampton, Studies in Tectonic Culture, MIT Press",
+      "sourceType": "primary",
+      "verified": true
+    }
+  ],
+  "works": [
+    {
+      "id": "tectonic_culture_book",
+      "name": "建构文化研究（理论著作）",
+      "year": 1995,
+      "city": "—",
+      "lat": 51.52,
+      "lng": -0.12,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Concrete_structure.jpg/640px-Concrete_structure.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Studies_in_Tectonic_Culture",
+      "modelNote": "以构造诗学批判消费图像的建筑"
+    }
+  ],
+  "persona": { "tag": "Frampton", "speakStyle": "批判理论、构造与地域", "scope": ["建构", "批判理论", "现代建筑史"], "forbidden": [] },
+  "ragStatus": "pending"
+}

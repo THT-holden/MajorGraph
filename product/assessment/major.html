@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>专业契合度测评</title>
+<link rel="stylesheet" href="../shared/style.css" />
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="../index.html">MajorGraph <b>专业星图</b></a>
+  <nav class="nav">
+    <a href="../index.html">首页</a>
+    <a href="index.html" class="active">测评</a>
+    <a href="../kg/index.html">知识星球</a>
+    <a href="../novel/index.html">未来之城</a>
+  </nav>
+</div></div>
+
+<main class="wrap" id="app" style="padding-top:40px"></main>
+<footer class="footer wrap" id="evi"></footer>
+
+<script src="../shared/app.js"></script>
+<script>
+let MAJOR=null, AB=null, ANSWERS={}, IDX=0, NAME="", COMMON=null, IDENT=null, SBTI=null, BOUNDARY=0, COMMON_TITLE="先认识一下你自己";
+
+async function boot(){
+  const id = APP.qs("id") || "architecture";
+  AB = (await APP.load("../data/abilities.json")).dimensions;
+  IDENT = await APP.load("../data/identities.json");
+  SBTI = await APP.load("../data/sbti-types.json");
+  COMMON = await APP.load("../data/common-questions.json");
+  const majors = await APP.load("../data/majors.json");
+  const meta = majors.categories.find(m=>m.id===id);
+  MAJOR = await APP.load("../data/" + (meta?meta.file:("majors/"+id+".json")));
+  COMMON_TITLE = COMMON.sectionTitle || COMMON_TITLE;
+  BOUNDARY = COMMON.questions.length;
+  MAJOR.assessment.questions = COMMON.questions.concat(MAJOR.assessment.questions);
+  if (APP.qs("view") === "letter") {
+    const saved = APP.loadAssessment(MAJOR.id);
+    if (saved && saved.letter) { renderSavedLetter(saved); renderEvidence(); return; }
+  }
+  renderIntro();
+  renderEvidence();
+}
+function sectionOf(i){ return i < BOUNDARY ? COMMON_TITLE : (MAJOR.assessment.sectionTitle || MAJOR.name); }
+function typeBadge(q){ return q.typeLabel || (q.type==="forced"?"二选一":q.type==="task"?"偏好":"情境判断"); }
+
+function renderIntro(){
+  const app = APP.$("#app");
+  const n = MAJOR.assessment.questions.length;
+  app.innerHTML = `
+    <div class="kicker">${APP.esc(MAJOR.name)} · ${APP.esc(MAJOR.code)}</div>
+    <h1 style="margin:.2em 0 .3em">${APP.esc(MAJOR.name)}测评</h1>
+    <p class="muted" style="max-width:520px">${APP.esc(MAJOR.assessment.intro)}</p>
+    <div class="pill-row">${MAJOR.coreAbilities.map(a=>`<span class="tag on">${APP.esc((AB.find(x=>x.id===a)||{}).name||a)}</span>`).join("")}</div>
+    <div class="card" style="margin:16px 0 20px;max-width:420px">
+      <label class="muted" style="font-size:14px">称呼（可留空）</label>
+      <input id="nameInput" placeholder="小林" style="width:100%;margin-top:8px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:15px"/>
+    </div>
+    <button class="btn" onclick="start()">开始（${n} 题）</button>`;
+}
+
+function start(){
+  NAME = (APP.$("#nameInput")||{}).value || "";
+  IDX = 0; ANSWERS = {};
+  renderQ();
+}
+
+function renderQ(){
+  const qs = MAJOR.assessment.questions;
+  const q = qs[IDX];
+  const app = APP.$("#app");
+  app.innerHTML = `
+    <div class="q-head">
+      <div class="progress"><i style="width:${(IDX/qs.length)*100}%"></i></div>
+      <span class="muted">${IDX+1}/${qs.length}</span>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;margin-top:14px;flex-wrap:wrap">
+      <span class="tag">${APP.esc(sectionOf(IDX))}</span>
+      <span class="tag on">${APP.esc(typeBadge(q))}</span>
+      ${q.time?`<span class="kicker">${APP.esc(q.time)}</span>`:''}
+    </div>
+    <div class="scene">${APP.esc(q.scene)}</div>
+    <div class="hintline">${APP.esc(q.hint||"")}</div>
+    <div id="opts"></div>
+    ${IDX>0?'<button class="btn ghost" onclick="back()" style="margin-top:10px">上一题</button>':''}`;
+  const opts = APP.$("#opts");
+  q.options.forEach((o,i)=>{
+    const b = APP.el("button","opt",APP.esc(o.t));
+    b.onclick=()=>{ ANSWERS[q.id]=i; next(); };
+    opts.appendChild(b);
+  });
+}
+function next(){ IDX++; (IDX>=MAJOR.assessment.questions.length)?renderResult():renderQ(); }
+function back(){ if(IDX>0){IDX--; renderQ();} }
+
+function persistResult(r, id, letter, sbti){
+  APP.saveAssessment(MAJOR.id, {
+    letter,
+    scorePct: r.scorePct,
+    identityName: id.primary.name,
+    identityTag: id.primary.tag,
+    sbtiCode: sbti.code,
+    sbtiName: sbti.name,
+    name: NAME,
+    bandLabel: r.band.label || "",
+  });
+}
+
+function renderSavedLetter(saved){
+  const app = APP.$("#app");
+  const sbtiLine = saved.sbtiCode ? `${APP.esc(saved.sbtiCode)} · ${APP.esc(saved.sbtiName || "")}` : "";
+  app.innerHTML = `
+    <div class="kicker">结果信</div>
+    <h1 style="margin:.2em 0 .3em">${APP.esc(MAJOR.name)}</h1>
+    ${sbtiLine ? `<p class="muted">SBTI ${sbtiLine}</p>` : ""}
+    <p class="muted">${saved.scorePct != null ? (saved.scorePct + " 分") : ""}${saved.bandLabel ? " · " + APP.esc(saved.bandLabel) : ""}</p>
+    <div class="sec"><div class="letter">${APP.esc(saved.letter)}</div></div>
+    <div class="sec center">
+      <a class="btn" href="../kg/index.html?major=${APP.esc(MAJOR.id)}">去知识星球</a>
+      <div style="margin-top:18px"><button class="btn ghost" onclick="renderIntro()">重新测评</button></div>
+    </div>`;
+}
+
+function renderResult(){
+  const r = APP.scoreAssessment(MAJOR, ANSWERS);
+  const id = APP.resolveIdentity(MAJOR, r, ANSWERS, IDENT);
+  const sbti = APP.resolveSBTI(r.abilities, SBTI);
+  const letter = APP.buildLetter(MAJOR, r, NAME, AB, id, sbti);
+  persistResult(r, id, letter, sbti);
+  const app = APP.$("#app");
+  const P = id.primary;
+  app.innerHTML = `
+    <div class="kicker">测评结果</div>
+    <h1 style="margin:.2em 0 .3em">${APP.esc(MAJOR.name)}</h1>
+    <div class="card" style="border-color:${MAJOR.color};background:linear-gradient(135deg,#221c12,#1a1f2b)">
+      <span class="tag on" style="border-color:#e8b84a;color:#e8b84a">SBTI ${APP.esc(sbti.code)}</span>
+      <h2 style="margin:.2em 0 .15em;font-size:26px">${APP.esc(sbti.name)}</h2>
+      <p style="margin:0;font-size:15px;line-height:1.7;color:#e8dcc8">${APP.esc(sbti.tagline)}</p>
+    </div>
+    <div class="card" style="margin-top:14px">
+      ${P.hidden?'<span class="tag on">隐藏身份</span>':'<span class="tag">今日身份</span>'}
+      <div style="font-size:13px;color:${MAJOR.color};margin-top:6px">${APP.esc(P.tag)}</div>
+      <h3 style="margin:.2em 0">${APP.esc(P.name)}</h3>
+      <p class="muted" style="margin:0">${APP.esc(P.verdict)}</p>
+    </div>
+    <div class="radar-wrap" style="margin-top:18px">
+      <canvas class="radar" style="width:280px;height:280px"></canvas>
+      <div>
+        <div class="scorebig">${r.scorePct}<span style="font-size:20px">/100</span></div>
+        <div class="band" style="color:${MAJOR.color}">${APP.esc(r.band.label||"")}</div>
+        <div class="pill-row">${r.top.map(t=>{const a=AB.find(x=>x.id===t[0])||{};return `<span class="tag on">${APP.esc(a.name||t[0])}</span>`;}).join("")}</div>
+      </div>
+    </div>
+    <div class="sec"><h2>给你的一封信</h2><div class="letter">${APP.esc(letter)}</div></div>
+    <div class="sec center">
+      <a class="btn" href="../kg/index.html?major=${APP.esc(MAJOR.id)}">进入知识星球</a>
+      <div style="margin-top:18px"><button class="btn ghost" onclick="renderIntro()">重新测一次</button></div>
+    </div>`;
+  const cv = APP.$("canvas.radar");
+  const vals={}; AB.forEach(a=>vals[a.id]=Math.max(0,(r.abilities[a.id]||0)));
+  APP.drawRadar(cv, AB, vals, 6, MAJOR.color);
+}
+
+function renderEvidence(){
+  const f = APP.$("#evi");
+  f.innerHTML = "测评设计依据： " + MAJOR.evidence.map(e=>`${APP.esc(e.tag)}（${APP.esc(e.ref)}）`).join(" ｜ ");
+}
+boot();
+</script>
+</body>
+</html>

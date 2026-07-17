@@ -1,0 +1,23 @@
+{
+  "majorId": "architecture",
+  "name": "建筑类",
+  "color": "#c9a063",
+  "t1Sequence": ["mies", "corbusier", "liang", "pei", "venturi", "frampton", "gehl", "ando"],
+  "figures": ["mies", "corbusier", "liang", "pei", "venturi", "frampton", "gehl", "ando"],
+  "edges": [
+    { "from": "mies", "to": "corbusier", "type": "chron_next", "label": "时间序" },
+    { "from": "corbusier", "to": "liang", "type": "chron_next", "label": "时间序" },
+    { "from": "liang", "to": "pei", "type": "chron_next", "label": "时间序" },
+    { "from": "pei", "to": "venturi", "type": "chron_next", "label": "时间序" },
+    { "from": "venturi", "to": "frampton", "type": "chron_next", "label": "时间序" },
+    { "from": "frampton", "to": "gehl", "type": "chron_next", "label": "时间序" },
+    { "from": "gehl", "to": "ando", "type": "chron_next", "label": "时间序" },
+    { "from": "corbusier", "to": "mies", "type": "influenced_by", "label": "现代主义对话" },
+    { "from": "venturi", "to": "corbusier", "type": "influenced_by", "label": "反思现代主义" },
+    { "from": "frampton", "to": "corbusier", "type": "influenced_by", "label": "批判性研究" },
+    { "from": "gehl", "to": "liang", "type": "influenced_by", "label": "人本尺度" },
+    { "from": "ando", "to": "corbusier", "type": "influenced_by", "label": "光与混凝土" },
+    { "from": "pei", "to": "mies", "type": "influenced_by", "label": "现代主义传承" }
+  ],
+  "arcsFromEdges": ["chron_next", "influenced_by"]
+}

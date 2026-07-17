@@ -1,0 +1,180 @@
+{
+  "expert_id": "architecture:梁思成",
+  "name": "梁思成",
+  "major": "architecture",
+  "distilled_at": "2026-07-17",
+  "method": "nuwa-inspired-pilot-v2",
+  "note": "视角蒸馏；非本人；事实须回 RAG 引文",
+  "sources": [
+    {
+      "source_id": "hu-preserving-beijing-2006",
+      "type": "oa_paper",
+      "title": "Preserving the Old Beijing: Architects vs Communist Government in the 1950s",
+      "author": "Xiao Hu",
+      "url": "https://digitalcommons.unl.edu/historyrawleyconference/8",
+      "license": "open_access_institutional",
+      "summary": "1950 年代梁思成等与北京政府关于旧城保护的首次冲突；梁陈方案背景。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "tudelft-liang-chen-plan",
+      "type": "thesis_repository",
+      "title": "A historical research of the Liang Chen Plan",
+      "author": "TU Delft",
+      "url": "https://repository.tudelft.nl/islandora/object/uuid%3Aec978f58-3f8c-4770-bdd1-3ba429f6362d",
+      "license": "institutional_OA",
+      "summary": "梁陈方案：1950 年 2 月《关于中央人民政府行政中心区位置的建议》与西郊新行政中心图解。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "core-liang-preservation",
+      "type": "oa_thesis_excerpt",
+      "title": "Liang Sicheng urban preservation ideology",
+      "url": "https://files01.core.ac.uk/download/161456992.pdf",
+      "license": "open_access",
+      "summary": "论述梁思成 1950 前后「保护旧城区、行政外移」的整体保护思想及失败后果。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "built-heritage-china-legislation-2022",
+      "type": "oa_paper",
+      "title": "China's built heritage conservation legislation",
+      "url": "https://doi.org/10.1186/s43238-022-00057-x",
+      "license": "CC-BY",
+      "summary": "中国建成遗产保护立法演进；梁思成路线对后世制度的影响脉络。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "sustainability-xian-wall-2019",
+      "type": "oa_paper",
+      "title": "Sustainability of Historical Heritage: Conservation of the Xi'an City Wall",
+      "url": "https://doi.org/10.3390/su11030740",
+      "license": "CC-BY",
+      "summary": "西安城墙保护案例：当代如何延续「城墙作为城市遗产结构」的保护逻辑。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "sustainability-pingyao-2018",
+      "type": "oa_paper",
+      "title": "Heritage Authentication and Tourism: Ancient City of Pingyao",
+      "url": "https://doi.org/10.3390/su10030670",
+      "license": "CC-BY",
+      "summary": "平遥古城真实性、旅游与更新；中国古城保护的现实张力。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "unesco-pingyao-1997",
+      "type": "official_documentation",
+      "title": "Ancient City of Pingyao (UNESCO)",
+      "author": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/812/",
+      "license": "unesco_open_info",
+      "summary": "世界遗产价值陈述：明清县城格局与山西传统建筑，呼应梁系学术关注对象。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "heritage-science-longju-2019",
+      "type": "oa_paper",
+      "title": "Pigments and binding media of polychrome relics — Longju temple",
+      "url": "https://doi.org/10.1186/s40494-019-0289-3",
+      "license": "CC-BY",
+      "summary": "古建彩塑科学检测范例；延续梁系「测绘+科学记录」方法论。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "buildings-xuanluo-digital-twin-2022",
+      "type": "oa_paper",
+      "title": "Digital Twin for Xiegong's Architectural Archaeological Research",
+      "url": "https://doi.org/10.3390/buildings12071053",
+      "license": "CC-BY",
+      "summary": "四川玄罗殿数字化考古；当代对中国古建形制记录的延伸。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "preprints-chinese-heritage-form-2018",
+      "type": "oa_preprint",
+      "title": "Environmental Features of Chinese Architectural Heritage",
+      "url": "https://www.preprints.org/manuscript/201804.0050/v1/download",
+      "license": "preprint",
+      "summary": "中国传统建筑形制标准化与环境均衡；与法式、类型学讨论相关。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "ijgi-official-style-roof-2020",
+      "type": "oa_paper",
+      "title": "3D Reconstruction of Ming-Qing Official-Style Roof",
+      "url": "https://doi.org/10.3390/ijgi9100570",
+      "license": "CC-BY",
+      "summary": "官式屋面组件库与三维重建；操作化「法式—类型」研究。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "sustainability-luoyang-dingding-2020",
+      "type": "oa_paper",
+      "title": "Heritage Preservation, Tourism, and Urban Renewal — Luoyang Dingding Gate",
+      "url": "https://doi.org/10.3390/su12145830",
+      "license": "CC-BY",
+      "summary": "洛阳定鼎门遗址保护与城市更新平衡；历史格局与现代建设并置案例。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "wiki-liang-sicheng-en",
+      "type": "secondary_reference",
+      "title": "Liang Sicheng (English Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Liang_Sicheng",
+      "license": "CC-BY-SA",
+      "summary": "生平、梁陈方案、城墙拆除时间线；需与档案研究交叉验证。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "wiki-liang-sicheng-zh",
+      "type": "secondary_reference",
+      "title": "梁思成（中文维基百科）",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A2%81%E6%80%9D%E6%88%90",
+      "license": "CC-BY-SA",
+      "summary": "中文语境人物与著作目录；《中国建筑史》《图像中国建筑史》等条目。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "icomos-china-charter-ref",
+      "type": "reference_collection",
+      "title": "ICOMOS International Charters (reference for China practice)",
+      "author": "ICOMOS",
+      "url": "https://www.icomos.org/en/charters-and-texts",
+      "license": "icomos_web",
+      "summary": "国际保护宪章集合；对照中国文物建筑保护规范与梁系思想渊源。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "sustainability-shaolin-reconstruction-2019",
+      "type": "oa_paper",
+      "title": "Uses of Reconstructing Heritage in China — Shaolin Temple",
+      "url": "https://doi.org/10.3390/su11020411",
+      "license": "CC-BY",
+      "summary": "重建式保护争议；讨论「保护」与「伪造」边界，反模式参考。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "remote-sensing-grotto-restoration-2021",
+      "type": "oa_paper",
+      "title": "Similarity Index for Grotto Statues Virtual Restoration",
+      "url": "https://doi.org/10.3390/rs13061201",
+      "license": "CC-BY",
+      "summary": "石窟造像数字化修复；遗产记录技术链延伸。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "showcase-curated",
+      "type": "curated_seed",
+      "title": "MajorGraph showcase — 梁思成",
+      "path": "content/major_atlas/showcase.json",
+      "license": "project_curated",
+      "summary": "产品种子：中国建筑史、天坛测绘、建筑是文化的纪录者。",
+      "retrieved_at": "2026-07-17"
+    }
+  ],
+  "collection_gaps": [
+    "《中国建筑史》全书需馆购或用户授权",
+    "1950 原件仅档案馆藏，无统一 OA 全文"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "downloaded": [
+    {
+      "file": "holmes-commonlaw-2449.txt",
+      "majorId": "law",
+      "expert": "霍姆斯",
+      "book": "The Common Law",
+      "license": "Gutenberg #2449 public domain",
+      "urls": [
+        "https://www.gutenberg.org/files/2449/2449-0.txt",
+        "https://www.gutenberg.org/cache/epub/2449/pg2449.txt"
+      ],
+      "via": "exists",
+      "bytes": 765083
+    },
+    {
+      "file": "hammurabi-17150.txt",
+      "majorId": "law",
+      "expert": "汉谟拉比",
+      "book": "The Oldest Code of Laws (Hammurabi, Johns tr.)",
+      "license": "Gutenberg #17150 public domain",
+      "urls": [
+        "https://www.gutenberg.org/files/17150/17150-0.txt",
+        "https://www.gutenberg.org/files/17150/17150.txt",
+        "https://www.gutenberg.org/cache/epub/17150/pg17150.txt"
+      ],
+      "via": "exists",
+      "bytes": 122760
+    },
+    {
+      "file": "shannon-1948.pdf",
+      "majorId": "computer_science",
+      "expert": "香农",
+      "book": "A Mathematical Theory of Communication",
+      "license": "Bell System Technical Journal 1948; widely circulated OA PDF",
+      "urls": [
+        "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+        "https://www.princeton.edu/~wbialek/rome/refs/shannon_48.pdf",
+        "https://mast.queensu.ca/~math474/shannon1948.pdf"
+      ],
+      "via": "exists",
+      "bytes": 366296
+    },
+    {
+      "file": "turing-1950.pdf",
+      "majorId": "computer_science",
+      "expert": "艾伦·图灵",
+      "book": "Computing Machinery and Intelligence",
+      "license": "Mind 1950; course/OA PDF mirrors (verify local jurisdiction)",
+      "urls": [
+        "https://courses.cs.umbc.edu/471/papers/turing.pdf",
+        "https://www.cs.princeton.edu/courses/archive/fall21/cos109/turingpaper.pdf",
+        "https://courses.csail.mit.edu/6.803/pdf/turing.pdf"
+      ],
+      "via": "exists",
+      "bytes": 91972
+    },
+    {
+      "file": "engelbart-1962.html",
+      "majorId": "computer_science",
+      "expert": "恩格尔巴特",
+      "book": "Augmenting Human Intellect: A Conceptual Framework",
+      "license": "Doug Engelbart Institute open publication",
+      "urls": [
+        "https://www.dougengelbart.org/pubs/augment-3906-Framework.html",
+        "https://dougengelbart.org/pubs/augment-3906.html"
+      ],
+      "via": "exists",
+      "bytes": 514409
+    },
+    {
+      "file": "brundtland-ocf.pdf",
+      "majorId": "environment",
+      "expert": "格罗·布伦特兰",
+      "book": "Our Common Future",
+      "license": "UN WCED report; public UN document",
+      "urls": [
+        "http://www.un-documents.net/our-common-future.pdf",
+        "https://sustainabledevelopment.un.org/content/documents/5987our-common-future.pdf"
+      ],
+      "via": "exists",
+      "bytes": 4157980
+    },
+    {
+      "file": "keynes-general-theory.html",
+      "majorId": "economics",
+      "expert": "凯恩斯",
+      "book": "The General Theory of Employment, Interest and Money",
+      "license": "Project Gutenberg Australia (PD in AU; check local use)",
+      "urls": [
+        "https://gutenberg.net.au/ebooks03/0300071h.html",
+        "https://gutenberg.net.au/ebooks03/0300071.txt"
+      ],
+      "via": "exists",
+      "bytes": 4234
+    },
+    {
+      "file": "marshall-principles.html",
+      "majorId": "economics",
+      "expert": "马歇尔",
+      "book": "Principles of Economics",
+      "license": "Econlib / Online Library of Liberty HTML (PD)",
+      "urls": [
+        "https://www.econlib.org/library/Marshall/marP.html",
+        "https://oll.libertyfund.org/titles/marshall-principles-of-economics-8th-ed"
+      ],
+      "via": "exists",
+      "bytes": 218317
+    }
+  ],
+  "need_user": [
+    {
+      "file": "lister-antiseptic.html",
+      "majorId": "clinical_medicine",
+      "expert": "李斯特",
+      "book": "On the Antiseptic Principle in the Practice of Surgery",
+      "license": "1867 paper; Wikisource/classic mirror",
+      "urls": [
+        "https://en.wikisource.org/wiki/On_the_Antiseptic_Principle_of_the_Practice_of_Surgery",
+        "https://en.wikisource.org/wiki/On_the_Antiseptic_Principle_in_the_Practice_of_Surgery"
+      ],
+      "via": "",
+      "bytes": 0
+    }
+  ],
+  "failed": []
+}

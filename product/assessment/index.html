@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>专业测评 · 选择专业大类</title>
+<link rel="stylesheet" href="../shared/style.css" />
+<style>
+.major-card{cursor:pointer;transition:border-color .15s,transform .15s}
+.major-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.major-card.done{border-color:rgba(216,170,91,.55);background:linear-gradient(160deg,rgba(216,170,91,.12),rgba(13,18,24,.9))}
+.letter-peek{margin-top:12px;font-size:13px;color:#e8d7b0;line-height:1.6;max-height:4.8em;overflow:hidden}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="../index.html">MajorGraph <b>专业星图</b></a>
+  <nav class="nav">
+    <a href="../index.html">首页</a>
+    <a href="index.html" class="active">测评</a>
+    <a href="../kg/index.html">知识星球</a>
+    <a href="../novel/index.html">未来之城</a>
+  </nav>
+</div></div>
+
+<header class="hero wrap">
+  <div class="kicker">Part 01 · Assessment</div>
+  <h1>选择一个专业大类开始测评</h1>
+  <p>完成后会留下一封结果信。已测过的可以再读，也可以重新测评。</p>
+</header>
+
+<main class="wrap">
+  <section class="sec">
+    <div class="grid c3" id="majorGrid"></div>
+  </section>
+</main>
+
+<footer class="footer wrap">目录口径：教育部《普通高等学校本科专业目录（2026年）》·
+  <a href="http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202604/t20260428_1435016.html" target="_blank" rel="noopener" style="color:var(--gold)">原文</a>
+</footer>
+
+<script src="../shared/app.js"></script>
+<script>
+(async () => {
+  const data = await APP.load("../data/majors.json");
+  const store = APP.loadAssessStore();
+  const grid = APP.$("#majorGrid");
+  data.categories.forEach((m) => {
+    const ready = m.status === "ready";
+    const saved = store[m.id];
+    const done = ready && !!saved;
+    const badge = !ready ? "先看星球" : (done ? "已测评" : "未测评");
+    const card = APP.el("div", "card major-card" + (ready ? "" : " coming") + (done ? " done" : ""));
+    const peek = done
+      ? `<p class="letter-peek">${APP.esc((saved.identityName || "你的身份") + " · " + (saved.scorePct != null ? saved.scorePct + " 分" : ""))}<br>${APP.esc((saved.letter || "").slice(0, 72))}…</p>`
+      : "";
+    card.innerHTML = `
+      <span class="badge">${badge}</span>
+      <h3><span class="dot" style="background:${m.color}"></span>${APP.esc(m.name)}</h3>
+      <p class="muted">${APP.esc(m.tagline)}</p>
+      <p class="tag">大类代码 ${APP.esc(m.code)}</p>
+      <p class="tag">街区 · ${APP.esc(m.district)}</p>
+      ${peek}`;
+    card.onclick = () => {
+      if (!ready) location.href = "../kg/index.html?major=" + m.id;
+      else if (done) location.href = "major.html?id=" + m.id + "&view=letter";
+      else location.href = "major.html?id=" + m.id;
+    };
+    grid.appendChild(card);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+# 已有公版全文
+
+- 亚当·斯密 (2): The Wealth of Nations; The Theory of Moral Sentiments
+- 亚里士多德 (3): Politics; The Nicomachean Ethics; Poetics
+- 南丁格尔 (1): Notes on Nursing
+- 卢梭 (2): Emile; The Social Contract
+- 威廉·莫里斯 (2): News from Nowhere; Hopes and Fears for Art
+- 威廉·詹姆斯 (2): The Principles of Psychology; The Varieties of Religious Experience
+- 孔子 (1): The Analects (Legge)
+- 孟德斯鸠 (1): The Spirit of Laws
+- 希波克拉底 (1): The Genuine Works of Hippocrates (Adams tr.)
+- 弗洛伊德 (1): Interpretation of Dreams
+- 李嘉图 (1): Principles of Political Economy and Taxation
+- 杜威 (2): Democracy and Education; How We Think
+- 盖伦 (1): On the Natural Faculties
+- 贝卡里亚 (1): Crimes and Punishments
+- 边沁 (1): Principles of Morals and Legislation
+- 马克思 (1): Capital Volume I
+
+# 尚无公版全文（策展概述）
+
+- architecture / 密斯·凡德罗: Mies van der Rohe
+- architecture / 勒·柯布西耶: 走向新建筑
+- architecture / 梁思成: 中国建筑史
+- architecture / 贝聿铭: I. M. Pei: Complete Works
+- architecture / 文丘里: 建筑的复杂性与矛盾性
+- architecture / 弗兰姆普敦: 建构文化研究
+- architecture / 扬·盖尔: 交往与空间
+- architecture / 安藤忠雄: 建筑家安藤忠雄
+- architecture / 扎哈·哈迪德: Zaha Hadid: Complete Works
+- computer_science / 艾伦·图灵: Computing Machinery and Intelligence
+- computer_science / 冯·诺依曼: The Computer and the Brain
+- computer_science / 香农: A Mathematical Theory of Communication
+- computer_science / 迪杰斯特拉: A Discipline of Programming
+- computer_science / 恩格尔巴特: Augmenting Human Intellect
+- computer_science / 蒂姆·伯纳斯-李: Weaving the Web
+- computer_science / 林纳斯·托瓦兹: Just for Fun
+- computer_science / 李飞飞: The Worlds I See
+- computer_science / 杰弗里·辛顿: Deep Learning
+- economics / 马歇尔: 经济学原理
+- economics / 凯恩斯: 就业、利息和货币通论
+- economics / 哈耶克: 通往奴役之路
+- economics / 萨缪尔森: 经济学
+- economics / 阿马蒂亚·森: 以自由看待发展
+- economics / 埃莉诺·奥斯特罗姆: 公共事务的治理之道
+- clinical_medicine / 维萨里: 人体的构造
+- clinical_medicine / 巴斯德: Germ Theory and Its Applications
+- clinical_medicine / 李斯特: On the Antiseptic Principle
+- clinical_medicine / 奥斯勒: The Principles and Practice of Medicine
+- clinical_medicine / 屠呦呦: 青蒿及青蒿素类药物
+- clinical_medicine / 科克伦: Effectiveness and Efficiency
+- law / 汉谟拉比: 汉谟拉比法典
+- law / 霍姆斯: 普通法
+- law / 凯尔森: 纯粹法理论
+- law / 哈特: 法律的概念
+- law / 罗尔斯: 正义论
+- education / 夸美纽斯: 大教学论
+- education / 蒙台梭利: 童年的秘密
+- education / 皮亚杰: 儿童的语言与思维
+- education / 维果茨基: 思维与语言
+- education / 布鲁纳: 教育过程
+- education / 陶行知: 陶行知教育文集
+- psychology / 冯特: 生理心理学原理
+- psychology / 华生: Behaviorism
+- psychology / 斯金纳: 科学与人类行为
+- psychology / 皮亚杰: 儿童心理学
+- psychology / 马斯洛: 动机与人格
+- psychology / 卡尼曼: 思考，快与慢
+- psychology / 班杜拉: Social Learning Theory
+- design / 包豪斯 / 格罗皮乌斯: The New Architecture and the Bauhaus
+- design / 迪特·拉姆斯: Less but Better
+- design / 保罗·兰德: Thoughts on Design
+- design / 原研哉: 设计中的设计
+- design / 深泽直人: Without Thought
+- design / 唐纳德·诺曼: 设计心理学
+- design / 苏珊·凯尔: Icons
+- design / 维克多·帕帕奈克: 为真实的世界设计
+- environment / 蕾切尔·卡森: 寂静的春天
+- environment / 麦克哈格: Design with Nature
+- environment / 洛夫洛克: Gaia
+- environment / 格罗·布伦特兰: Our Common Future
+- environment / 埃莉诺·奥斯特罗姆: 公共事务的治理之道
+- environment / 约翰·霍尔德伦: Energy
+- environment / 王如松: 城市生态学
+- environment / 曲格平: 中国环境保护事业
+- environment / 马军: 中国水危机
+
+count=65

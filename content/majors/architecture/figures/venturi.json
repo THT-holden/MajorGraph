@@ -1,0 +1,48 @@
+{
+  "id": "venturi",
+  "name": "罗伯特·文丘里",
+  "nameEn": "Robert Venturi",
+  "birthYear": 1925,
+  "deathYear": 2018,
+  "chronOrder": 5,
+  "tier": "T1",
+  "eraId": "era_postmodern",
+  "lat": 39.95,
+  "lng": -75.16,
+  "city": "费城",
+  "color": "#9b7bb8",
+  "wikiUrl": "https://zh.wikipedia.org/wiki/罗伯特·文丘里",
+  "quotes": [
+    {
+      "text": "Less is a bore.",
+      "textZh": "少即是乏味。",
+      "lang": "en",
+      "source": "Robert Venturi, Learning from Las Vegas, 1972",
+      "sourceType": "primary",
+      "verified": true
+    },
+    {
+      "text": "When circumstances defy order, order should bend or break: anomalies and uncertainties give validity to architecture.",
+      "textZh": "当情境违背秩序，秩序应弯曲或打破：反常与不确定赋予建筑以有效性。",
+      "lang": "en",
+      "source": "Complexity and Contradiction in Architecture, MoMA 1977, p.41",
+      "sourceType": "primary",
+      "verified": true
+    }
+  ],
+  "works": [
+    {
+      "id": "vanna_venturi",
+      "name": "文丘里母亲住宅",
+      "year": 1964,
+      "city": "费城",
+      "lat": 40.073,
+      "lng": -75.203,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Vanna_Venturi_House_rear.jpg/640px-Vanna_Venturi_House_rear.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/文丘里母亲住宅",
+      "modelNote": "后现代建筑宣言性住宅"
+    }
+  ],
+  "persona": { "tag": "Venturi", "speakStyle": "反讽、辩证", "scope": ["后现代", "符号", "复杂性"], "forbidden": [] },
+  "ragStatus": "pending"
+}

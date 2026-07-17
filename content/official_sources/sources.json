@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "crawledAt": "2026-07-14",
+  "method": "agent-reach search/web route; Exa search plus official web/PDF URLs",
+  "networkNote": "PowerShell ps1 entry was blocked by execution policy, so mcporter.cmd was used. Direct local TLS download from moe.gov.cn was unstable; official URLs and excerpts were captured through agent-reach search/browser results.",
+  "sources": [
+    {
+      "id": "moe_undergraduate_catalog_2026_notice",
+      "title": "教育部关于公布《普通高等学校本科专业目录（2026年）》的通知",
+      "publisher": "中华人民共和国教育部",
+      "date": "2026-04-28",
+      "url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s3882/202604/t20260427_1434931.html",
+      "textCache": "content/official_sources/moe_undergraduate_catalog_2026.md",
+      "useFor": ["latest_catalog", "major_division", "official_pdf_pointer"],
+      "status": "excerpt_cached"
+    },
+    {
+      "id": "moe_undergraduate_catalog_2026_pdf",
+      "title": "普通高等学校本科专业目录（2026年）",
+      "publisher": "中华人民共和国教育部",
+      "date": "2026-04",
+      "url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s3882/202604/W020260427440749576927.pdf",
+      "textCache": "content/official_sources/moe_undergraduate_catalog_2026.md",
+      "useFor": ["catalog_codes", "degree_categories", "major_classes"],
+      "status": "excerpt_cached_pdf_full_text_pending"
+    },
+    {
+      "id": "moe_catalog_2026_release",
+      "title": "《普通高等学校本科专业目录（2026年）》发布",
+      "publisher": "中华人民共和国教育部",
+      "date": "2026-04-28",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202604/t20260428_1435016.html",
+      "textCache": "content/official_sources/moe_undergraduate_catalog_2026.md",
+      "useFor": ["catalog_stats", "new_major_policy_signal", "cross_discipline_signal"],
+      "status": "excerpt_cached"
+    },
+    {
+      "id": "moe_major_adjustment_reform_2023",
+      "title": "教育部等五部门关于印发《普通高等教育学科专业设置调整优化改革方案》的通知",
+      "publisher": "教育部等五部门",
+      "date": "2023-02-21",
+      "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202304/t20230404_1054230.html",
+      "textCache": "content/official_sources/moe_major_adjustment_reform_2023.md",
+      "useFor": ["policy_intent", "major_adjustment_logic", "agent_answer_guardrails"],
+      "status": "excerpt_cached"
+    },
+    {
+      "id": "chsi_major_knowledge_base",
+      "title": "专业知识库",
+      "publisher": "阳光高考 / 学信网",
+      "date": "undated",
+      "url": "https://gaokao.chsi.com.cn/zyk/zybk/",
+      "textCache": null,
+      "useFor": ["student_facing_major_descriptions", "future_major_detail_enrichment"],
+      "status": "official_entry_identified"
+    }
+  ]
+}

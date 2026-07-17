@@ -1,0 +1,51 @@
+{
+  "id": "ando",
+  "name": "安藤忠雄",
+  "nameEn": "Tadao Ando",
+  "birthYear": 1941,
+  "deathYear": null,
+  "chronOrder": 8,
+  "tier": "T1",
+  "eraId": "era_contemporary",
+  "lat": 34.69,
+  "lng": 135.50,
+  "city": "大阪",
+  "color": "#a0a0a0",
+  "wikiUrl": "https://zh.wikipedia.org/wiki/安藤忠雄",
+  "quotes": [
+    {
+      "text": "建筑是融合人类与地球的工具。",
+      "textZh": "",
+      "lang": "zh",
+      "source": "安藤忠雄公开论述与著作引述，入库前可补访谈原文页码",
+      "sourceType": "secondary",
+      "verified": false
+    }
+  ],
+  "works": [
+    {
+      "id": "church_of_light",
+      "name": "光之教堂",
+      "year": 1989,
+      "city": "大阪",
+      "lat": 34.814,
+      "lng": 135.647,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Ibaraki_Kasugaoka_Church_Light.jpg/640px-Ibaraki_Kasugaoka_Church_Light.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/光之教堂",
+      "modelNote": "十字光切口与清水混凝土"
+    },
+    {
+      "id": "sumiyoshi",
+      "name": "住吉的长屋",
+      "year": 1976,
+      "city": "大阪",
+      "lat": 34.664,
+      "lng": 135.534,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Row_House_in_Sumiyoshi_2011.jpg/640px-Row_House_in_Sumiyoshi_2011.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/住吉的长屋",
+      "modelNote": "中庭与日常路径的雕塑化"
+    }
+  ],
+  "persona": { "tag": "Ando", "speakStyle": "克制、光与混凝土", "scope": ["清水混凝土", "光", "庭院"], "forbidden": [] },
+  "ragStatus": "pending"
+}

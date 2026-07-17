@@ -1,0 +1,6729 @@
+{
+  "version": 1,
+  "policy": "每人2-4部；公版可挂 gutenberg；其余 curated_overview",
+  "experts": {
+    "architecture:密斯·凡德罗": {
+      "majorId": "architecture",
+      "name": "密斯·凡德罗",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Mies van der Rohe",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Mies van der Rohe」，密斯·凡德罗的核心线索是：把结构、材料和秩序变成现代建筑的基础语法。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「柏林新国家美术馆」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「少即是多。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "少即是多：现代建筑语汇",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "少不是空，而是去掉多余后仍保持清晰秩序。"
+            },
+            {
+              "title": "要点2",
+              "text": "通用空间：结构骨架可服务多种功能。"
+            },
+            {
+              "title": "要点3",
+              "text": "钢与玻璃的诚实表达让构造本身成为语言。"
+            }
+          ]
+        },
+        {
+          "title": "范斯沃斯住宅与极简争议",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "极简把节点、比例与透明度推到前台。"
+            },
+            {
+              "title": "要点2",
+              "text": "空间纯度与私密舒适之间存在真实张力。"
+            },
+            {
+              "title": "要点3",
+              "text": "学习克制要通过材料与构造，而非口号。"
+            }
+          ]
+        },
+        {
+          "title": "伊利诺伊理工教学传统",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "秩序训练：网格、构造与城市礼仪。"
+            },
+            {
+              "title": "要点2",
+              "text": "校园示范结构清晰与空间通用如何共存。"
+            },
+            {
+              "title": "要点3",
+              "text": "先看清承重与围护，再谈造型。"
+            }
+          ]
+        }
+      ]
+    },
+    "architecture:勒·柯布西耶": {
+      "majorId": "architecture",
+      "name": "勒·柯布西耶",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "走向新建筑",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「走向新建筑」，勒·柯布西耶的核心线索是：让建筑和工业时代的标准、效率、城市想象连接起来。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「让纳雷-佩雷别墅」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「住宅是居住的机器。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "走向新建筑：五要点",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "底层架空、屋顶花园、自由平面、横向长窗、自由立面。"
+            },
+            {
+              "title": "要点2",
+              "text": "住宅是居住的机器：谈功能与效率，不等于冷漠。"
+            },
+            {
+              "title": "要点3",
+              "text": "工业标准与模数进入建筑想象。"
+            }
+          ]
+        },
+        {
+          "title": "光辉城市与规划教训",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "居住、交通、绿化分层回应现代拥挤。"
+            },
+            {
+              "title": "要点2",
+              "text": "大规模规划有高效愿景，也有尺度过大的教训。"
+            },
+            {
+              "title": "要点3",
+              "text": "区分功能分区思想与是否尊重街道生活。"
+            }
+          ]
+        },
+        {
+          "title": "多米诺体系",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "柱板体系解放墙体，平面更自由。"
+            },
+            {
+              "title": "要点2",
+              "text": "标准化构件指向可复制建造。"
+            },
+            {
+              "title": "要点3",
+              "text": "看懂结构逻辑比背风格标签更重要。"
+            }
+          ]
+        }
+      ]
+    },
+    "architecture:梁思成": {
+      "majorId": "architecture",
+      "name": "梁思成",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "中国建筑史",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「中国建筑史」，梁思成的核心线索是：把中国古建筑从遗存变成可研究、可保护的学术体系。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「天坛祈年殿测绘」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「建筑是文化的纪录者。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "中国建筑史：体系化",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "古建成为可测、可绘、可比较的学术对象。"
+            },
+            {
+              "title": "要点2",
+              "text": "斗拱与构架是理解木构传统的钥匙。"
+            },
+            {
+              "title": "要点3",
+              "text": "不懂结构就谈不上保护。"
+            }
+          ]
+        },
+        {
+          "title": "营造法式传统",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "法式连接官方规范与工匠模数做法。"
+            },
+            {
+              "title": "要点2",
+              "text": "研究让法式重进现代建筑教育。"
+            },
+            {
+              "title": "要点3",
+              "text": "图纸、实物与文献要对照阅读。"
+            }
+          ]
+        },
+        {
+          "title": "文物建筑保护",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "测绘是保护前提：先记录再决策。"
+            },
+            {
+              "title": "要点2",
+              "text": "拆除等于抹去文化证据。"
+            },
+            {
+              "title": "要点3",
+              "text": "发展与保护需要专业方法，而非口号。"
+            }
+          ]
+        }
+      ]
+    },
+    "architecture:贝聿铭": {
+      "majorId": "architecture",
+      "name": "贝聿铭",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "I. M. Pei: Complete Works",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「I. M. Pei: Complete Works」，贝聿铭的核心线索是：证明现代形式可以与历史环境对话。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「香山饭店」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「重要的是光。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "光作为建筑材料",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "光塑造空间情绪与方向感。"
+            },
+            {
+              "title": "要点2",
+              "text": "几何简洁，细节决定品质。"
+            },
+            {
+              "title": "要点3",
+              "text": "现代形式应能与历史环境对话。"
+            }
+          ]
+        },
+        {
+          "title": "香山饭店与场所",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "探索现代建筑与园林传统的接合。"
+            },
+            {
+              "title": "要点2",
+              "text": "院落与路径组织比符号贴皮重要。"
+            },
+            {
+              "title": "要点3",
+              "text": "国际化设计也可以尊重场所。"
+            }
+          ]
+        },
+        {
+          "title": "博物馆与公共性",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "服务流线、藏品保护与城市地标。"
+            },
+            {
+              "title": "要点2",
+              "text": "材料对比表达当代与永恒。"
+            },
+            {
+              "title": "要点3",
+              "text": "建筑是公共服务，不只是风格表演。"
+            }
+          ]
+        }
+      ]
+    },
+    "architecture:文丘里": {
+      "majorId": "architecture",
+      "name": "文丘里",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "建筑的复杂性与矛盾性",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「建筑的复杂性与矛盾性」，文丘里的核心线索是：把建筑从单一现代主义教条中拉回复杂现实。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「文丘里母亲住宅」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「少即是乏味。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "建筑的复杂性与矛盾性",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "反对把现代主义简化成唯一正确形式。"
+            },
+            {
+              "title": "要点2",
+              "text": "复杂来自使用、历史与象征，而非混乱。"
+            },
+            {
+              "title": "要点3",
+              "text": "少即是乏味：简化不能牺牲意义。"
+            }
+          ]
+        },
+        {
+          "title": "向拉斯维加斯学习",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "商业街道与招牌也是信息系统。"
+            },
+            {
+              "title": "要点2",
+              "text": "应研究大众景观，不只研究纪念碑。"
+            },
+            {
+              "title": "要点3",
+              "text": "承认现实不等于无批判赞美商业。"
+            }
+          ]
+        },
+        {
+          "title": "母亲住宅实践",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "小住宅可承载象征与历史引用。"
+            },
+            {
+              "title": "要点2",
+              "text": "装饰与符号重新进入严肃讨论。"
+            },
+            {
+              "title": "要点3",
+              "text": "理论最终要落到可建造细节。"
+            }
+          ]
+        }
+      ]
+    },
+    "architecture:弗兰姆普敦": {
+      "majorId": "architecture",
+      "name": "弗兰姆普敦",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "建构文化研究",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「建构文化研究」，弗兰姆普敦的核心线索是：提醒学生关注材料、构造和地方性，而非只看造型。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「建构文化研究」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「建造方式本身就是文化。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "建构文化研究",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "材料如何接合、力如何传递、工艺如何显现。"
+            },
+            {
+              "title": "要点2",
+              "text": "地方性是对气候、材料与劳动的回应。"
+            },
+            {
+              "title": "要点3",
+              "text": "批判只看图像不看构造的消费。"
+            }
+          ]
+        },
+        {
+          "title": "批判的地域主义",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "抵抗全球化布景化，也拒绝封闭地方主义。"
+            },
+            {
+              "title": "要点2",
+              "text": "连接现代技术与场所经验。"
+            },
+            {
+              "title": "要点3",
+              "text": "先学会看墙体如何站立。"
+            }
+          ]
+        },
+        {
+          "title": "现代建筑史再读",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "把作品放回技术与制度条件中理解。"
+            },
+            {
+              "title": "要点2",
+              "text": "避免把建筑当成造型秀。"
+            },
+            {
+              "title": "要点3",
+              "text": "对照图纸与现场，而非只背人名。"
+            }
+          ]
+        }
+      ]
+    },
+    "architecture:扬·盖尔": {
+      "majorId": "architecture",
+      "name": "扬·盖尔",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "交往与空间",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「交往与空间」，扬·盖尔的核心线索是：把人的步行、停留和交往变成城市设计的核心尺度。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「哥本哈根步行街」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「先有生活，再有空间。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "交往与空间",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "城市品质取决于步行、停留与看人的机会。"
+            },
+            {
+              "title": "要点2",
+              "text": "先有生活，再有空间。"
+            },
+            {
+              "title": "要点3",
+              "text": "座椅、界面与尺度比宏大轴线更关键。"
+            }
+          ]
+        },
+        {
+          "title": "人性化的城市",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "慢行、混合功能与安全感是宜居基础。"
+            },
+            {
+              "title": "要点2",
+              "text": "只服务车速会吞噬街道生活。"
+            },
+            {
+              "title": "要点3",
+              "text": "观察校门口：人愿意停吗？"
+            }
+          ]
+        },
+        {
+          "title": "公共空间研究方法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "用计数与行为观察替代纯审美争论。"
+            },
+            {
+              "title": "要点2",
+              "text": "小改变可累积大差异。"
+            },
+            {
+              "title": "要点3",
+              "text": "建成后用使用证据检验。"
+            }
+          ]
+        }
+      ]
+    },
+    "architecture:安藤忠雄": {
+      "majorId": "architecture",
+      "name": "安藤忠雄",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "建筑家安藤忠雄",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「建筑家安藤忠雄」，安藤忠雄的核心线索是：让学生看到材料克制也能产生强烈精神体验。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「光之教堂」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「建筑要触动人的心。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "光之教堂与清水混凝土",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "克制材料通过光影产生精神体验。"
+            },
+            {
+              "title": "要点2",
+              "text": "模板与打磨决定混凝土触感。"
+            },
+            {
+              "title": "要点3",
+              "text": "体验优先于装饰堆叠。"
+            }
+          ]
+        },
+        {
+          "title": "几何与自然",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "简洁体量与风、水、绿意对话。"
+            },
+            {
+              "title": "要点2",
+              "text": "路径转折制造发现感。"
+            },
+            {
+              "title": "要点3",
+              "text": "小场地也能做强体验。"
+            }
+          ]
+        },
+        {
+          "title": "实践中的学习",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "旅行、速写与工地经验构成素养。"
+            },
+            {
+              "title": "要点2",
+              "text": "能力来自持续观察与动手。"
+            },
+            {
+              "title": "要点3",
+              "text": "克制是选择，不是贫乏。"
+            }
+          ]
+        }
+      ]
+    },
+    "architecture:扎哈·哈迪德": {
+      "majorId": "architecture",
+      "name": "扎哈·哈迪德",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Zaha Hadid: Complete Works",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Zaha Hadid: Complete Works」，扎哈·哈迪德的核心线索是：代表数字时代对曲面、流线和城市地标的新想象。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「早期纸上建筑研究」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「没有边界。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "纸上建筑与形式研究",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "绘画探索流体空间与城市地景。"
+            },
+            {
+              "title": "要点2",
+              "text": "数字工具使复杂曲面进入可建造讨论。"
+            },
+            {
+              "title": "要点3",
+              "text": "挑战直角盒子的默认想象。"
+            }
+          ]
+        },
+        {
+          "title": "参数化与建造",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "形式创新必须面对结构、造价与施工。"
+            },
+            {
+              "title": "要点2",
+              "text": "地标还要处理城市界面与流线。"
+            },
+            {
+              "title": "要点3",
+              "text": "软件造型不等于完成建筑。"
+            }
+          ]
+        },
+        {
+          "title": "公共文化建筑",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "博物馆剧场要求声学、疏散与展示逻辑。"
+            },
+            {
+              "title": "要点2",
+              "text": "流动空间改变相遇方式。"
+            },
+            {
+              "title": "要点3",
+              "text": "评价要看使用，不只看外形。"
+            }
+          ]
+        }
+      ]
+    },
+    "computer_science:艾伦·图灵": {
+      "majorId": "computer_science",
+      "name": "艾伦·图灵",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Computing Machinery and Intelligence",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Computing Machinery and Intelligence」，艾伦·图灵的核心线索是：把计算机从机器问题推进到智能问题。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「图灵机」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「机器能思考吗？」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "计算机械与智能",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "把“机器能否思考”转为可讨论的行为判据。"
+            },
+            {
+              "title": "要点2",
+              "text": "图灵测试是操作定义，不是智能全部。"
+            },
+            {
+              "title": "要点3",
+              "text": "智能问题连接数学、工程与哲学。"
+            }
+          ]
+        },
+        {
+          "title": "图灵机与可计算性",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "读写头、状态与规则给出计算抽象模型。"
+            },
+            {
+              "title": "要点2",
+              "text": "可判定与不可判定成为理论核心。"
+            },
+            {
+              "title": "要点3",
+              "text": "现代计算机是该模型的工程实现。"
+            }
+          ]
+        },
+        {
+          "title": "密码与计算的社会面",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "计算能力改变信息安全格局。"
+            },
+            {
+              "title": "要点2",
+              "text": "保密、破译与伦理相连。"
+            },
+            {
+              "title": "要点3",
+              "text": "计算机科学同时是社会技术。"
+            }
+          ]
+        }
+      ]
+    },
+    "computer_science:冯·诺依曼": {
+      "majorId": "computer_science",
+      "name": "冯·诺依曼",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "The Computer and the Brain",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「The Computer and the Brain」，冯·诺依曼的核心线索是：奠定现代计算机硬件与程序运行方式。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「存储程序结构」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「数学的本质是理解。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "计算机与人脑",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "比较数字机与神经过程的差异与启发。"
+            },
+            {
+              "title": "要点2",
+              "text": "存储程序：指令与数据同处可寻址存储。"
+            },
+            {
+              "title": "要点3",
+              "text": "奠定当代体系结构想象。"
+            }
+          ]
+        },
+        {
+          "title": "存储程序思想",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "中央控制、存储器与运算部件分工。"
+            },
+            {
+              "title": "要点2",
+              "text": "程序可修改使通用机器成为可能。"
+            },
+            {
+              "title": "要点3",
+              "text": "硬件与软件边界由此清晰。"
+            }
+          ]
+        },
+        {
+          "title": "科学中的模型思维",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "抽象模型必须声明假设。"
+            },
+            {
+              "title": "要点2",
+              "text": "跨领域借用模型要谨慎。"
+            },
+            {
+              "title": "要点3",
+              "text": "工程实现要处理可靠性与误差。"
+            }
+          ]
+        }
+      ]
+    },
+    "computer_science:香农": {
+      "majorId": "computer_science",
+      "name": "香农",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "A Mathematical Theory of Communication",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「A Mathematical Theory of Communication」，香农的核心线索是：让通信、压缩、密码和机器学习有了共同语言。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「信息熵」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「信息可以被度量。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "通信的数学理论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "信息可用比特度量。"
+            },
+            {
+              "title": "要点2",
+              "text": "熵刻画不确定性，服务压缩与编码。"
+            },
+            {
+              "title": "要点3",
+              "text": "连接通信、密码与学习。"
+            }
+          ]
+        },
+        {
+          "title": "信道容量与编码",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "冗余对抗噪声；容量是可靠传输极限。"
+            },
+            {
+              "title": "要点2",
+              "text": "速率、可靠性与复杂度需权衡。"
+            },
+            {
+              "title": "要点3",
+              "text": "信息不是“意义”本身。"
+            }
+          ]
+        },
+        {
+          "title": "逻辑与开关网络",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "布尔逻辑映射到开关电路。"
+            },
+            {
+              "title": "要点2",
+              "text": "离散可靠状态支撑数字计算。"
+            },
+            {
+              "title": "要点3",
+              "text": "理论为工程提供边界。"
+            }
+          ]
+        }
+      ]
+    },
+    "computer_science:迪杰斯特拉": {
+      "majorId": "computer_science",
+      "name": "迪杰斯特拉",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "A Discipline of Programming",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「A Discipline of Programming」，迪杰斯特拉的核心线索是：训练学生区分能跑与正确之间的差别。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「最短路径算法」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「程序测试只能证明错误存在。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "编程的纪律",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "正确性需要结构与推理，不能只靠测试。"
+            },
+            {
+              "title": "要点2",
+              "text": "测试能发现错误，不能证明无错。"
+            },
+            {
+              "title": "要点3",
+              "text": "清晰抽象优于杂乱技巧。"
+            }
+          ]
+        },
+        {
+          "title": "图算法与最短路径",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "把问题变成可计算步骤。"
+            },
+            {
+              "title": "要点2",
+              "text": "数据结构选择决定规模。"
+            },
+            {
+              "title": "要点3",
+              "text": "正确、终止、效率三位一体。"
+            }
+          ]
+        },
+        {
+          "title": "结构化编程",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "强调清晰控制流与可读性。"
+            },
+            {
+              "title": "要点2",
+              "text": "协作软件需要可理解代码。"
+            },
+            {
+              "title": "要点3",
+              "text": "工程美德包含简洁。"
+            }
+          ]
+        }
+      ]
+    },
+    "computer_science:恩格尔巴特": {
+      "majorId": "computer_science",
+      "name": "恩格尔巴特",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Augmenting Human Intellect",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Augmenting Human Intellect」，恩格尔巴特的核心线索是：说明计算机不只是算，还改变人如何协作。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「鼠标与超文本演示」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「增强人的智力。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "增强人类智力",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "计算机应增强解题能力，不只做数值计算。"
+            },
+            {
+              "title": "要点2",
+              "text": "交互与超文本改变知识工作。"
+            },
+            {
+              "title": "要点3",
+              "text": "增强不是替代人的判断。"
+            }
+          ]
+        },
+        {
+          "title": "1968 母演示",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "窗口、链接与远程协作的早期形态。"
+            },
+            {
+              "title": "要点2",
+              "text": "可演示原型能改变产业方向。"
+            },
+            {
+              "title": "要点3",
+              "text": "人机界面与系统同样重要。"
+            }
+          ]
+        },
+        {
+          "title": "工具与组织共进化",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "人与工具一起升级。"
+            },
+            {
+              "title": "要点2",
+              "text": "训练、流程与技术要同步。"
+            },
+            {
+              "title": "要点3",
+              "text": "研究要面向真实协作。"
+            }
+          ]
+        }
+      ]
+    },
+    "computer_science:蒂姆·伯纳斯-李": {
+      "majorId": "computer_science",
+      "name": "蒂姆·伯纳斯-李",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Weaving the Web",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Weaving the Web」，蒂姆·伯纳斯-李的核心线索是：把互联网变成开放的信息基础设施。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「World Wide Web」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「网络属于所有人。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "编织万维网",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "超文本与互联网合成开放信息空间。"
+            },
+            {
+              "title": "要点2",
+              "text": "URL/HTTP/HTML 低门槛可扩展。"
+            },
+            {
+              "title": "要点3",
+              "text": "开放标准优先于封闭花园。"
+            }
+          ]
+        },
+        {
+          "title": "Web 设计原则",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "简单发布带来网络效应。"
+            },
+            {
+              "title": "要点2",
+              "text": "可访问与中立是基础设施伦理。"
+            },
+            {
+              "title": "要点3",
+              "text": "集中化平台挑战最初开放设想。"
+            }
+          ]
+        },
+        {
+          "title": "网络与社会",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "链接形成发现与引用结构。"
+            },
+            {
+              "title": "要点2",
+              "text": "隐私与治理成为后续议题。"
+            },
+            {
+              "title": "要点3",
+              "text": "学技术也要学责任。"
+            }
+          ]
+        }
+      ]
+    },
+    "computer_science:林纳斯·托瓦兹": {
+      "majorId": "computer_science",
+      "name": "林纳斯·托瓦兹",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Just for Fun",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Just for Fun」，林纳斯·托瓦兹的核心线索是：体现工程实践、协作和开源文化。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「Linux」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「Talk is cheap. Show me the code.」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "开源文化与 Linux",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "兴趣与全球协作可做成关键基础设施。"
+            },
+            {
+              "title": "要点2",
+              "text": "用可运行系统说话。"
+            },
+            {
+              "title": "要点3",
+              "text": "代码审查是工程文化。"
+            }
+          ]
+        },
+        {
+          "title": "内核工程权衡",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "性能、稳定与可移植性。"
+            },
+            {
+              "title": "要点2",
+              "text": "维护者决策影响海量用户。"
+            },
+            {
+              "title": "要点3",
+              "text": "许可塑造贡献规则。"
+            }
+          ]
+        },
+        {
+          "title": "分布式协作",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "补丁、讨论与信任网络。"
+            },
+            {
+              "title": "要点2",
+              "text": "清晰接口与测试支撑规模。"
+            },
+            {
+              "title": "要点3",
+              "text": "参与开源是学习途径。"
+            }
+          ]
+        }
+      ]
+    },
+    "computer_science:李飞飞": {
+      "majorId": "computer_science",
+      "name": "李飞飞",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "The Worlds I See",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「The Worlds I See」，李飞飞的核心线索是：把数据集、视觉识别和以人为本 AI 连起来。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「ImageNet」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「AI should augment humanity.」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "ImageNet 与视觉",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "大规模数据推动深度学习突破。"
+            },
+            {
+              "title": "要点2",
+              "text": "标注质量、偏差与评估协议关键。"
+            },
+            {
+              "title": "要点3",
+              "text": "AI 应增强人类。"
+            }
+          ]
+        },
+        {
+          "title": "以人为本的 AI",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "对接医疗教育等真实需求。"
+            },
+            {
+              "title": "要点2",
+              "text": "数据背后有劳动与代表性问题。"
+            },
+            {
+              "title": "要点3",
+              "text": "把人放回研究中心。"
+            }
+          ]
+        },
+        {
+          "title": "视觉学习路径",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "从手工特征到表征学习。"
+            },
+            {
+              "title": "要点2",
+              "text": "基准测试可能造成刷榜。"
+            },
+            {
+              "title": "要点3",
+              "text": "先理解任务与误差代价。"
+            }
+          ]
+        }
+      ]
+    },
+    "computer_science:杰弗里·辛顿": {
+      "majorId": "computer_science",
+      "name": "杰弗里·辛顿",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Deep Learning",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Deep Learning」，杰弗里·辛顿的核心线索是：解释今天大模型和深度学习的思想源流。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「反向传播与神经网络」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「表征可以被学习。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "深度学习源流",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "多层网络学习可组合表征。"
+            },
+            {
+              "title": "要点2",
+              "text": "反向传播使深层训练可行。"
+            },
+            {
+              "title": "要点3",
+              "text": "表征可学习，减少手工特征。"
+            }
+          ]
+        },
+        {
+          "title": "连接主义启发",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "分布式表示解释感知与记忆。"
+            },
+            {
+              "title": "要点2",
+              "text": "生物启发不等于复制生物。"
+            },
+            {
+              "title": "要点3",
+              "text": "能力、能耗与可解释性要一起看。"
+            }
+          ]
+        },
+        {
+          "title": "能力与风险",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "强模型伴随误用讨论。"
+            },
+            {
+              "title": "要点2",
+              "text": "公开局限与失败模式。"
+            },
+            {
+              "title": "要点3",
+              "text": "热潮中保持实验怀疑。"
+            }
+          ]
+        }
+      ]
+    },
+    "economics:亚当·斯密": {
+      "majorId": "economics",
+      "name": "亚当·斯密",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "国富论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「国富论」，亚当·斯密的核心线索是：解释市场秩序如何从个体行动中出现。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「劳动分工」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「看不见的手。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "国富论：分工与市场",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "劳动分工提高熟练与效率。"
+            },
+            {
+              "title": "要点2",
+              "text": "交换把自利导向协作。"
+            },
+            {
+              "title": "要点3",
+              "text": "制度与公正仍是前提，不是放任一切。"
+            }
+          ]
+        },
+        {
+          "title": "道德情操论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "同情共感约束自利。"
+            },
+            {
+              "title": "要点2",
+              "text": "市场秩序需要道德情感基础。"
+            },
+            {
+              "title": "要点3",
+              "text": "读斯密要两本书对照，避免只取“看不见的手”。"
+            }
+          ]
+        },
+        {
+          "title": "公共品与政府角色",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "有些事务市场供给不足。"
+            },
+            {
+              "title": "要点2",
+              "text": "司法与国防等属于共同需要。"
+            },
+            {
+              "title": "要点3",
+              "text": "自由与规则要一起谈。"
+            }
+          ]
+        }
+      ]
+    },
+    "economics:李嘉图": {
+      "majorId": "economics",
+      "name": "李嘉图",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "政治经济学及赋税原理",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「政治经济学及赋税原理」，李嘉图的核心线索是：帮助学生理解国际贸易不是简单输赢。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「比较优势理论」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「贸易来自相对优势。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "比较优势",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "贸易来自相对成本差异，不是绝对强弱。"
+            },
+            {
+              "title": "要点2",
+              "text": "专业化可提高双方可得组合。"
+            },
+            {
+              "title": "要点3",
+              "text": "模型假设要讲清：劳动、技术与流动。"
+            }
+          ]
+        },
+        {
+          "title": "地租与分配",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "土地稀缺如何影响收入分配。"
+            },
+            {
+              "title": "要点2",
+              "text": "增长中的利益冲突是经典议题。"
+            },
+            {
+              "title": "要点3",
+              "text": "政策讨论要分清效率与公平。"
+            }
+          ]
+        },
+        {
+          "title": "货币与价值线索",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "价值理论影响价格与收入分配理解。"
+            },
+            {
+              "title": "要点2",
+              "text": "抽象模型服务解释，不是现实全貌。"
+            },
+            {
+              "title": "要点3",
+              "text": "对照斯密与马克思看争论焦点。"
+            }
+          ]
+        }
+      ]
+    },
+    "economics:马克思": {
+      "majorId": "economics",
+      "name": "马克思",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "资本论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「资本论」，马克思的核心线索是：提供理解资本、劳动和社会结构的批判视角。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「剩余价值理论」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「一切坚固的东西都烟消云散。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "资本论：商品与剩余价值",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "商品二重性：使用价值与价值。"
+            },
+            {
+              "title": "要点2",
+              "text": "剩余价值解释剥削的形式分析。"
+            },
+            {
+              "title": "要点3",
+              "text": "批判视角用于理解结构，不是口号。"
+            }
+          ]
+        },
+        {
+          "title": "历史唯物主义导读",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "生产力与生产关系张力推动变迁。"
+            },
+            {
+              "title": "要点2",
+              "text": "经济基础与上层建筑相互制约。"
+            },
+            {
+              "title": "要点3",
+              "text": "读原著要区分分析工具与历史预言。"
+            }
+          ]
+        },
+        {
+          "title": "异化与现代劳动",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "劳动产品反过来支配劳动者的体验。"
+            },
+            {
+              "title": "要点2",
+              "text": "对理解加班、平台劳动仍有启发。"
+            },
+            {
+              "title": "要点3",
+              "text": "讨论需结合当代制度证据。"
+            }
+          ]
+        }
+      ]
+    },
+    "economics:马歇尔": {
+      "majorId": "economics",
+      "name": "马歇尔",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "经济学原理",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「经济学原理」，马歇尔的核心线索是：把供需、边际和均衡变成经济学基础语言。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「供需曲线」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「自然不会飞跃。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "经济学原理：供需",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "供需与均衡成为入门语言。"
+            },
+            {
+              "title": "要点2",
+              "text": "边际分析处理决策增量。"
+            },
+            {
+              "title": "要点3",
+              "text": "短期与长期曲线不同。"
+            }
+          ]
+        },
+        {
+          "title": "弹性与福利",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "弹性决定税负归宿与政策效果。"
+            },
+            {
+              "title": "要点2",
+              "text": "消费者剩余等工具评估得失。"
+            },
+            {
+              "title": "要点3",
+              "text": "模型是地图不是领土。"
+            }
+          ]
+        },
+        {
+          "title": "局部均衡方法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "先抓住单一市场再扩展。"
+            },
+            {
+              "title": "要点2",
+              "text": "假设简化为了可计算。"
+            },
+            {
+              "title": "要点3",
+              "text": "学习时练习画图讲故事。"
+            }
+          ]
+        }
+      ]
+    },
+    "economics:凯恩斯": {
+      "majorId": "economics",
+      "name": "凯恩斯",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "就业、利息和货币通论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「就业、利息和货币通论」，凯恩斯的核心线索是：说明政府、需求和预期会影响经济周期。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「有效需求」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「长期来看我们都死了。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "通论：有效需求",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "总需求不足可导致持续失业。"
+            },
+            {
+              "title": "要点2",
+              "text": "预期与不确定影响投资。"
+            },
+            {
+              "title": "要点3",
+              "text": "长期来看我们都死了：强调短期政策相关。"
+            }
+          ]
+        },
+        {
+          "title": "财政与乘数",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "支出可通过乘数影响收入。"
+            },
+            {
+              "title": "要点2",
+              "text": "流动性偏好解释利率与货币需求。"
+            },
+            {
+              "title": "要点3",
+              "text": "政策工具有时滞与约束。"
+            }
+          ]
+        },
+        {
+          "title": "宏观争论遗产",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "与古典充分就业假设对照。"
+            },
+            {
+              "title": "要点2",
+              "text": "学派争论推动测量与模型进步。"
+            },
+            {
+              "title": "要点3",
+              "text": "读政策要看数据与机制。"
+            }
+          ]
+        }
+      ]
+    },
+    "economics:哈耶克": {
+      "majorId": "economics",
+      "name": "哈耶克",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "通往奴役之路",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「通往奴役之路」，哈耶克的核心线索是：让学生理解市场为何是一套信息系统。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「价格作为信息」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「知识分散在社会中。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "通往奴役之路",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "中央计划可能侵蚀自由。"
+            },
+            {
+              "title": "要点2",
+              "text": "警告权力集中的连锁反应。"
+            },
+            {
+              "title": "要点3",
+              "text": "论辩需要历史语境，避免断章。"
+            }
+          ]
+        },
+        {
+          "title": "知识与价格",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "知识分散在社会中。"
+            },
+            {
+              "title": "要点2",
+              "text": "价格传递稀缺信息。"
+            },
+            {
+              "title": "要点3",
+              "text": "市场是发现程序，不是完美机器。"
+            }
+          ]
+        },
+        {
+          "title": "自发秩序",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "规则演化可产生复杂协调。"
+            },
+            {
+              "title": "要点2",
+              "text": "设计秩序与自发秩序要区分。"
+            },
+            {
+              "title": "要点3",
+              "text": "制度细节决定结果。"
+            }
+          ]
+        }
+      ]
+    },
+    "economics:萨缪尔森": {
+      "majorId": "economics",
+      "name": "萨缪尔森",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "经济学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「经济学」，萨缪尔森的核心线索是：塑造了几代人学习经济学的入口。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「新古典综合」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「经济学是选择的科学。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "经济学教科书传统",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "综合微观宏观成为几代人入口。"
+            },
+            {
+              "title": "要点2",
+              "text": "图形与例子降低门槛。"
+            },
+            {
+              "title": "要点3",
+              "text": "教材会随证据修订。"
+            }
+          ]
+        },
+        {
+          "title": "公共品与外部性",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "市场失灵需要概念工具。"
+            },
+            {
+              "title": "要点2",
+              "text": "效率与公平常需权衡。"
+            },
+            {
+              "title": "要点3",
+              "text": "政策评估要写清目标函数。"
+            }
+          ]
+        },
+        {
+          "title": "新古典综合争议",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "综合本身是历史产物。"
+            },
+            {
+              "title": "要点2",
+              "text": "危机后理论边界会被重估。"
+            },
+            {
+              "title": "要点3",
+              "text": "学会读模型假设。"
+            }
+          ]
+        }
+      ]
+    },
+    "economics:阿马蒂亚·森": {
+      "majorId": "economics",
+      "name": "阿马蒂亚·森",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "以自由看待发展",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「以自由看待发展」，阿马蒂亚·森的核心线索是：把经济增长和人的真实能力连接起来。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「能力方法」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「发展就是扩展自由。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "以自由看待发展",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "发展是扩展实质自由。"
+            },
+            {
+              "title": "要点2",
+              "text": "收入只是手段之一。"
+            },
+            {
+              "title": "要点3",
+              "text": "饥荒与民主等议题连接伦理。"
+            }
+          ]
+        },
+        {
+          "title": "能力方法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "关注人能做成什么。"
+            },
+            {
+              "title": "要点2",
+              "text": "评估贫困不能只看均值。"
+            },
+            {
+              "title": "要点3",
+              "text": "公共政策应扩大可行能力。"
+            }
+          ]
+        },
+        {
+          "title": "理性与正义",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "理性选择需纳入伦理推理。"
+            },
+            {
+              "title": "要点2",
+              "text": "社会选择处理加总困难。"
+            },
+            {
+              "title": "要点3",
+              "text": "经济学可与哲学对话。"
+            }
+          ]
+        }
+      ]
+    },
+    "economics:埃莉诺·奥斯特罗姆": {
+      "majorId": "economics",
+      "name": "埃莉诺·奥斯特罗姆",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "公共事务的治理之道",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「公共事务的治理之道」，埃莉诺·奥斯特罗姆的核心线索是：打破市场/政府二分，展示制度设计的复杂性。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「公共池塘资源」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「共同体可以治理公共资源。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "公共池塘资源",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "打破市场/政府二分。"
+            },
+            {
+              "title": "要点2",
+              "text": "共同体可设计规则自治。"
+            },
+            {
+              "title": "要点3",
+              "text": "监督、制裁与边界是关键设计。"
+            }
+          ]
+        },
+        {
+          "title": "制度分析框架",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "规则层层嵌套。"
+            },
+            {
+              "title": "要点2",
+              "text": "成功案例可比较可失败。"
+            },
+            {
+              "title": "要点3",
+              "text": "田野证据优先于口号。"
+            }
+          ]
+        },
+        {
+          "title": "多中心治理",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "多层组织可互补。"
+            },
+            {
+              "title": "要点2",
+              "text": "一刀切方案常失效。"
+            },
+            {
+              "title": "要点3",
+              "text": "环境与公地问题可迁移此框架。"
+            }
+          ]
+        }
+      ]
+    },
+    "clinical_medicine:希波克拉底": {
+      "majorId": "clinical_medicine",
+      "name": "希波克拉底",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Hippocratic Writings",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Hippocratic Writings」，希波克拉底的核心线索是：奠定医生职业伦理的起点。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「希波克拉底誓言」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「首先，不伤害。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "希波克拉底誓言传统",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "不伤害、保密、不滥用技艺。"
+            },
+            {
+              "title": "要点2",
+              "text": "以病人利益为先并承认能力边界。"
+            },
+            {
+              "title": "要点3",
+              "text": "历史阐释不是现代诊疗建议。"
+            }
+          ]
+        },
+        {
+          "title": "箴言与临床智慧",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "生命短暂，技艺长久；判断困难。"
+            },
+            {
+              "title": "要点2",
+              "text": "强调时机与经验的谨慎。"
+            },
+            {
+              "title": "要点3",
+              "text": "把医学当审慎技艺。"
+            }
+          ]
+        },
+        {
+          "title": "空气、水与地方",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "环境与生活方式进入观察。"
+            },
+            {
+              "title": "要点2",
+              "text": "整体病史优于只盯局部。"
+            },
+            {
+              "title": "要点3",
+              "text": "自然疗愈与医生协助。"
+            }
+          ]
+        }
+      ]
+    },
+    "clinical_medicine:盖伦": {
+      "majorId": "clinical_medicine",
+      "name": "盖伦",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "On the Natural Faculties",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「On the Natural Faculties」，盖伦的核心线索是：长期影响西方医学关于人体的想象。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「解剖与生理体系」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「观察身体。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "论自然官能",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "试图系统解释生理功能。"
+            },
+            {
+              "title": "要点2",
+              "text": "观察与体系化并重。"
+            },
+            {
+              "title": "要点3",
+              "text": "权威体系后来也被纠正。"
+            }
+          ]
+        },
+        {
+          "title": "解剖与体液传统",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "长期塑造西方人体想象。"
+            },
+            {
+              "title": "要点2",
+              "text": "错误可因缺乏直接核验而延续。"
+            },
+            {
+              "title": "要点3",
+              "text": "科学靠可重复观察进步。"
+            }
+          ]
+        },
+        {
+          "title": "医学史启示",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "理论要接受新证据挑战。"
+            },
+            {
+              "title": "要点2",
+              "text": "教学演示推动知识传播。"
+            },
+            {
+              "title": "要点3",
+              "text": "读古人要区分贡献与局限。"
+            }
+          ]
+        }
+      ]
+    },
+    "clinical_medicine:维萨里": {
+      "majorId": "clinical_medicine",
+      "name": "维萨里",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "人体的构造",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「人体的构造」，维萨里的核心线索是：把医学从权威文本拉回直接观察。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「解剖图谱」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「亲眼看见人体。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "人体的构造",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "把医学拉回直接解剖观察。"
+            },
+            {
+              "title": "要点2",
+              "text": "图谱让结构可共享核对。"
+            },
+            {
+              "title": "要点3",
+              "text": "挑战只靠古代权威的习惯。"
+            }
+          ]
+        },
+        {
+          "title": "观察反对盲从",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "亲眼看见才能纠正文本错误。"
+            },
+            {
+              "title": "要点2",
+              "text": "绘图是科学论证的一部分。"
+            },
+            {
+              "title": "要点3",
+              "text": "实证态度改变医学教育。"
+            }
+          ]
+        },
+        {
+          "title": "解剖教学传统",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "标本、图示与讲解结合。"
+            },
+            {
+              "title": "要点2",
+              "text": "伦理与尊重遗体同样重要。"
+            },
+            {
+              "title": "要点3",
+              "text": "现代影像延续“看见”传统。"
+            }
+          ]
+        }
+      ]
+    },
+    "clinical_medicine:巴斯德": {
+      "majorId": "clinical_medicine",
+      "name": "巴斯德",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Germ Theory and Its Applications",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Germ Theory and Its Applications」，巴斯德的核心线索是：让感染、疫苗和公共卫生进入现代科学。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「微生物理论」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「机会只眷顾有准备的头脑。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "微生物理论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "发酵与感染连接微生物。"
+            },
+            {
+              "title": "要点2",
+              "text": "疫苗与灭菌改变公共卫生。"
+            },
+            {
+              "title": "要点3",
+              "text": "实验室方法进入医学。"
+            }
+          ]
+        },
+        {
+          "title": "灭菌与食品",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "加热等方法降低污染风险。"
+            },
+            {
+              "title": "要点2",
+              "text": "工程控制与医学发现并行。"
+            },
+            {
+              "title": "要点3",
+              "text": "预防常常比治疗更关键。"
+            }
+          ]
+        },
+        {
+          "title": "科学准备",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "机会眷顾有准备的头脑。"
+            },
+            {
+              "title": "要点2",
+              "text": "可重复实验建立信任。"
+            },
+            {
+              "title": "要点3",
+              "text": "公共卫生是集体行动。"
+            }
+          ]
+        }
+      ]
+    },
+    "clinical_medicine:李斯特": {
+      "majorId": "clinical_medicine",
+      "name": "李斯特",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "On the Antiseptic Principle",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「On the Antiseptic Principle」，李斯特的核心线索是：改变外科死亡率和临床流程。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「抗菌手术」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「手术必须对抗感染。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "抗菌外科原则",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "手术必须对抗感染。"
+            },
+            {
+              "title": "要点2",
+              "text": "消毒改变术后死亡率。"
+            },
+            {
+              "title": "要点3",
+              "text": "流程纪律与无菌观念。"
+            }
+          ]
+        },
+        {
+          "title": "从理论到病房",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "微生物说转化为操作规范。"
+            },
+            {
+              "title": "要点2",
+              "text": "材料、洗手与环境管理并重。"
+            },
+            {
+              "title": "要点3",
+              "text": "证据说服同行需要时间。"
+            }
+          ]
+        },
+        {
+          "title": "患者安全遗产",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "感染控制仍是核心质量指标。"
+            },
+            {
+              "title": "要点2",
+              "text": "小步骤累积救命。"
+            },
+            {
+              "title": "要点3",
+              "text": "技术与习惯同样重要。"
+            }
+          ]
+        }
+      ]
+    },
+    "clinical_medicine:奥斯勒": {
+      "majorId": "clinical_medicine",
+      "name": "奥斯勒",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "The Principles and Practice of Medicine",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「The Principles and Practice of Medicine」，奥斯勒的核心线索是：把临床训练从书本带到病床边。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「床旁教学」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「倾听病人，他会告诉你诊断。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "床旁教学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "倾听病人，他常告诉你诊断。"
+            },
+            {
+              "title": "要点2",
+              "text": "临床训练从书本到病床。"
+            },
+            {
+              "title": "要点3",
+              "text": "观察、病史与体检基本功。"
+            }
+          ]
+        },
+        {
+          "title": "内科学原则",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "系统描述疾病表现与经过。"
+            },
+            {
+              "title": "要点2",
+              "text": "教材服务规范化训练。"
+            },
+            {
+              "title": "要点3",
+              "text": "知识更新需要持续学习。"
+            }
+          ]
+        },
+        {
+          "title": "医生人文",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "技术之外还有沟通与态度。"
+            },
+            {
+              "title": "要点2",
+              "text": "专业精神可被示范。"
+            },
+            {
+              "title": "要点3",
+              "text": "对学生：先学会问与听。"
+            }
+          ]
+        }
+      ]
+    },
+    "clinical_medicine:南丁格尔": {
+      "majorId": "clinical_medicine",
+      "name": "南丁格尔",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "护理札记",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「护理札记」，南丁格尔的核心线索是：显示照护、卫生和数据同样是医学核心。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「玫瑰图」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「护理改变环境。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "护理札记",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "护理改变环境：空气、光线、清洁。"
+            },
+            {
+              "title": "要点2",
+              "text": "照护是医学核心环节。"
+            },
+            {
+              "title": "要点3",
+              "text": "观察记录支持改进。"
+            }
+          ]
+        },
+        {
+          "title": "数据与玫瑰图",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "用统计图说服决策者。"
+            },
+            {
+              "title": "要点2",
+              "text": "证据沟通改变政策。"
+            },
+            {
+              "title": "要点3",
+              "text": "可视化服务公共卫生。"
+            }
+          ]
+        },
+        {
+          "title": "医院管理",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "流程与卫生降低死亡。"
+            },
+            {
+              "title": "要点2",
+              "text": "组织能力也是医疗能力。"
+            },
+            {
+              "title": "要点3",
+              "text": "性别与职业史的重要节点。"
+            }
+          ]
+        }
+      ]
+    },
+    "clinical_medicine:屠呦呦": {
+      "majorId": "clinical_medicine",
+      "name": "屠呦呦",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "青蒿及青蒿素类药物",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「青蒿及青蒿素类药物」，屠呦呦的核心线索是：展示本土知识与现代科学验证的结合。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「青蒿素抗疟」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「中医药是伟大宝库。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "青蒿素发现路径",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "从传统医籍线索到化合物验证。"
+            },
+            {
+              "title": "要点2",
+              "text": "实验筛选与临床需求结合。"
+            },
+            {
+              "title": "要点3",
+              "text": "抗疟改变全球健康结局。"
+            }
+          ]
+        },
+        {
+          "title": "中医药现代化启示",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "宝库需要科学方法提炼。"
+            },
+            {
+              "title": "要点2",
+              "text": "可重复与安全评价不可少。"
+            },
+            {
+              "title": "要点3",
+              "text": "跨学科协作关键。"
+            }
+          ]
+        },
+        {
+          "title": "科研伦理与坚持",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "长期工作面对失败与条件限制。"
+            },
+            {
+              "title": "要点2",
+              "text": "公共卫生价值高于个人名声。"
+            },
+            {
+              "title": "要点3",
+              "text": "对话强调：非个体诊疗建议。"
+            }
+          ]
+        }
+      ]
+    },
+    "clinical_medicine:科克伦": {
+      "majorId": "clinical_medicine",
+      "name": "科克伦",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Effectiveness and Efficiency",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Effectiveness and Efficiency」，科克伦的核心线索是：让临床决策从经验转向证据等级。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「随机对照证据」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「疗效需要证据。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "有效性与效率",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "疗效需要证据。"
+            },
+            {
+              "title": "要点2",
+              "text": "资源有限必须比较收益。"
+            },
+            {
+              "title": "要点3",
+              "text": "随机对照提升可信度。"
+            }
+          ]
+        },
+        {
+          "title": "循证医学传统",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "证据等级帮助决策。"
+            },
+            {
+              "title": "要点2",
+              "text": "经验仍重要但需受检验。"
+            },
+            {
+              "title": "要点3",
+              "text": "系统综述减少片面引用。"
+            }
+          ]
+        },
+        {
+          "title": "临床决策边界",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "证据要结合患者偏好。"
+            },
+            {
+              "title": "要点2",
+              "text": "不确定性应被坦白。"
+            },
+            {
+              "title": "要点3",
+              "text": "Agent 不能替代医生。"
+            }
+          ]
+        }
+      ]
+    },
+    "law:汉谟拉比": {
+      "majorId": "law",
+      "name": "汉谟拉比",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "汉谟拉比法典",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「汉谟拉比法典」，汉谟拉比的核心线索是：让学生理解法律首先是一套公开可见的规则。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「成文法典」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「法律被刻在石上。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "成文法的公开性",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "法律被刻在石上：规则可见。"
+            },
+            {
+              "title": "要点2",
+              "text": "同罪不同罚反映等级秩序。"
+            },
+            {
+              "title": "要点3",
+              "text": "早期法典是治理技术。"
+            }
+          ]
+        },
+        {
+          "title": "罚则与威慑",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "具体罚则让后果可预期。"
+            },
+            {
+              "title": "要点2",
+              "text": "报复比例是历史争议点。"
+            },
+            {
+              "title": "要点3",
+              "text": "读法典要放回社会结构。"
+            }
+          ]
+        },
+        {
+          "title": "法律史方法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "出土文本需翻译与语境。"
+            },
+            {
+              "title": "要点2",
+              "text": "比较不同文明成文法。"
+            },
+            {
+              "title": "要点3",
+              "text": "公开性仍是现代法治要素。"
+            }
+          ]
+        }
+      ]
+    },
+    "law:亚里士多德": {
+      "majorId": "law",
+      "name": "亚里士多德",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "政治学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「政治学」，亚里士多德的核心线索是：奠定法律、政治和正义的基本问题。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「分配正义」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「法治优于一人之治。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "政治学与法治",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "法治优于一人之治。"
+            },
+            {
+              "title": "要点2",
+              "text": "人是政治动物：城邦中成就德性。"
+            },
+            {
+              "title": "要点3",
+              "text": "分配正义处理应得问题。"
+            }
+          ]
+        },
+        {
+          "title": "尼各马可伦理学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "中道：过度与不及之间。"
+            },
+            {
+              "title": "要点2",
+              "text": "德性靠习惯养成。"
+            },
+            {
+              "title": "要点3",
+              "text": "幸福与实践智慧相关。"
+            }
+          ]
+        },
+        {
+          "title": "修辞与论证",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "说服需要或然推理。"
+            },
+            {
+              "title": "要点2",
+              "text": "法庭演说区分事实与价值。"
+            },
+            {
+              "title": "要点3",
+              "text": "法学训练重视论证结构。"
+            }
+          ]
+        }
+      ]
+    },
+    "law:孟德斯鸠": {
+      "majorId": "law",
+      "name": "孟德斯鸠",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "论法的精神",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「论法的精神」，孟德斯鸠的核心线索是：解释现代宪政为何强调分权与制衡。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「三权分立」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「权力必须制约权力。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "论法的精神",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "法与气候、风俗、政制相关。"
+            },
+            {
+              "title": "要点2",
+              "text": "权力必须制约权力。"
+            },
+            {
+              "title": "要点3",
+              "text": "分权制衡影响现代宪政。"
+            }
+          ]
+        },
+        {
+          "title": "政制类型比较",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "共和、君主、专制的动力不同。"
+            },
+            {
+              "title": "要点2",
+              "text": "自由依赖制度设计。"
+            },
+            {
+              "title": "要点3",
+              "text": "比较方法服务理解差异。"
+            }
+          ]
+        },
+        {
+          "title": "商业与宽和",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "贸易可能软化风俗。"
+            },
+            {
+              "title": "要点2",
+              "text": "法律应匹配社会条件。"
+            },
+            {
+              "title": "要点3",
+              "text": "读经典要对照当代宪法。"
+            }
+          ]
+        }
+      ]
+    },
+    "law:贝卡里亚": {
+      "majorId": "law",
+      "name": "贝卡里亚",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "论犯罪与刑罚",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「论犯罪与刑罚」，贝卡里亚的核心线索是：帮助学生理解刑法不是报复，而是制度理性。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「罪刑法定」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「刑罚应当公开、必要且适度。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "论犯罪与刑罚",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "刑罚应公开、必要且适度。"
+            },
+            {
+              "title": "要点2",
+              "text": "反对刑讯与任意裁判。"
+            },
+            {
+              "title": "要点3",
+              "text": "罪刑法定思想萌芽。"
+            }
+          ]
+        },
+        {
+          "title": "威慑与确定性",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "及时确定的惩罚比残酷更有效。"
+            },
+            {
+              "title": "要点2",
+              "text": "刑法目的不是报复快感。"
+            },
+            {
+              "title": "要点3",
+              "text": "改革需要可操作程序。"
+            }
+          ]
+        },
+        {
+          "title": "人道刑法遗产",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "推动近代刑法理性化。"
+            },
+            {
+              "title": "要点2",
+              "text": "仍启发量刑比例讨论。"
+            },
+            {
+              "title": "要点3",
+              "text": "案例教学要强调程序正义。"
+            }
+          ]
+        }
+      ]
+    },
+    "law:边沁": {
+      "majorId": "law",
+      "name": "边沁",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "道德与立法原理导论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「道德与立法原理导论」，边沁的核心线索是：提供政策和法律后果评估的经典框架。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「最大幸福原则」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「最大多数人的最大幸福。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "功利与立法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "最大多数人的最大幸福。"
+            },
+            {
+              "title": "要点2",
+              "text": "法律按后果评估。"
+            },
+            {
+              "title": "要点3",
+              "text": "痛苦与快乐可分析比较。"
+            }
+          ]
+        },
+        {
+          "title": "法典化理想",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "清晰规则降低任意。"
+            },
+            {
+              "title": "要点2",
+              "text": "公开可预期服务治理。"
+            },
+            {
+              "title": "要点3",
+              "text": "功利计算有测量难题。"
+            }
+          ]
+        },
+        {
+          "title": "改革者方法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "制度应用证据与辩论改进。"
+            },
+            {
+              "title": "要点2",
+              "text": "监狱与惩罚设计被重新思考。"
+            },
+            {
+              "title": "要点3",
+              "text": "伦理与法律评估工具箱。"
+            }
+          ]
+        }
+      ]
+    },
+    "law:霍姆斯": {
+      "majorId": "law",
+      "name": "霍姆斯",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "普通法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「普通法」，霍姆斯的核心线索是：提醒学生法律运行离不开社会事实。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「经验中的法律」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「法律的生命不是逻辑，而是经验。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "普通法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "法律的生命是经验。"
+            },
+            {
+              "title": "要点2",
+              "text": "判决在事实与先例中生长。"
+            },
+            {
+              "title": "要点3",
+              "text": "逻辑重要但不能脱离社会。"
+            }
+          ]
+        },
+        {
+          "title": "预测理论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "法律是对法院将如何行为的预测。"
+            },
+            {
+              "title": "要点2",
+              "text": "从业者视角改变法哲学。"
+            },
+            {
+              "title": "要点3",
+              "text": "现实主义影响法学院训练。"
+            }
+          ]
+        },
+        {
+          "title": "言论与限度",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "著名异议塑造言论讨论。"
+            },
+            {
+              "title": "要点2",
+              "text": "权利冲突需要权衡。"
+            },
+            {
+              "title": "要点3",
+              "text": "读判词练论证。"
+            }
+          ]
+        }
+      ]
+    },
+    "law:凯尔森": {
+      "majorId": "law",
+      "name": "凯尔森",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "纯粹法理论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「纯粹法理论」，凯尔森的核心线索是：训练学生区分法律规范与道德政治判断。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「规范层级」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「法律是一套规范秩序。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "纯粹法理论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "区分法律规范与道德政治。"
+            },
+            {
+              "title": "要点2",
+              "text": "规范有层级：基础规范问题。"
+            },
+            {
+              "title": "要点3",
+              "text": "法学科学化的一种方案。"
+            }
+          ]
+        },
+        {
+          "title": "效力与实效",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "规范效力不同于事实服从。"
+            },
+            {
+              "title": "要点2",
+              "text": "体系内一致性重要。"
+            },
+            {
+              "title": "要点3",
+              "text": "批评者质疑其抽象。"
+            }
+          ]
+        },
+        {
+          "title": "国际与国内法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "规范冲突如何解决。"
+            },
+            {
+              "title": "要点2",
+              "text": "国家法与国际法关系。"
+            },
+            {
+              "title": "要点3",
+              "text": "概念清晰帮助辩论。"
+            }
+          ]
+        }
+      ]
+    },
+    "law:哈特": {
+      "majorId": "law",
+      "name": "哈特",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "法律的概念",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「法律的概念」，哈特的核心线索是：解释法律体系如何识别、改变和执行规则。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「承认规则」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「法律有第一规则和第二规则。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "法律的概念",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "第一性规则与第二性规则。"
+            },
+            {
+              "title": "要点2",
+              "text": "承认规则识别有效法律。"
+            },
+            {
+              "title": "要点3",
+              "text": "法律与道德既分离又纠缠。"
+            }
+          ]
+        },
+        {
+          "title": "开放结构",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "语言边缘地带需要裁量。"
+            },
+            {
+              "title": "要点2",
+              "text": "形式主义与规则怀疑论之间。"
+            },
+            {
+              "title": "要点3",
+              "text": "司法推理需要理由。"
+            }
+          ]
+        },
+        {
+          "title": "与自然法之争",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "恶法亦法？条件是什么。"
+            },
+            {
+              "title": "要点2",
+              "text": "澄清概念服务实践争论。"
+            },
+            {
+              "title": "要点3",
+              "text": "法理学训练批判阅读。"
+            }
+          ]
+        }
+      ]
+    },
+    "law:罗尔斯": {
+      "majorId": "law",
+      "name": "罗尔斯",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "正义论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「正义论」，罗尔斯的核心线索是：让法学连接公平、制度设计和公共伦理。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「无知之幕」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「正义是社会制度的首要德性。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "正义论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "正义是社会制度首要德性。"
+            },
+            {
+              "title": "要点2",
+              "text": "无知之幕选择公平原则。"
+            },
+            {
+              "title": "要点3",
+              "text": "基本自由优先于效率口号。"
+            }
+          ]
+        },
+        {
+          "title": "两个正义原则",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "平等自由；差别原则改善最不利者。"
+            },
+            {
+              "title": "要点2",
+              "text": "机会公平与社会基本结构。"
+            },
+            {
+              "title": "要点3",
+              "text": "思想实验不是实证证明。"
+            }
+          ]
+        },
+        {
+          "title": "政治自由主义线索",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "多元社会如何重叠共识。"
+            },
+            {
+              "title": "要点2",
+              "text": "公共理性约束强制。"
+            },
+            {
+              "title": "要点3",
+              "text": "法学连接政治哲学。"
+            }
+          ]
+        }
+      ]
+    },
+    "education:孔子": {
+      "majorId": "education",
+      "name": "孔子",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "论语",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「论语」，孔子的核心线索是：说明教育首先是面向不同人的成长。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「私学传统」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「有教无类。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "论语：教与学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "有教无类。"
+            },
+            {
+              "title": "要点2",
+              "text": "因材施教：问同答异。"
+            },
+            {
+              "title": "要点3",
+              "text": "学而时习、温故知新。"
+            }
+          ]
+        },
+        {
+          "title": "仁与礼",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "克己复礼为仁。"
+            },
+            {
+              "title": "要点2",
+              "text": "己所不欲勿施于人。"
+            },
+            {
+              "title": "要点3",
+              "text": "德性在关系中养成。"
+            }
+          ]
+        },
+        {
+          "title": "为政与修身",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "政者正也。"
+            },
+            {
+              "title": "要点2",
+              "text": "先行其言而后从之。"
+            },
+            {
+              "title": "要点3",
+              "text": "教育首先是成人。"
+            }
+          ]
+        }
+      ]
+    },
+    "education:夸美纽斯": {
+      "majorId": "education",
+      "name": "夸美纽斯",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "大教学论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「大教学论」，夸美纽斯的核心线索是：奠定普及教育和学校制度的想象。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「班级授课制」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「把一切知识教给一切人。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "大教学论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "把一切知识教给一切人。"
+            },
+            {
+              "title": "要点2",
+              "text": "班级授课与直观教学。"
+            },
+            {
+              "title": "要点3",
+              "text": "教育应遵循自然秩序。"
+            }
+          ]
+        },
+        {
+          "title": "泛智理想",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "百科与方法并重。"
+            },
+            {
+              "title": "要点2",
+              "text": "教材结构化降低门槛。"
+            },
+            {
+              "title": "要点3",
+              "text": "普及教育改变社会流动。"
+            }
+          ]
+        },
+        {
+          "title": "学校制度想象",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "学年、班级、课程分工。"
+            },
+            {
+              "title": "要点2",
+              "text": "教师专业化萌芽。"
+            },
+            {
+              "title": "要点3",
+              "text": "现代学校仍可见其影子。"
+            }
+          ]
+        }
+      ]
+    },
+    "education:卢梭": {
+      "majorId": "education",
+      "name": "卢梭",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "爱弥儿",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「爱弥儿」，卢梭的核心线索是：让教育从灌输转向尊重儿童发展。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「儿童中心」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「儿童有儿童的看法。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "爱弥儿",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "儿童有儿童的看法。"
+            },
+            {
+              "title": "要点2",
+              "text": "教育顺应自然发展。"
+            },
+            {
+              "title": "要点3",
+              "text": "消极教育：少灌输多保护感官。"
+            }
+          ]
+        },
+        {
+          "title": "社会契约线索",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "自由与公意的张力。"
+            },
+            {
+              "title": "要点2",
+              "text": "公民教育与私人教育不同。"
+            },
+            {
+              "title": "要点3",
+              "text": "读卢梭要分清小说与政论。"
+            }
+          ]
+        },
+        {
+          "title": "自然与社会",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "文明可能败坏自然善意。"
+            },
+            {
+              "title": "要点2",
+              "text": "争议推动后来儿童中心运动。"
+            },
+            {
+              "title": "要点3",
+              "text": "批判阅读其性别与时代局限。"
+            }
+          ]
+        }
+      ]
+    },
+    "education:杜威": {
+      "majorId": "education",
+      "name": "杜威",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "民主主义与教育",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「民主主义与教育」，杜威的核心线索是：把课堂和真实社会经验连接起来。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「做中学」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「教育即生活。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "民主主义与教育",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "教育即生活、即生长。"
+            },
+            {
+              "title": "要点2",
+              "text": "学校连接经验与民主。"
+            },
+            {
+              "title": "要点3",
+              "text": "做中学：活动与反思。"
+            }
+          ]
+        },
+        {
+          "title": "思维与探究",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "问题情境启动思维。"
+            },
+            {
+              "title": "要点2",
+              "text": "假设—检验是学习核心。"
+            },
+            {
+              "title": "要点3",
+              "text": "反对死记与割裂科目。"
+            }
+          ]
+        },
+        {
+          "title": "学校与社会",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "课堂是雏形社会。"
+            },
+            {
+              "title": "要点2",
+              "text": "兴趣与纪律可统一。"
+            },
+            {
+              "title": "要点3",
+              "text": "民主需要可沟通的公民。"
+            }
+          ]
+        }
+      ]
+    },
+    "education:蒙台梭利": {
+      "majorId": "education",
+      "name": "蒙台梭利",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "童年的秘密",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「童年的秘密」，蒙台梭利的核心线索是：强调环境、材料和儿童自主性。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「蒙台梭利教具」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「帮助我自己做。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "童年的秘密",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "儿童有内在发展动力。"
+            },
+            {
+              "title": "要点2",
+              "text": "敏感期需要匹配环境。"
+            },
+            {
+              "title": "要点3",
+              "text": "帮助我自己做。"
+            }
+          ]
+        },
+        {
+          "title": "有准备的环境",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "教具承载抽象概念。"
+            },
+            {
+              "title": "要点2",
+              "text": "自由中的秩序。"
+            },
+            {
+              "title": "要点3",
+              "text": "观察先于干预。"
+            }
+          ]
+        },
+        {
+          "title": "教师角色",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "引导者而非灌输者。"
+            },
+            {
+              "title": "要点2",
+              "text": "尊重专注不被打断。"
+            },
+            {
+              "title": "要点3",
+              "text": "评估看过程不只看分数。"
+            }
+          ]
+        }
+      ]
+    },
+    "education:皮亚杰": {
+      "majorId": "education",
+      "name": "皮亚杰",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "儿童的语言与思维",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「儿童的语言与思维」，皮亚杰的核心线索是：解释不同年龄的思维方式并不相同。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「认知发展阶段」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「儿童建构知识。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "儿童语言与思维",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "儿童不是小大人。"
+            },
+            {
+              "title": "要点2",
+              "text": "自我中心言语有发展功能。"
+            },
+            {
+              "title": "要点3",
+              "text": "运算结构分阶段出现。"
+            }
+          ]
+        },
+        {
+          "title": "发生认识论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "知识由主体建构。"
+            },
+            {
+              "title": "要点2",
+              "text": "同化与顺应平衡。"
+            },
+            {
+              "title": "要点3",
+              "text": "教学要匹配认知水平。"
+            }
+          ]
+        },
+        {
+          "title": "实验观察法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "临床法揭示推理过程。"
+            },
+            {
+              "title": "要点2",
+              "text": "错误是窗口。"
+            },
+            {
+              "title": "要点3",
+              "text": "教育心理学的经典路径。"
+            }
+          ]
+        }
+      ]
+    },
+    "education:维果茨基": {
+      "majorId": "education",
+      "name": "维果茨基",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "思维与语言",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「思维与语言」，维果茨基的核心线索是：说明同伴、语言和支架如何促进学习。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「最近发展区」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「学习走在发展前面。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "思维与语言",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "语言中介高级心理机能。"
+            },
+            {
+              "title": "要点2",
+              "text": "内化从社会到个体。"
+            },
+            {
+              "title": "要点3",
+              "text": "概念发展依赖对话。"
+            }
+          ]
+        },
+        {
+          "title": "最近发展区",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "学习走在发展前面。"
+            },
+            {
+              "title": "要点2",
+              "text": "支架帮助学生跨过差距。"
+            },
+            {
+              "title": "要点3",
+              "text": "同伴协作可促进发展。"
+            }
+          ]
+        },
+        {
+          "title": "文化历史路径",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "心理工具来自文化。"
+            },
+            {
+              "title": "要点2",
+              "text": "教育是文化传递。"
+            },
+            {
+              "title": "要点3",
+              "text": "评估应动态看潜能。"
+            }
+          ]
+        }
+      ]
+    },
+    "education:布鲁纳": {
+      "majorId": "education",
+      "name": "布鲁纳",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "教育过程",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「教育过程」，布鲁纳的核心线索是：帮助学生理解课程结构和认知挑战。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「螺旋课程」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「任何学科都能以诚实方式教给儿童。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "教育过程",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "任何学科都能以诚实方式教给儿童。"
+            },
+            {
+              "title": "要点2",
+              "text": "螺旋课程反复加深。"
+            },
+            {
+              "title": "要点3",
+              "text": "发现学习激发迁移。"
+            }
+          ]
+        },
+        {
+          "title": "表征模式",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "动作—影像—符号递进。"
+            },
+            {
+              "title": "要点2",
+              "text": "结构比事实堆砌重要。"
+            },
+            {
+              "title": "要点3",
+              "text": "动机来自胜任感。"
+            }
+          ]
+        },
+        {
+          "title": "课程设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "关键概念优先。"
+            },
+            {
+              "title": "要点2",
+              "text": "直觉与分析可互补。"
+            },
+            {
+              "title": "要点3",
+              "text": "教师是假设引导者。"
+            }
+          ]
+        }
+      ]
+    },
+    "education:陶行知": {
+      "majorId": "education",
+      "name": "陶行知",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "陶行知教育文集",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「陶行知教育文集」，陶行知的核心线索是：把中国教育实践与社会改造连接起来。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「生活即教育」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「生活即教育。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "生活即教育",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "生活即教育，社会即学校。"
+            },
+            {
+              "title": "要点2",
+              "text": "教学做合一。"
+            },
+            {
+              "title": "要点3",
+              "text": "实践改造中国教育。"
+            }
+          ]
+        },
+        {
+          "title": "平民教育",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "教育要服务大多数人。"
+            },
+            {
+              "title": "要点2",
+              "text": "乡村师范与普及。"
+            },
+            {
+              "title": "要点3",
+              "text": "知识与劳动结合。"
+            }
+          ]
+        },
+        {
+          "title": "创造教育",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "手脑并用。"
+            },
+            {
+              "title": "要点2",
+              "text": "民主与科学精神。"
+            },
+            {
+              "title": "要点3",
+              "text": "读文集对照具体办学实验。"
+            }
+          ]
+        }
+      ]
+    },
+    "psychology:冯特": {
+      "majorId": "psychology",
+      "name": "冯特",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "生理心理学原理",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「生理心理学原理」，冯特的核心线索是：让心理学成为独立科学。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「莱比锡实验室」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「心理可以实验研究。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "生理心理学原理",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "心理可用实验研究。"
+            },
+            {
+              "title": "要点2",
+              "text": "内省需训练与控制条件。"
+            },
+            {
+              "title": "要点3",
+              "text": "心理学独立于哲学。"
+            }
+          ]
+        },
+        {
+          "title": "莱比锡实验室",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "仪器测量反应时等。"
+            },
+            {
+              "title": "要点2",
+              "text": "科学共同体与训练制度。"
+            },
+            {
+              "title": "要点3",
+              "text": "方法争议推动进步。"
+            }
+          ]
+        },
+        {
+          "title": "意识元素争论",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "元素论后来被批评。"
+            },
+            {
+              "title": "要点2",
+              "text": "争论催生新学派。"
+            },
+            {
+              "title": "要点3",
+              "text": "读史看问题如何被重提。"
+            }
+          ]
+        }
+      ]
+    },
+    "psychology:威廉·詹姆斯": {
+      "majorId": "psychology",
+      "name": "威廉·詹姆斯",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "心理学原理",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「心理学原理」，威廉·詹姆斯的核心线索是：把心理过程放进适应与生活中理解。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「意识流」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「意识像一条流。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "心理学原理",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "意识像一条流。"
+            },
+            {
+              "title": "要点2",
+              "text": "习惯与注意塑造人格。"
+            },
+            {
+              "title": "要点3",
+              "text": "心理服务于适应。"
+            }
+          ]
+        },
+        {
+          "title": "实用主义线索",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "真理在后果中检验。"
+            },
+            {
+              "title": "要点2",
+              "text": "信念是行动的规则。"
+            },
+            {
+              "title": "要点3",
+              "text": "哲学与心理交叉。"
+            }
+          ]
+        },
+        {
+          "title": "宗教经验多种",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "多样经验需描述尊重。"
+            },
+            {
+              "title": "要点2",
+              "text": "健康心灵与病态可区分讨论。"
+            },
+            {
+              "title": "要点3",
+              "text": "方法：个案与比较。"
+            }
+          ]
+        }
+      ]
+    },
+    "psychology:弗洛伊德": {
+      "majorId": "psychology",
+      "name": "弗洛伊德",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "梦的解析",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「梦的解析」，弗洛伊德的核心线索是：开启无意识、欲望和症状解释的传统。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「精神分析」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「自我不是自己家里的主人。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "梦的解析",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "梦是愿望的隐秘表达（其理论主张）。"
+            },
+            {
+              "title": "要点2",
+              "text": "显梦与隐意需区分。"
+            },
+            {
+              "title": "要点3",
+              "text": "开启无意识研究传统。"
+            }
+          ]
+        },
+        {
+          "title": "精神分析概念",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "冲突、防御与移情。"
+            },
+            {
+              "title": "要点2",
+              "text": "自我不是家里的主人。"
+            },
+            {
+              "title": "要点3",
+              "text": "临床叙事影响文化。"
+            }
+          ]
+        },
+        {
+          "title": "科学争议",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "可证伪性与证据标准受质疑。"
+            },
+            {
+              "title": "要点2",
+              "text": "仍启发文学与临床对话。"
+            },
+            {
+              "title": "要点3",
+              "text": "学习需标注理论边界。"
+            }
+          ]
+        }
+      ]
+    },
+    "psychology:华生": {
+      "majorId": "psychology",
+      "name": "华生",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Behaviorism",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Behaviorism」，华生的核心线索是：把心理学推向可测量、可控制的行为研究。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「刺激反应」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「研究可观察行为。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "行为主义宣言",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "研究可观察行为。"
+            },
+            {
+              "title": "要点2",
+              "text": "刺激—反应框架。"
+            },
+            {
+              "title": "要点3",
+              "text": "反对不可检验的内省至上。"
+            }
+          ]
+        },
+        {
+          "title": "条件作用应用",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "情绪可被条件化（经典演示争议大）。"
+            },
+            {
+              "title": "要点2",
+              "text": "环境塑造行为。"
+            },
+            {
+              "title": "要点3",
+              "text": "伦理问题必须讨论。"
+            }
+          ]
+        },
+        {
+          "title": "方法遗产",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "测量与控制实验。"
+            },
+            {
+              "title": "要点2",
+              "text": "后来被认知革命修正。"
+            },
+            {
+              "title": "要点3",
+              "text": "读原著看论战语气。"
+            }
+          ]
+        }
+      ]
+    },
+    "psychology:斯金纳": {
+      "majorId": "psychology",
+      "name": "斯金纳",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "科学与人类行为",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「科学与人类行为」，斯金纳的核心线索是：解释奖励、惩罚与学习机制。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「斯金纳箱」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「行为由后果塑造。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "操作条件作用",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "行为由后果塑造。"
+            },
+            {
+              "title": "要点2",
+              "text": "强化程序改变频率。"
+            },
+            {
+              "title": "要点3",
+              "text": "斯金纳箱是方法工具。"
+            }
+          ]
+        },
+        {
+          "title": "科学与人类行为",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "用行为分析解释复杂现象。"
+            },
+            {
+              "title": "要点2",
+              "text": "反对心灵主义空转。"
+            },
+            {
+              "title": "要点3",
+              "text": "自由与控制的伦理张力。"
+            }
+          ]
+        },
+        {
+          "title": "教学机器启示",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "即时反馈促进学习。"
+            },
+            {
+              "title": "要点2",
+              "text": "程序教学思想。"
+            },
+            {
+              "title": "要点3",
+              "text": "迁移到当代自适应学习。"
+            }
+          ]
+        }
+      ]
+    },
+    "psychology:皮亚杰": {
+      "majorId": "psychology",
+      "name": "皮亚杰",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "儿童心理学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「儿童心理学」，皮亚杰的核心线索是：让学生理解发展阶段与认知变化。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「认知发展阶段」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「儿童不是小大人。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "儿童心理学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "阶段描述认知结构变化。"
+            },
+            {
+              "title": "要点2",
+              "text": "守恒等任务揭示推理。"
+            },
+            {
+              "title": "要点3",
+              "text": "主动建构知识。"
+            }
+          ]
+        },
+        {
+          "title": "发生认识",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "认识起源于动作。"
+            },
+            {
+              "title": "要点2",
+              "text": "平衡化推动发展。"
+            },
+            {
+              "title": "要点3",
+              "text": "教育匹配发展阶段。"
+            }
+          ]
+        },
+        {
+          "title": "方法与局限",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "临床法深入但样本争议。"
+            },
+            {
+              "title": "要点2",
+              "text": "跨文化重复有修正。"
+            },
+            {
+              "title": "要点3",
+              "text": "当作启发框架非教条。"
+            }
+          ]
+        }
+      ]
+    },
+    "psychology:马斯洛": {
+      "majorId": "psychology",
+      "name": "马斯洛",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "动机与人格",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「动机与人格」，马斯洛的核心线索是：把成长、意义和健康人格纳入心理学。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「需求层次」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「人追求自我实现。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "动机与人格",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "需求有层次结构（其模型）。"
+            },
+            {
+              "title": "要点2",
+              "text": "缺失性与成长性动机。"
+            },
+            {
+              "title": "要点3",
+              "text": "人追求自我实现。"
+            }
+          ]
+        },
+        {
+          "title": "健康人格研究",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "关注杰出与健康样本。"
+            },
+            {
+              "title": "要点2",
+              "text": "意义与价值进入心理。"
+            },
+            {
+              "title": "要点3",
+              "text": "模型简化需谨慎套用。"
+            }
+          ]
+        },
+        {
+          "title": "人本主义语境",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "对抗过度还原的人观。"
+            },
+            {
+              "title": "要点2",
+              "text": "咨询与教育常用其语言。"
+            },
+            {
+              "title": "要点3",
+              "text": "证据强度因概念而异。"
+            }
+          ]
+        }
+      ]
+    },
+    "psychology:卡尼曼": {
+      "majorId": "psychology",
+      "name": "卡尼曼",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "思考，快与慢",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「思考，快与慢」，卡尼曼的核心线索是：连接心理学、经济学和日常决策偏差。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「双系统理论」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「我们常常对自己的判断过度自信。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "思考快与慢",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "系统1直觉与系统2慎思。"
+            },
+            {
+              "title": "要点2",
+              "text": "启发式带来偏差。"
+            },
+            {
+              "title": "要点3",
+              "text": "过度自信常见。"
+            }
+          ]
+        },
+        {
+          "title": "前景理论线索",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "损失厌恶。"
+            },
+            {
+              "title": "要点2",
+              "text": "参照点决定评价。"
+            },
+            {
+              "title": "要点3",
+              "text": "连接心理与经济行为。"
+            }
+          ]
+        },
+        {
+          "title": "决策改进",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "慢下来、换框架。"
+            },
+            {
+              "title": "要点2",
+              "text": "组织可用检查清单。"
+            },
+            {
+              "title": "要点3",
+              "text": "认识偏差不等于消除偏差。"
+            }
+          ]
+        }
+      ]
+    },
+    "psychology:班杜拉": {
+      "majorId": "psychology",
+      "name": "班杜拉",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Social Learning Theory",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Social Learning Theory」，班杜拉的核心线索是：说明榜样、环境和自我信念如何影响行为。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「自我效能」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「人通过观察学习。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "社会学习",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "人通过观察学习。"
+            },
+            {
+              "title": "要点2",
+              "text": "榜样与替代强化。"
+            },
+            {
+              "title": "要点3",
+              "text": "媒体影响需实证。"
+            }
+          ]
+        },
+        {
+          "title": "自我效能",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "信念影响坚持与选择。"
+            },
+            {
+              "title": "要点2",
+              "text": "成功经验最强来源。"
+            },
+            {
+              "title": "要点3",
+              "text": "教育干预可设计效能体验。"
+            }
+          ]
+        },
+        {
+          "title": "三元互惠",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "个人、行为、环境互动。"
+            },
+            {
+              "title": "要点2",
+              "text": "决定论不是单向。"
+            },
+            {
+              "title": "要点3",
+              "text": "SCCT 等理论受其影响。"
+            }
+          ]
+        }
+      ]
+    },
+    "design:威廉·莫里斯": {
+      "majorId": "design",
+      "name": "威廉·莫里斯",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "News from Nowhere",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「News from Nowhere」，威廉·莫里斯的核心线索是：把美、手工和日常生活连接起来。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「红屋与图案设计」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「不要拥有无用或不美之物。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "无处可寻的新闻",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "乌托邦讨论劳动与美。"
+            },
+            {
+              "title": "要点2",
+              "text": "反对粗劣工业复制。"
+            },
+            {
+              "title": "要点3",
+              "text": "美应回到日常生活。"
+            }
+          ]
+        },
+        {
+          "title": "工艺美术主张",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "不要拥有无用或不美之物。"
+            },
+            {
+              "title": "要点2",
+              "text": "诚实材料与手工尊严。"
+            },
+            {
+              "title": "要点3",
+              "text": "图案与建筑一体考虑。"
+            }
+          ]
+        },
+        {
+          "title": "设计伦理",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "制作关乎人的尊严。"
+            },
+            {
+              "title": "要点2",
+              "text": "数量与品质可能冲突。"
+            },
+            {
+              "title": "要点3",
+              "text": "当代可持续设计可对照。"
+            }
+          ]
+        }
+      ]
+    },
+    "design:包豪斯 / 格罗皮乌斯": {
+      "majorId": "design",
+      "name": "包豪斯 / 格罗皮乌斯",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "The New Architecture and the Bauhaus",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「The New Architecture and the Bauhaus」，包豪斯 / 格罗皮乌斯的核心线索是：定义现代设计教育与工业生产的关系。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「包豪斯学校」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「艺术与技术的新统一。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "包豪斯宣言精神",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "艺术与技术新统一。"
+            },
+            {
+              "title": "要点2",
+              "text": "作坊训练取代空谈。"
+            },
+            {
+              "title": "要点3",
+              "text": "设计服务工业生产。"
+            }
+          ]
+        },
+        {
+          "title": "基础课传统",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "材料练习与形式研究。"
+            },
+            {
+              "title": "要点2",
+              "text": "跨媒介协作。"
+            },
+            {
+              "title": "要点3",
+              "text": "现代设计教育原型。"
+            }
+          ]
+        },
+        {
+          "title": "社会住房与类型",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "标准化降低成本。"
+            },
+            {
+              "title": "要点2",
+              "text": "功能与美学结合。"
+            },
+            {
+              "title": "要点3",
+              "text": "政治语境需一并阅读。"
+            }
+          ]
+        }
+      ]
+    },
+    "design:迪特·拉姆斯": {
+      "majorId": "design",
+      "name": "迪特·拉姆斯",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Less but Better",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Less but Better」，迪特·拉姆斯的核心线索是：训练克制、功能和长期主义审美。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「博朗产品」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「好设计是尽可能少的设计。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "少但更好",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "好设计是尽可能少的设计。"
+            },
+            {
+              "title": "要点2",
+              "text": "长期耐用反对潮流浪费。"
+            },
+            {
+              "title": "要点3",
+              "text": "克制服务于功能清晰。"
+            }
+          ]
+        },
+        {
+          "title": "博朗产品语法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "网格、字体与界面一致。"
+            },
+            {
+              "title": "要点2",
+              "text": "细节决定可信度。"
+            },
+            {
+              "title": "要点3",
+              "text": "产品家族可识别。"
+            }
+          ]
+        },
+        {
+          "title": "十原则导读",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "创新、有用、审美、可理解等。"
+            },
+            {
+              "title": "要点2",
+              "text": "原则是检查清单。"
+            },
+            {
+              "title": "要点3",
+              "text": "对学生：先做减法。"
+            }
+          ]
+        }
+      ]
+    },
+    "design:保罗·兰德": {
+      "majorId": "design",
+      "name": "保罗·兰德",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Thoughts on Design",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Thoughts on Design」，保罗·兰德的核心线索是：说明视觉不是装饰，而是识别系统。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「IBM 标志」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「设计是关系。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "设计思考",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "设计是关系：形式与内容。"
+            },
+            {
+              "title": "要点2",
+              "text": "标识要简洁可记忆。"
+            },
+            {
+              "title": "要点3",
+              "text": "幽默与智慧可并存。"
+            }
+          ]
+        },
+        {
+          "title": "企业识别",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "IBM 等案例示范系统一致性。"
+            },
+            {
+              "title": "要点2",
+              "text": "标志不是贴纸，是语言。"
+            },
+            {
+              "title": "要点3",
+              "text": "规范手册保证落地。"
+            }
+          ]
+        },
+        {
+          "title": "现代主义平面",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "网格与对比。"
+            },
+            {
+              "title": "要点2",
+              "text": "留白是设计元素。"
+            },
+            {
+              "title": "要点3",
+              "text": "说服力来自清晰。"
+            }
+          ]
+        }
+      ]
+    },
+    "design:原研哉": {
+      "majorId": "design",
+      "name": "原研哉",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "设计中的设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「设计中的设计」，原研哉的核心线索是：把东方审美和信息设计连接起来。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「无印良品视觉」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「设计不是制造物，而是制造感觉。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "设计中的设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "设计制造感觉与信息。"
+            },
+            {
+              "title": "要点2",
+              "text": "白与空的文化资源。"
+            },
+            {
+              "title": "要点3",
+              "text": "再设计日常物件。"
+            }
+          ]
+        },
+        {
+          "title": "无印良品视觉",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "空容器容纳生活。"
+            },
+            {
+              "title": "要点2",
+              "text": "去品牌化的品牌策略。"
+            },
+            {
+              "title": "要点3",
+              "text": "东方审美与全球流通。"
+            }
+          ]
+        },
+        {
+          "title": "信息设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "让复杂变可感。"
+            },
+            {
+              "title": "要点2",
+              "text": "展览作为媒介。"
+            },
+            {
+              "title": "要点3",
+              "text": "触觉与材料叙事。"
+            }
+          ]
+        }
+      ]
+    },
+    "design:深泽直人": {
+      "majorId": "design",
+      "name": "深泽直人",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Without Thought",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Without Thought」，深泽直人的核心线索是：帮助学生理解体验设计不是炫技。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「±0 产品」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「设计进入人的无意识。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "无意识设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "设计进入人的无意识。"
+            },
+            {
+              "title": "要点2",
+              "text": "行为习惯是线索。"
+            },
+            {
+              "title": "要点3",
+              "text": "不炫技的体贴。"
+            }
+          ]
+        },
+        {
+          "title": "±0 与日常",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "家电也可安静存在。"
+            },
+            {
+              "title": "要点2",
+              "text": "造型服从使用情境。"
+            },
+            {
+              "title": "要点3",
+              "text": "细节减少认知负担。"
+            }
+          ]
+        },
+        {
+          "title": "方法：观察",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "看人如何真正使用。"
+            },
+            {
+              "title": "要点2",
+              "text": "原型快速验证。"
+            },
+            {
+              "title": "要点3",
+              "text": "体验优先于风格标签。"
+            }
+          ]
+        }
+      ]
+    },
+    "design:唐纳德·诺曼": {
+      "majorId": "design",
+      "name": "唐纳德·诺曼",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "设计心理学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「设计心理学」，唐纳德·诺曼的核心线索是：把认知心理学带入产品和交互设计。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「可供性」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「好设计让人知道该怎么用。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "设计心理学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "可供性提示可能动作。"
+            },
+            {
+              "title": "要点2",
+              "text": "好设计让人知道怎么用。"
+            },
+            {
+              "title": "要点3",
+              "text": "错误常是设计问题。"
+            }
+          ]
+        },
+        {
+          "title": "情感化设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "本能、行为、反思层次。"
+            },
+            {
+              "title": "要点2",
+              "text": "情感影响可用性评价。"
+            },
+            {
+              "title": "要点3",
+              "text": "美观与易用可互相增强。"
+            }
+          ]
+        },
+        {
+          "title": "复杂世界中的设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "复杂不等于难用。"
+            },
+            {
+              "title": "要点2",
+              "text": "概念模型要匹配。"
+            },
+            {
+              "title": "要点3",
+              "text": "系统思维进入产品。"
+            }
+          ]
+        }
+      ]
+    },
+    "design:苏珊·凯尔": {
+      "majorId": "design",
+      "name": "苏珊·凯尔",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Icons",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Icons」，苏珊·凯尔的核心线索是：展示数字界面如何通过图标建立亲切感。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「Macintosh 图标」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「像素也能有人性。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "图标设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "像素也能有人性。"
+            },
+            {
+              "title": "要点2",
+              "text": "隐喻帮助学习界面。"
+            },
+            {
+              "title": "要点3",
+              "text": "一致性降低记忆负担。"
+            }
+          ]
+        },
+        {
+          "title": "Macintosh 遗产",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "图形界面大众化。"
+            },
+            {
+              "title": "要点2",
+              "text": "小图标承载大功能识别。"
+            },
+            {
+              "title": "要点3",
+              "text": "细节服务情感连接。"
+            }
+          ]
+        },
+        {
+          "title": "界面可读性",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "对比、形状与动效。"
+            },
+            {
+              "title": "要点2",
+              "text": "无障碍需考虑。"
+            },
+            {
+              "title": "要点3",
+              "text": "数字工艺同样严肃。"
+            }
+          ]
+        }
+      ]
+    },
+    "design:维克多·帕帕奈克": {
+      "majorId": "design",
+      "name": "维克多·帕帕奈克",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "为真实的世界设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「为真实的世界设计」，维克多·帕帕奈克的核心线索是：提醒学生设计必须承担社会与生态后果。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「负责任设计」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「设计影响真实世界。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "为真实世界设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "设计影响真实世界后果。"
+            },
+            {
+              "title": "要点2",
+              "text": "反对只服务富裕市场。"
+            },
+            {
+              "title": "要点3",
+              "text": "生态与社会义务。"
+            }
+          ]
+        },
+        {
+          "title": "负责任设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "材料、寿命与可修复。"
+            },
+            {
+              "title": "要点2",
+              "text": "参与式理解使用者。"
+            },
+            {
+              "title": "要点3",
+              "text": "教学应谈伦理案例。"
+            }
+          ]
+        },
+        {
+          "title": "批判消费主义",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "制造需求可能有害。"
+            },
+            {
+              "title": "要点2",
+              "text": "适当技术思想。"
+            },
+            {
+              "title": "要点3",
+              "text": "今日可持续议程可对接。"
+            }
+          ]
+        }
+      ]
+    },
+    "environment:蕾切尔·卡森": {
+      "majorId": "environment",
+      "name": "蕾切尔·卡森",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "寂静的春天",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「寂静的春天」，蕾切尔·卡森的核心线索是：启动公众对污染和生态风险的现代警觉。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「农药风险传播」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「自然不是人类的征服物。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "寂静的春天",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "农药风险进入公共议程。"
+            },
+            {
+              "title": "要点2",
+              "text": "自然不是征服物。"
+            },
+            {
+              "title": "要点3",
+              "text": "科学写作可推动政策。"
+            }
+          ]
+        },
+        {
+          "title": "生态相互联系",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "食物链传递污染物。"
+            },
+            {
+              "title": "要点2",
+              "text": "局部使用有系统后果。"
+            },
+            {
+              "title": "要点3",
+              "text": "预防原则萌芽。"
+            }
+          ]
+        },
+        {
+          "title": "环境传播",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "证据与叙事结合。"
+            },
+            {
+              "title": "要点2",
+              "text": "工业利益会反击。"
+            },
+            {
+              "title": "要点3",
+              "text": "公民科学意识觉醒。"
+            }
+          ]
+        }
+      ]
+    },
+    "environment:麦克哈格": {
+      "majorId": "environment",
+      "name": "麦克哈格",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Design with Nature",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Design with Nature」，麦克哈格的核心线索是：把生态数据变成规划和工程决策依据。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「叠图分析」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「与自然设计。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "与自然一起设计",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "叠图分析土地适宜性。"
+            },
+            {
+              "title": "要点2",
+              "text": "生态数据进入规划决策。"
+            },
+            {
+              "title": "要点3",
+              "text": "工程应顺应过程。"
+            }
+          ]
+        },
+        {
+          "title": "景观规划方法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "图层：土壤、水文、植被等。"
+            },
+            {
+              "title": "要点2",
+              "text": "冲突显影后再选址。"
+            },
+            {
+              "title": "要点3",
+              "text": "跨学科团队必要。"
+            }
+          ]
+        },
+        {
+          "title": "城市与区域",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "增长边界与敏感区。"
+            },
+            {
+              "title": "要点2",
+              "text": "基础设施改造自然。"
+            },
+            {
+              "title": "要点3",
+              "text": "今天的 GIS 继承其思想。"
+            }
+          ]
+        }
+      ]
+    },
+    "environment:洛夫洛克": {
+      "majorId": "environment",
+      "name": "洛夫洛克",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Gaia",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Gaia」，洛夫洛克的核心线索是：让环境问题从单点污染扩展到系统视角。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「盖亚假说」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「地球像一个自调节系统。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "盖亚假说",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "地球像自调节系统。"
+            },
+            {
+              "title": "要点2",
+              "text": "从单点污染到系统视角。"
+            },
+            {
+              "title": "要点3",
+              "text": "假说激发跨学科争论。"
+            }
+          ]
+        },
+        {
+          "title": "地球系统科学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "大气、海洋、生物耦合。"
+            },
+            {
+              "title": "要点2",
+              "text": "反馈可稳定也可失控。"
+            },
+            {
+              "title": "要点3",
+              "text": "模型要可检验。"
+            }
+          ]
+        },
+        {
+          "title": "气候讨论启示",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "系统思维反对碎片治理。"
+            },
+            {
+              "title": "要点2",
+              "text": "科学争论推动测量。"
+            },
+            {
+              "title": "要点3",
+              "text": "政策需处理不确定性。"
+            }
+          ]
+        }
+      ]
+    },
+    "environment:格罗·布伦特兰": {
+      "majorId": "environment",
+      "name": "格罗·布伦特兰",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Our Common Future",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Our Common Future」，格罗·布伦特兰的核心线索是：成为环境、发展和政策之间的共同语言。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「可持续发展定义」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「满足当代需求而不损害后代。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "我们共同的未来",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "可持续发展经典定义。"
+            },
+            {
+              "title": "要点2",
+              "text": "当代需求与后代机会。"
+            },
+            {
+              "title": "要点3",
+              "text": "环境与发展不可割裂。"
+            }
+          ]
+        },
+        {
+          "title": "治理与国际合作",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "报告推动议程设置。"
+            },
+            {
+              "title": "要点2",
+              "text": "多边协商困难但必要。"
+            },
+            {
+              "title": "要点3",
+              "text": "指标与审查跟进。"
+            }
+          ]
+        },
+        {
+          "title": "代际公平",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "贴现与长期责任。"
+            },
+            {
+              "title": "要点2",
+              "text": "公平含国内与国际维度。"
+            },
+            {
+              "title": "要点3",
+              "text": "青年教育的核心话语。"
+            }
+          ]
+        }
+      ]
+    },
+    "environment:埃莉诺·奥斯特罗姆": {
+      "majorId": "environment",
+      "name": "埃莉诺·奥斯特罗姆",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "公共事务的治理之道",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「公共事务的治理之道」，埃莉诺·奥斯特罗姆的核心线索是：解释环境治理为什么不只是政府或市场。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「共同治理」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「共同体可以自我治理。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "公地治理",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "共同体可自治公共资源。"
+            },
+            {
+              "title": "要点2",
+              "text": "边界、监督、分级制裁。"
+            },
+            {
+              "title": "要点3",
+              "text": "失败与成功都可学习。"
+            }
+          ]
+        },
+        {
+          "title": "制度多样性",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "无万能药方。"
+            },
+            {
+              "title": "要点2",
+              "text": "多中心治理。"
+            },
+            {
+              "title": "要点3",
+              "text": "田野比较方法。"
+            }
+          ]
+        },
+        {
+          "title": "环境政策迁移",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "灌溉、渔业、森林案例。"
+            },
+            {
+              "title": "要点2",
+              "text": "社区知识重要。"
+            },
+            {
+              "title": "要点3",
+              "text": "与纯市场化方案对照。"
+            }
+          ]
+        }
+      ]
+    },
+    "environment:约翰·霍尔德伦": {
+      "majorId": "environment",
+      "name": "约翰·霍尔德伦",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "Energy",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「Energy」，约翰·霍尔德伦的核心线索是：把气候、能源与公共政策连接起来。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「能源环境分析」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「能源选择就是环境选择。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "能源与环境",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "能源选择就是环境选择。"
+            },
+            {
+              "title": "要点2",
+              "text": "效率、结构与技术并重。"
+            },
+            {
+              "title": "要点3",
+              "text": "风险评估要定量。"
+            }
+          ]
+        },
+        {
+          "title": "气候政策科学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "排放与浓度关系。"
+            },
+            {
+              "title": "要点2",
+              "text": "适应与减缓并行。"
+            },
+            {
+              "title": "要点3",
+              "text": "科学顾问角色。"
+            }
+          ]
+        },
+        {
+          "title": "IPAT 线索",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "影响≈人口×富裕×技术。"
+            },
+            {
+              "title": "要点2",
+              "text": "分解问题便于政策。"
+            },
+            {
+              "title": "要点3",
+              "text": "简化式需补充制度因素。"
+            }
+          ]
+        }
+      ]
+    },
+    "environment:王如松": {
+      "majorId": "environment",
+      "name": "王如松",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "城市生态学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「城市生态学」，王如松的核心线索是：帮助学生理解中国城市环境治理语境。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「生态城市研究」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「城市也是生态系统。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "城市生态学",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "城市也是生态系统。"
+            },
+            {
+              "title": "要点2",
+              "text": "代谢：物质能量流动。"
+            },
+            {
+              "title": "要点3",
+              "text": "规划要看生态承载力。"
+            }
+          ]
+        },
+        {
+          "title": "生态城市",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "结构、功能与过程协调。"
+            },
+            {
+              "title": "要点2",
+              "text": "绿地与灰绿设施。"
+            },
+            {
+              "title": "要点3",
+              "text": "中国城市化语境。"
+            }
+          ]
+        },
+        {
+          "title": "工程与生态结合",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "末端治理不够。"
+            },
+            {
+              "title": "要点2",
+              "text": "源头与系统调控。"
+            },
+            {
+              "title": "要点3",
+              "text": "跨学科训练必要。"
+            }
+          ]
+        }
+      ]
+    },
+    "environment:曲格平": {
+      "majorId": "environment",
+      "name": "曲格平",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "中国环境保护事业",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「中国环境保护事业」，曲格平的核心线索是：让专业星图接入中国环境政策脉络。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「环境保护制度建设」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「环境保护是基本国策。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "中国环境保护事业",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "环保成为基本国策脉络。"
+            },
+            {
+              "title": "要点2",
+              "text": "制度建设与执法。"
+            },
+            {
+              "title": "要点3",
+              "text": "发展中的污染治理阶段。"
+            }
+          ]
+        },
+        {
+          "title": "政策工具",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "标准、环评、目标责任。"
+            },
+            {
+              "title": "要点2",
+              "text": "经济手段与行政手段。"
+            },
+            {
+              "title": "要点3",
+              "text": "公众参与逐步加强。"
+            }
+          ]
+        },
+        {
+          "title": "历史经验",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "先污染后治理代价高。"
+            },
+            {
+              "title": "要点2",
+              "text": "协同减污降碳。"
+            },
+            {
+              "title": "要点3",
+              "text": "专业要懂政策语言。"
+            }
+          ]
+        }
+      ]
+    },
+    "environment:马军": {
+      "majorId": "environment",
+      "name": "马军",
+      "literatureCount": 4,
+      "works": [
+        {
+          "title": "中国水危机",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字；现代版权著作不提供盗版全文",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "围绕「中国水危机」，马军的核心线索是：展示数据、公众参与和企业环境责任的结合。"
+            },
+            {
+              "title": "要点2",
+              "text": "与其代表工作「污染地图数据库」相关：把它当作进入该专业问题的具体入口，而不是只记人名。"
+            },
+            {
+              "title": "要点3",
+              "text": "常被提起的说法：「信息公开推动治理。」。对话中应结合问题展开，而不是只重复这一句。"
+            }
+          ]
+        },
+        {
+          "title": "中国水危机",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "水质水量双重压力。"
+            },
+            {
+              "title": "要点2",
+              "text": "信息公开推动治理。"
+            },
+            {
+              "title": "要点3",
+              "text": "数据连接公众与企业。"
+            }
+          ]
+        },
+        {
+          "title": "污染地图方法",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "可视化使风险可见。"
+            },
+            {
+              "title": "要点2",
+              "text": "社会监督补充监管。"
+            },
+            {
+              "title": "要点3",
+              "text": "数据质量与核实重要。"
+            }
+          ]
+        },
+        {
+          "title": "环境公益行动",
+          "license": "curated_overview",
+          "note": "教学策展概述，非原书逐字",
+          "excerpts": [
+            {
+              "title": "要点1",
+              "text": "法律与倡导工具。"
+            },
+            {
+              "title": "要点2",
+              "text": "供应链绿色压力。"
+            },
+            {
+              "title": "要点3",
+              "text": "青年可参与监测与传播。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

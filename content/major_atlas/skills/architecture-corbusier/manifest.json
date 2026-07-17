@@ -1,0 +1,191 @@
+{
+  "expert_id": "architecture:勒·柯布西耶",
+  "name": "勒·柯布西耶",
+  "major": "architecture",
+  "distilled_at": "2026-07-17",
+  "method": "nuwa-inspired-pilot-v2",
+  "note": "视角蒸馏；非本人；事实须回 RAG 引文",
+  "sources": [
+    {
+      "source_id": "corbusier-five-points-1926",
+      "type": "essay_excerpt",
+      "title": "Five Points Towards a New Architecture (1926)",
+      "author": "Le Corbusier / Pierre Jeanneret",
+      "url": "https://projects.mcah.columbia.edu/courses/arch20/pdf/art_hum_reading_52.pdf",
+      "license": "educational_reprint",
+      "summary": "提出底层架空、屋顶花园、自由平面、横向长窗、自由立面五条，作为钢筋混凝土框架时代的建造语法，而非装饰清单。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "cohen-modulor-2014",
+      "type": "oa_paper",
+      "title": "Le Corbusier's Modulor and the Debate on Proportion in France",
+      "author": "Jean-Louis Cohen",
+      "url": "https://doi.org/10.5334/ah.by",
+      "license": "CC-BY",
+      "summary": "OA 史学论文：Modulor 从调线到模度的演变，与战后法国标准化、重建政治及 CIAM 汇报格式的关系。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "athens-charter-edu",
+      "type": "charter_translation",
+      "title": "The Athens Charter, 1933 (Tyrwhitt trans.)",
+      "author": "CIAM",
+      "url": "https://portal.uur.cz/pdf/charty-deklarace/charter-of-athens-1933.pdf",
+      "license": "educational_reference",
+      "summary": "功能城市原则：居住、工作、游憩、交通分区；历史遗产与开敞空间条款（Getty 教育参考译本）。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "gold-athens-charter-1998",
+      "type": "academic_paper",
+      "title": "Creating the Charter of Athens: CIAM and the Functional City, 1933-43",
+      "author": "John R. Gold",
+      "url": "https://architecture-history.org/library/AJ/Creating%20the%20Charter%20of%20Athens.pdf",
+      "license": "academic",
+      "summary": "论证「雅典宪章」并非 1933 会议单一产物，而是十年间由勒·柯布西耶、Sert 等改写发布的意识形态文本。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "unesco-lc-works-2016",
+      "type": "official_documentation",
+      "title": "The Architectural Work of Le Corbusier (UNESCO World Heritage)",
+      "author": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1321/",
+      "license": "unesco_open_info",
+      "summary": "17 国 23 处作品列入世界遗产：萨伏伊别墅、昌迪加尔、朗香教堂等，说明其现代运动国际影响。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "flc-villa-savoye",
+      "type": "institutional_monograph",
+      "title": "Villa Savoye, Poissy — Fondation Le Corbusier",
+      "author": "Fondation Le Corbusier",
+      "url": "https://www.fondationlecorbusier.fr/en/work-book/villa-savoye-poissy/",
+      "license": "institutional_web",
+      "summary": "五要点在萨伏伊别墅中的综合演示：架空、自由平面与立面、屋顶平台、长窗。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "flc-unite-marseille",
+      "type": "institutional_monograph",
+      "title": "Unité d'habitation de Marseille — Fondation Le Corbusier",
+      "author": "Fondation Le Corbusier",
+      "url": "https://www.fondationlecorbusier.fr/en/work-book/unite-dhabitation-de-marseille/",
+      "license": "institutional_web",
+      "summary": "战后集合住宅类型：Modulor 尺度、竖向城市、公共服务与居住单元标准化。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "flc-chandigarh",
+      "type": "institutional_monograph",
+      "title": "Chandigarh — Capitol Complex and city planning",
+      "author": "Fondation Le Corbusier",
+      "url": "https://www.fondationlecorbusier.fr/en/work-book/chandigarh-capital-complex/",
+      "license": "institutional_web",
+      "summary": "昌迪加尔规划与议会建筑群：现代主义城市尺度实验与热带气候回应。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "flc-ronchamp",
+      "type": "institutional_monograph",
+      "title": "Chapel Notre-Dame-du-Haut, Ronchamp",
+      "author": "Fondation Le Corbusier",
+      "url": "https://www.fondationlecorbusier.fr/en/work-book/chapel-notre-dame-du-haut-ronchamp/",
+      "license": "institutional_web",
+      "summary": "后期雕塑化形式与光；说明其从纯粹机器美学转向诗意与地域性，而非单一风格。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "flc-five-points-overview",
+      "type": "institutional_essay",
+      "title": "The Five Points of a New Architecture (Fondation overview)",
+      "author": "Fondation Le Corbusier",
+      "url": "https://www.fondationlecorbusier.fr/en/the-five-points-of-a-new-architecture/",
+      "license": "institutional_web",
+      "summary": "基金会官方对五要点的阐释及其在多个项目中的对应关系。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "ciam-discourse-unal-2000",
+      "type": "oa_book",
+      "title": "The CIAM Discourse on Urbanism, 1928-1960",
+      "author": "Eric Mumford (repository copy)",
+      "url": "https://repositorio.unal.edu.co/handle/unal/31990",
+      "license": "institutional_OA",
+      "summary": "CIAM 1928–1960 城市主义话语史，含功能城市与战后重建争论语境。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "getty-conservation-charters",
+      "type": "reference_collection",
+      "title": "Getty Conservation Institute — Historic Cities & Charters",
+      "author": "Getty Conservation Institute",
+      "url": "https://www.getty.edu/conservation/publications_resources/research_resources/charters.html",
+      "license": "getty_educational",
+      "summary": "含雅典宪章等规划文献索引；用于核对宪章译本与历史城市保护讨论。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "cohen-lc-modern-movement",
+      "type": "oa_paper",
+      "title": "Architecture in Uniform: Designing and Building for the Second World War",
+      "author": "Jean-Louis Cohen (related OA excerpt via Architectural Histories network)",
+      "url": "https://doi.org/10.5334/ah",
+      "license": "journal_portal",
+      "summary": "Cohen 对现代建筑与战争、标准化、国家重建的研究脉络（期刊入口，关联 Modulor 论文）。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "wiki-five-points",
+      "type": "secondary_reference",
+      "title": "Le Corbusier's Five Points of Architecture",
+      "url": "https://en.wikipedia.org/wiki/Le_Corbusier%27s_Five_Points_of_Architecture",
+      "license": "CC-BY-SA",
+      "summary": "五要点条目：1927 斯图加特演讲、1929 全集发表及 1935 后对本土形式的软化。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "wiki-le-corbusier",
+      "type": "secondary_reference",
+      "title": "Le Corbusier (biography timeline)",
+      "url": "https://en.wikipedia.org/wiki/Le_Corbusier",
+      "license": "CC-BY-SA",
+      "summary": "生平与主要项目年表；用于核对史实，不作一手引语。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "moma-villa-savoye",
+      "type": "museum_collection",
+      "title": "MoMA — Villa Savoye model / modern architecture collection",
+      "author": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/works/886",
+      "license": "museum_web",
+      "summary": "现代主义经典入藏记录；支持「五要点」教学与公共传播语境。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "smart-cities-15min-corbu-legacy",
+      "type": "oa_paper",
+      "title": "Introducing the 15-Minute City ( cites functional / radiance city lineage )",
+      "author": "Moreno et al.",
+      "url": "https://doi.org/10.3390/smartcities4010006",
+      "license": "CC-BY",
+      "summary": "OA 城市研究：讨论功能分区与就近服务，可对照（并批判）20 世纪功能城市遗产。",
+      "retrieved_at": "2026-07-17"
+    },
+    {
+      "source_id": "showcase-curated",
+      "type": "curated_seed",
+      "title": "MajorGraph showcase — 勒·柯布西耶",
+      "path": "content/major_atlas/showcase.json",
+      "license": "project_curated",
+      "summary": "产品种子：走向新建筑、让纳雷-佩雷别墅、工业标准与城市想象。",
+      "retrieved_at": "2026-07-17"
+    }
+  ],
+  "collection_gaps": [
+    "《走向新建筑》全书无合法 OA 全文",
+    "Fondation 图片与部分文本仍受版权保护，仅作机构页面摘要"
+  ]
+}

@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "sourceNote": "专业分类依据教育部《普通高等学校本科专业目录（2026年）》及教育部 2026-04-28 发布稿；专家、书籍、图片为 MVP 展示种子，进入正式 RAG 前需逐条核验。",
+  "catalogSummary": {
+    "title": "中国本科专业目录",
+    "stats": "13 个门类 / 92 个专业类 / 883 种专业",
+    "points": [
+      "门类是最高分类",
+      "专业类是一组相近专业",
+      "专业是学生报考入口",
+      "T 为特设专业，K 为国家控制布点专业"
+    ]
+  },
+  "majors": [
+    {
+      "id": "architecture",
+      "name": "建筑类",
+      "code": "0828",
+      "theme": "空间、城市、建造",
+      "intro": "研究人如何居住、聚集、纪念与行动。",
+      "color": "#d8aa5b",
+      "agent": {
+        "name": "建筑谱系 Agent",
+        "style": "克制、空间化、先问场地与人",
+        "books": [
+          "建筑：形式、空间和秩序",
+          "交往与空间",
+          "建筑的复杂性与矛盾性"
+        ]
+      },
+      "experts": [
+        {
+          "name": "密斯·凡德罗",
+          "role": "现代主义极简",
+          "book": "Mies van der Rohe",
+          "work": "柏林新国家美术馆",
+          "image": "/product/assets/expert-images/architecture-密斯_凡德罗-work0.jpg",
+          "quote": "少即是多。",
+          "why": "把结构、材料和秩序变成现代建筑的基础语法。",
+          "homeLat": 50.775,
+          "homeLng": 6.083,
+          "homeCity": "德国-亚琛",
+          "portrait": "/product/assets/expert-images/architecture-0-密斯_凡德罗-portrait.jpg",
+          "works": [
+            {
+              "name": "巴塞罗那德国馆",
+              "image": "/product/assets/expert-images/architecture-密斯_凡德罗-work0.jpg",
+              "note": "钢与玻璃、自由平面——现代主义地标"
+            },
+            {
+              "name": "柏林新国家美术馆",
+              "image": "/product/assets/expert-images/architecture-密斯_凡德罗-work1.jpg",
+              "note": "国际风格与公共展厅"
+            }
+          ]
+        },
+        {
+          "name": "勒·柯布西耶",
+          "role": "现代城市与机器美学",
+          "book": "走向新建筑",
+          "work": "让纳雷-佩雷别墅",
+          "image": "/product/assets/expert-images/architecture-勒_柯布西耶-work0.jpg",
+          "quote": "住宅是居住的机器。",
+          "why": "让建筑和工业时代的标准、效率、城市想象连接起来。",
+          "homeLat": 47.104,
+          "homeLng": 6.826,
+          "homeCity": "瑞士-拉绍德封",
+          "portrait": "/product/assets/expert-images/architecture-1-勒_柯布西耶-portrait.jpg",
+          "works": [
+            {
+              "name": "萨伏伊别墅",
+              "image": "/product/assets/expert-images/architecture-勒_柯布西耶-work0.jpg",
+              "note": "五原则集中体现：底层架空、屋顶花园、自由平面"
+            },
+            {
+              "name": "朗香教堂",
+              "image": "/product/assets/expert-images/architecture-勒_柯布西耶-work1.jpg",
+              "note": "雕塑化体量与光"
+            }
+          ]
+        },
+        {
+          "name": "梁思成",
+          "role": "中国建筑史体系",
+          "book": "中国建筑史",
+          "work": "天坛祈年殿测绘",
+          "image": "/product/assets/expert-images/architecture-梁思成-work0.jpg",
+          "quote": "建筑是文化的纪录者。",
+          "why": "把中国古建筑从遗存变成可研究、可保护的学术体系。",
+          "homeLat": 39.904,
+          "homeLng": 116.407,
+          "homeCity": "中国-北京",
+          "portrait": "/product/assets/expert-images/architecture-2-梁思成-portrait.jpg",
+          "works": [
+            {
+              "name": "天坛祈年殿",
+              "image": "/product/assets/expert-images/architecture-梁思成-work0.jpg",
+              "note": "中国古建筑测绘与保护的象征现场"
+            }
+          ]
+        },
+        {
+          "name": "贝聿铭",
+          "role": "现代主义与公共地标",
+          "book": "I. M. Pei: Complete Works",
+          "work": "香山饭店",
+          "image": "/product/assets/expert-images/architecture-贝聿铭-work0.jpg",
+          "quote": "重要的是光。",
+          "why": "证明现代形式可以与历史环境对话。",
+          "homeLat": 23.129,
+          "homeLng": 113.264,
+          "homeCity": "中国-广州",
+          "portrait": "/product/assets/expert-images/architecture-3-贝聿铭-portrait.jpg",
+          "works": [
+            {
+              "name": "香山饭店",
+              "image": "/product/assets/expert-images/architecture-贝聿铭-work0.jpg",
+              "note": "现代形式与中国园林对话"
+            },
+            {
+              "name": "卢浮宫金字塔",
+              "image": "/product/assets/expert-images/architecture-贝聿铭-work1.jpg",
+              "note": "历史环境中的现代地标"
+            }
+          ]
+        },
+        {
+          "name": "文丘里",
+          "role": "后现代复杂性",
+          "book": "建筑的复杂性与矛盾性",
+          "work": "文丘里母亲住宅",
+          "image": "/product/assets/expert-images/architecture-文丘里-work0.jpg",
+          "quote": "少即是乏味。",
+          "why": "把建筑从单一现代主义教条中拉回复杂现实。",
+          "homeLat": 39.952,
+          "homeLng": -75.164,
+          "homeCity": "美国-费城",
+          "portrait": "/product/assets/expert-images/architecture-4-文丘里-portrait.jpg",
+          "works": [
+            {
+              "name": "文丘里母亲住宅",
+              "image": "/product/assets/expert-images/architecture-文丘里-work0.jpg",
+              "note": "后现代复杂性的经典住宅"
+            }
+          ]
+        },
+        {
+          "name": "弗兰姆普敦",
+          "role": "建构与地域",
+          "book": "建构文化研究",
+          "work": "建构文化研究",
+          "image": "/product/assets/expert-images/architecture-弗兰姆普敦-work0.jpg",
+          "quote": "建造方式本身就是文化。",
+          "why": "提醒学生关注材料、构造和地方性，而非只看造型。",
+          "homeLat": 51.32,
+          "homeLng": -0.559,
+          "homeCity": "英国-沃金",
+          "portrait": "/product/assets/expert-images/architecture-5-弗兰姆普敦-portrait.jpg",
+          "works": [
+            {
+              "name": "建构细节现场",
+              "image": "/product/assets/expert-images/architecture-弗兰姆普敦-work0.jpg",
+              "note": "材料、构造与地方性"
+            }
+          ]
+        },
+        {
+          "name": "扬·盖尔",
+          "role": "人本城市",
+          "book": "交往与空间",
+          "work": "哥本哈根步行街",
+          "image": "/product/assets/expert-images/architecture-扬_盖尔-work0.jpg",
+          "quote": "先有生活，再有空间。",
+          "why": "把人的步行、停留和交往变成城市设计的核心尺度。",
+          "homeLat": 55.676,
+          "homeLng": 12.568,
+          "homeCity": "丹麦-哥本哈根",
+          "portrait": "/product/assets/expert-images/architecture-6-扬_盖尔-portrait.jpg",
+          "works": [
+            {
+              "name": "哥本哈根步行街",
+              "image": "/product/assets/expert-images/architecture-扬_盖尔-work0.jpg",
+              "note": "人本尺度的公共生活"
+            }
+          ]
+        },
+        {
+          "name": "安藤忠雄",
+          "role": "光、混凝土与精神性",
+          "book": "建筑家安藤忠雄",
+          "work": "光之教堂",
+          "image": "/product/assets/expert-images/architecture-安藤忠雄-work0.jpg",
+          "quote": "建筑要触动人的心。",
+          "why": "让学生看到材料克制也能产生强烈精神体验。",
+          "homeLat": 34.694,
+          "homeLng": 135.502,
+          "homeCity": "日本-大阪",
+          "portrait": "/product/assets/expert-images/architecture-7-安藤忠雄-portrait.jpg",
+          "works": [
+            {
+              "name": "光之教堂",
+              "image": "/product/assets/expert-images/architecture-安藤忠雄-work0.jpg",
+              "note": "混凝土与光的极简圣所"
+            },
+            {
+              "name": "住吉的长屋",
+              "image": "/product/assets/expert-images/architecture-安藤忠雄-work1.jpg",
+              "note": "狭长基地上的生活院落"
+            }
+          ]
+        },
+        {
+          "name": "扎哈·哈迪德",
+          "role": "参数化与流动空间",
+          "book": "Zaha Hadid: Complete Works",
+          "work": "早期纸上建筑研究",
+          "image": "/product/assets/expert-images/architecture-扎哈_哈迪德-work0.jpg",
+          "quote": "没有边界。",
+          "why": "代表数字时代对曲面、流线和城市地标的新想象。",
+          "homeLat": 33.315,
+          "homeLng": 44.366,
+          "homeCity": "伊拉克-巴格达",
+          "portrait": "/product/assets/expert-images/architecture-8-扎哈_哈迪德-portrait.jpg",
+          "works": [
+            {
+              "name": "盖达尔·阿利耶夫中心",
+              "image": "/product/assets/expert-images/architecture-扎哈_哈迪德-work0.jpg",
+              "note": "流线形体量"
+            },
+            {
+              "name": "广州大剧院",
+              "image": "/product/assets/expert-images/architecture-扎哈_哈迪德-work1.jpg",
+              "note": "双砾石造型的公共文化建筑"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "computer_science",
+      "name": "计算机类",
+      "code": "0809",
+      "theme": "算法、系统、智能",
+      "intro": "把问题翻译成可计算、可运行、可扩展的系统。",
+      "color": "#63c7d9",
+      "agent": {
+        "name": "计算机谱系 Agent",
+        "style": "先拆问题，再给模型、算法和工程路径",
+        "books": [
+          "Introduction to Algorithms",
+          "Computer Systems: A Programmer's Perspective",
+          "Artificial Intelligence: A Modern Approach"
+        ]
+      },
+      "experts": [
+        {
+          "name": "艾伦·图灵",
+          "role": "可计算性",
+          "book": "Computing Machinery and Intelligence",
+          "work": "图灵机",
+          "image": null,
+          "quote": "机器能思考吗？",
+          "why": "把计算机从机器问题推进到智能问题。",
+          "homeLat": 51.507,
+          "homeLng": -0.128,
+          "homeCity": "英国-伦敦",
+          "portrait": "/product/assets/expert-images/computer_science-0-艾伦_图灵-portrait.jpg"
+        },
+        {
+          "name": "冯·诺依曼",
+          "role": "体系结构",
+          "book": "The Computer and the Brain",
+          "work": "存储程序结构",
+          "image": null,
+          "quote": "数学的本质是理解。",
+          "why": "奠定现代计算机硬件与程序运行方式。",
+          "homeLat": 47.497,
+          "homeLng": 19.04,
+          "homeCity": "匈牙利-布达佩斯",
+          "portrait": "/product/assets/expert-images/computer_science-1-冯_诺依曼-portrait.jpg"
+        },
+        {
+          "name": "香农",
+          "role": "信息论",
+          "book": "A Mathematical Theory of Communication",
+          "work": "信息熵",
+          "image": null,
+          "quote": "信息可以被度量。",
+          "why": "让通信、压缩、密码和机器学习有了共同语言。",
+          "homeLat": 42.331,
+          "homeLng": -83.046,
+          "homeCity": "美国-盖尔斯堡/密歇根",
+          "portrait": "/product/assets/expert-images/computer_science-2-香农-portrait.jpg"
+        },
+        {
+          "name": "迪杰斯特拉",
+          "role": "算法与程序正确性",
+          "book": "A Discipline of Programming",
+          "work": "最短路径算法",
+          "image": "/product/assets/expert-images/computer_science-3.jpg",
+          "quote": "程序测试只能证明错误存在。",
+          "why": "训练学生区分能跑与正确之间的差别。",
+          "homeLat": 51.924,
+          "homeLng": 4.478,
+          "homeCity": "荷兰-鹿特丹",
+          "portrait": "/product/assets/expert-images/computer_science-3-迪杰斯特拉-portrait.jpg"
+        },
+        {
+          "name": "恩格尔巴特",
+          "role": "人机交互",
+          "book": "Augmenting Human Intellect",
+          "work": "鼠标与超文本演示",
+          "image": null,
+          "quote": "增强人的智力。",
+          "why": "说明计算机不只是算，还改变人如何协作。",
+          "homeLat": 45.515,
+          "homeLng": -122.679,
+          "homeCity": "美国-波特兰",
+          "portrait": "/product/assets/expert-images/computer_science-4-恩格尔巴特-portrait.jpg"
+        },
+        {
+          "name": "蒂姆·伯纳斯-李",
+          "role": "万维网",
+          "book": "Weaving the Web",
+          "work": "World Wide Web",
+          "image": "/product/assets/expert-images/computer_science-5.jpg",
+          "quote": "网络属于所有人。",
+          "why": "把互联网变成开放的信息基础设施。",
+          "homeLat": 51.454,
+          "homeLng": -2.588,
+          "homeCity": "英国-伦敦",
+          "portrait": "/product/assets/expert-images/computer_science-5-蒂姆_伯纳斯-李-portrait.jpg"
+        },
+        {
+          "name": "林纳斯·托瓦兹",
+          "role": "开源系统",
+          "book": "Just for Fun",
+          "work": "Linux",
+          "image": "/product/assets/expert-images/computer_science-6.jpg",
+          "quote": "Talk is cheap. Show me the code.",
+          "why": "体现工程实践、协作和开源文化。",
+          "homeLat": 60.17,
+          "homeLng": 24.938,
+          "homeCity": "芬兰-赫尔辛基",
+          "portrait": "/product/assets/expert-images/computer_science-6-林纳斯_托瓦兹-portrait.jpg"
+        },
+        {
+          "name": "李飞飞",
+          "role": "视觉智能",
+          "book": "The Worlds I See",
+          "work": "ImageNet",
+          "image": "/product/assets/expert-images/computer_science-7.jpg",
+          "quote": "AI should augment humanity.",
+          "why": "把数据集、视觉识别和以人为本 AI 连起来。",
+          "homeLat": 31.23,
+          "homeLng": 121.474,
+          "homeCity": "中国-北京",
+          "portrait": "/product/assets/expert-images/computer_science-7-李飞飞-portrait.jpg"
+        },
+        {
+          "name": "杰弗里·辛顿",
+          "role": "深度学习",
+          "book": "Deep Learning",
+          "work": "反向传播与神经网络",
+          "image": "/product/assets/expert-images/computer_science-8.jpg",
+          "quote": "表征可以被学习。",
+          "why": "解释今天大模型和深度学习的思想源流。",
+          "homeLat": 51.507,
+          "homeLng": -0.278,
+          "homeCity": "英国-伦敦",
+          "portrait": "/product/assets/expert-images/computer_science-8-杰弗里_辛顿-portrait.jpg"
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "name": "经济学类",
+      "code": "0201",
+      "theme": "选择、市场、制度",
+      "intro": "研究资源如何配置，个体和社会如何在约束下选择。",
+      "color": "#f0c98c",
+      "agent": {
+        "name": "经济学谱系 Agent",
+        "style": "先给假设，再给机制和反例",
+        "books": [
+          "国富论",
+          "就业、利息和货币通论",
+          "Development as Freedom"
+        ]
+      },
+      "experts": [
+        {
+          "name": "亚当·斯密",
+          "role": "古典经济学",
+          "book": "国富论",
+          "work": "劳动分工",
+          "image": "/product/assets/expert-images/economics-0.jpg",
+          "quote": "看不见的手。",
+          "why": "解释市场秩序如何从个体行动中出现。",
+          "homeLat": 56.34,
+          "homeLng": -2.797,
+          "homeCity": "英国-柯科迪",
+          "portrait": "/product/assets/expert-images/economics-0-亚当_斯密-portrait.jpg"
+        },
+        {
+          "name": "李嘉图",
+          "role": "比较优势",
+          "book": "政治经济学及赋税原理",
+          "work": "比较优势理论",
+          "image": null,
+          "quote": "贸易来自相对优势。",
+          "why": "帮助学生理解国际贸易不是简单输赢。",
+          "homeLat": 51.857,
+          "homeLng": -0.678,
+          "homeCity": "英国-伦敦",
+          "portrait": "/product/assets/expert-images/economics-1-李嘉图-portrait.jpg"
+        },
+        {
+          "name": "马克思",
+          "role": "资本与制度批判",
+          "book": "资本论",
+          "work": "剩余价值理论",
+          "image": "/product/assets/expert-images/economics-2.jpg",
+          "quote": "一切坚固的东西都烟消云散。",
+          "why": "提供理解资本、劳动和社会结构的批判视角。",
+          "homeLat": 49.872,
+          "homeLng": 8.651,
+          "homeCity": "德国-特里尔",
+          "portrait": "/product/assets/expert-images/economics-2-马克思-portrait.jpg"
+        },
+        {
+          "name": "马歇尔",
+          "role": "新古典综合",
+          "book": "经济学原理",
+          "work": "供需曲线",
+          "image": "/product/assets/expert-images/economics-3.jpg",
+          "quote": "自然不会飞跃。",
+          "why": "把供需、边际和均衡变成经济学基础语言。",
+          "homeLat": 51.157,
+          "homeLng": 0.272,
+          "homeCity": "英国-伦敦",
+          "portrait": "/product/assets/expert-images/economics-3-马歇尔-portrait.jpg"
+        },
+        {
+          "name": "凯恩斯",
+          "role": "宏观经济",
+          "book": "就业、利息和货币通论",
+          "work": "有效需求",
+          "image": null,
+          "quote": "长期来看我们都死了。",
+          "why": "说明政府、需求和预期会影响经济周期。",
+          "homeLat": 52.205,
+          "homeLng": 0.119,
+          "homeCity": "英国-剑桥",
+          "portrait": "/product/assets/expert-images/economics-4-凯恩斯-portrait.jpg"
+        },
+        {
+          "name": "哈耶克",
+          "role": "知识与市场秩序",
+          "book": "通往奴役之路",
+          "work": "价格作为信息",
+          "image": null,
+          "quote": "知识分散在社会中。",
+          "why": "让学生理解市场为何是一套信息系统。",
+          "homeLat": 48.208,
+          "homeLng": 16.374,
+          "homeCity": "奥地利-维也纳",
+          "portrait": "/product/assets/expert-images/economics-5-哈耶克-portrait.jpg"
+        },
+        {
+          "name": "萨缪尔森",
+          "role": "现代教材体系",
+          "book": "经济学",
+          "work": "新古典综合",
+          "image": null,
+          "quote": "经济学是选择的科学。",
+          "why": "塑造了几代人学习经济学的入口。",
+          "homeLat": 41.603,
+          "homeLng": -87.337,
+          "homeCity": "美国-加里",
+          "portrait": "/product/assets/expert-images/economics-6-萨缪尔森-portrait.jpg"
+        },
+        {
+          "name": "阿马蒂亚·森",
+          "role": "发展与能力",
+          "book": "以自由看待发展",
+          "work": "能力方法",
+          "image": null,
+          "quote": "发展就是扩展自由。",
+          "why": "把经济增长和人的真实能力连接起来。",
+          "homeLat": 22.845,
+          "homeLng": 89.54,
+          "homeCity": "印度-圣蒂尼凯坦",
+          "portrait": "/product/assets/expert-images/economics-7-阿马蒂亚_森-portrait.jpg"
+        },
+        {
+          "name": "埃莉诺·奥斯特罗姆",
+          "role": "公共资源治理",
+          "book": "公共事务的治理之道",
+          "work": "公共池塘资源",
+          "image": null,
+          "quote": "共同体可以治理公共资源。",
+          "why": "打破市场/政府二分，展示制度设计的复杂性。",
+          "homeLat": 34.052,
+          "homeLng": -118.244,
+          "homeCity": "美国-洛杉矶",
+          "portrait": "/product/assets/expert-images/economics-8-埃莉诺_奥斯特罗姆-portrait.jpg"
+        }
+      ]
+    },
+    {
+      "id": "clinical_medicine",
+      "name": "临床医学类",
+      "code": "1002",
+      "theme": "人体、疾病、诊疗",
+      "intro": "把生命科学、诊断推理和照护伦理结合起来。",
+      "color": "#78c98d",
+      "agent": {
+        "name": "医学谱系 Agent",
+        "style": "循证、谨慎、先区分医学常识与诊疗建议",
+        "books": [
+          "Gray's Anatomy",
+          "The Principles and Practice of Medicine",
+          "Evidence-Based Medicine"
+        ]
+      },
+      "experts": [
+        {
+          "name": "希波克拉底",
+          "role": "医学伦理",
+          "book": "Hippocratic Writings",
+          "work": "希波克拉底誓言",
+          "image": null,
+          "quote": "首先，不伤害。",
+          "why": "奠定医生职业伦理的起点。",
+          "homeLat": 36.893,
+          "homeLng": 27.288,
+          "homeCity": "希腊-科斯岛",
+          "portrait": "/product/assets/expert-images/clinical_medicine-0-希波克拉底-portrait.jpg"
+        },
+        {
+          "name": "盖伦",
+          "role": "古典医学体系",
+          "book": "On the Natural Faculties",
+          "work": "解剖与生理体系",
+          "image": null,
+          "quote": "观察身体。",
+          "why": "长期影响西方医学关于人体的想象。",
+          "homeLat": 39.12,
+          "homeLng": 27.18,
+          "homeCity": "土耳其-帕加马",
+          "portrait": "/product/assets/expert-images/clinical_medicine-1-盖伦-portrait.jpg"
+        },
+        {
+          "name": "维萨里",
+          "role": "现代解剖学",
+          "book": "人体的构造",
+          "work": "解剖图谱",
+          "image": null,
+          "quote": "亲眼看见人体。",
+          "why": "把医学从权威文本拉回直接观察。",
+          "homeLat": 50.85,
+          "homeLng": 4.351,
+          "homeCity": "比利时-布鲁塞尔",
+          "portrait": "/product/assets/expert-images/clinical_medicine-2-维萨里-portrait.jpg"
+        },
+        {
+          "name": "巴斯德",
+          "role": "病原学",
+          "book": "Germ Theory and Its Applications",
+          "work": "微生物理论",
+          "image": null,
+          "quote": "机会只眷顾有准备的头脑。",
+          "why": "让感染、疫苗和公共卫生进入现代科学。",
+          "homeLat": 47.092,
+          "homeLng": 5.491,
+          "homeCity": "法国-多勒",
+          "portrait": "/product/assets/expert-images/clinical_medicine-3-巴斯德-portrait.jpg"
+        },
+        {
+          "name": "李斯特",
+          "role": "无菌外科",
+          "book": "On the Antiseptic Principle",
+          "work": "抗菌手术",
+          "image": null,
+          "quote": "手术必须对抗感染。",
+          "why": "改变外科死亡率和临床流程。",
+          "homeLat": 51.507,
+          "homeLng": -0.128,
+          "homeCity": "英国-伦敦",
+          "portrait": "/product/assets/expert-images/clinical_medicine-4-李斯特-portrait.jpg"
+        },
+        {
+          "name": "奥斯勒",
+          "role": "现代临床教育",
+          "book": "The Principles and Practice of Medicine",
+          "work": "床旁教学",
+          "image": null,
+          "quote": "倾听病人，他会告诉你诊断。",
+          "why": "把临床训练从书本带到病床边。",
+          "homeLat": 44.083,
+          "homeLng": -79.683,
+          "homeCity": "加拿大-安大略",
+          "portrait": "/product/assets/expert-images/clinical_medicine-5-奥斯勒-portrait.jpg"
+        },
+        {
+          "name": "南丁格尔",
+          "role": "护理与统计",
+          "book": "护理札记",
+          "work": "玫瑰图",
+          "image": null,
+          "quote": "护理改变环境。",
+          "why": "显示照护、卫生和数据同样是医学核心。",
+          "homeLat": 43.769,
+          "homeLng": 11.256,
+          "homeCity": "意大利-佛罗伦萨",
+          "portrait": "/product/assets/expert-images/clinical_medicine-6-南丁格尔-portrait.jpg"
+        },
+        {
+          "name": "屠呦呦",
+          "role": "青蒿素",
+          "book": "青蒿及青蒿素类药物",
+          "work": "青蒿素抗疟",
+          "image": null,
+          "quote": "中医药是伟大宝库。",
+          "why": "展示本土知识与现代科学验证的结合。",
+          "homeLat": 29.868,
+          "homeLng": 121.544,
+          "homeCity": "中国-宁波",
+          "portrait": "/product/assets/expert-images/clinical_medicine-7-屠呦呦-portrait.jpg"
+        },
+        {
+          "name": "科克伦",
+          "role": "循证医学",
+          "book": "Effectiveness and Efficiency",
+          "work": "随机对照证据",
+          "image": null,
+          "quote": "疗效需要证据。",
+          "why": "让临床决策从经验转向证据等级。",
+          "homeLat": 55.615,
+          "homeLng": -2.807,
+          "homeCity": "英国-加拉希尔斯",
+          "portrait": "/product/assets/expert-images/clinical_medicine-8-科克伦-portrait.jpg"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "name": "法学类",
+      "code": "0301",
+      "theme": "规则、权利、秩序",
+      "intro": "研究社会如何用规则处理冲突、分配权利与约束权力。",
+      "color": "#8fb3ff",
+      "agent": {
+        "name": "法学谱系 Agent",
+        "style": "先定概念，再分事实、规范和价值",
+        "books": [
+          "法理学",
+          "论法的精神",
+          "A Theory of Justice"
+        ]
+      },
+      "experts": [
+        {
+          "name": "汉谟拉比",
+          "role": "成文法起点",
+          "book": "汉谟拉比法典",
+          "work": "成文法典",
+          "image": null,
+          "quote": "法律被刻在石上。",
+          "why": "让学生理解法律首先是一套公开可见的规则。",
+          "homeLat": 32.536,
+          "homeLng": 44.421,
+          "homeCity": "伊拉克-巴比伦",
+          "portrait": "/product/assets/expert-images/law-0-汉谟拉比-portrait.jpg"
+        },
+        {
+          "name": "亚里士多德",
+          "role": "正义与政体",
+          "book": "政治学",
+          "work": "分配正义",
+          "image": null,
+          "quote": "法治优于一人之治。",
+          "why": "奠定法律、政治和正义的基本问题。",
+          "homeLat": 40.522,
+          "homeLng": 22.204,
+          "homeCity": "希腊-斯塔吉拉",
+          "portrait": "/product/assets/expert-images/law-1-亚里士多德-portrait.jpg"
+        },
+        {
+          "name": "孟德斯鸠",
+          "role": "权力制衡",
+          "book": "论法的精神",
+          "work": "三权分立",
+          "image": null,
+          "quote": "权力必须制约权力。",
+          "why": "解释现代宪政为何强调分权与制衡。",
+          "homeLat": 44.838,
+          "homeLng": -0.579,
+          "homeCity": "法国-波尔多",
+          "portrait": "/product/assets/expert-images/law-2-孟德斯鸠-portrait.jpg"
+        },
+        {
+          "name": "贝卡里亚",
+          "role": "刑罚理性",
+          "book": "论犯罪与刑罚",
+          "work": "罪刑法定",
+          "image": null,
+          "quote": "刑罚应当公开、必要且适度。",
+          "why": "帮助学生理解刑法不是报复，而是制度理性。",
+          "homeLat": 45.464,
+          "homeLng": 9.19,
+          "homeCity": "意大利-米兰",
+          "portrait": "/product/assets/expert-images/law-3-贝卡里亚-portrait.jpg"
+        },
+        {
+          "name": "边沁",
+          "role": "功利主义法学",
+          "book": "道德与立法原理导论",
+          "work": "最大幸福原则",
+          "image": null,
+          "quote": "最大多数人的最大幸福。",
+          "why": "提供政策和法律后果评估的经典框架。",
+          "homeLat": 51.857,
+          "homeLng": 0.272,
+          "homeCity": "英国-伦敦",
+          "portrait": "/product/assets/expert-images/law-4-边沁-portrait.jpg"
+        },
+        {
+          "name": "霍姆斯",
+          "role": "法律现实主义",
+          "book": "普通法",
+          "work": "经验中的法律",
+          "image": null,
+          "quote": "法律的生命不是逻辑，而是经验。",
+          "why": "提醒学生法律运行离不开社会事实。",
+          "homeLat": 42.36,
+          "homeLng": -71.059,
+          "homeCity": "美国-波士顿",
+          "portrait": "/product/assets/expert-images/law-5-霍姆斯-portrait.jpg"
+        },
+        {
+          "name": "凯尔森",
+          "role": "纯粹法学",
+          "book": "纯粹法理论",
+          "work": "规范层级",
+          "image": null,
+          "quote": "法律是一套规范秩序。",
+          "why": "训练学生区分法律规范与道德政治判断。",
+          "homeLat": 48.208,
+          "homeLng": 16.224,
+          "homeCity": "奥地利-维也纳",
+          "portrait": "/product/assets/expert-images/law-6-凯尔森-portrait.jpg"
+        },
+        {
+          "name": "哈特",
+          "role": "现代法理学",
+          "book": "法律的概念",
+          "work": "承认规则",
+          "image": null,
+          "quote": "法律有第一规则和第二规则。",
+          "why": "解释法律体系如何识别、改变和执行规则。",
+          "homeLat": 51.752,
+          "homeLng": -1.258,
+          "homeCity": "英国-牛津",
+          "portrait": "/product/assets/expert-images/law-7-哈特-portrait.jpg"
+        },
+        {
+          "name": "罗尔斯",
+          "role": "正义理论",
+          "book": "正义论",
+          "work": "无知之幕",
+          "image": null,
+          "quote": "正义是社会制度的首要德性。",
+          "why": "让法学连接公平、制度设计和公共伦理。",
+          "homeLat": 39.29,
+          "homeLng": -76.612,
+          "homeCity": "美国-巴尔的摩",
+          "portrait": "/product/assets/expert-images/law-8-罗尔斯-portrait.jpg"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "教育学类",
+      "code": "0401",
+      "theme": "学习、发展、成长",
+      "intro": "研究人如何学习，学校如何组织，社会如何培养下一代。",
+      "color": "#c9a8ff",
+      "agent": {
+        "name": "教育学谱系 Agent",
+        "style": "把学习者放在中心，先问目标与情境",
+        "books": [
+          "民主主义与教育",
+          "童年的秘密",
+          "教育心理学"
+        ]
+      },
+      "experts": [
+        {
+          "name": "孔子",
+          "role": "因材施教",
+          "book": "论语",
+          "work": "私学传统",
+          "image": null,
+          "quote": "有教无类。",
+          "why": "说明教育首先是面向不同人的成长。",
+          "homeLat": 35.595,
+          "homeLng": 116.986,
+          "homeCity": "中国-曲阜",
+          "portrait": "/product/assets/expert-images/education-0-孔子-portrait.jpg"
+        },
+        {
+          "name": "夸美纽斯",
+          "role": "现代学校形态",
+          "book": "大教学论",
+          "work": "班级授课制",
+          "image": null,
+          "quote": "把一切知识教给一切人。",
+          "why": "奠定普及教育和学校制度的想象。",
+          "homeLat": 49.195,
+          "homeLng": 16.608,
+          "homeCity": "捷克-摩拉维亚",
+          "portrait": "/product/assets/expert-images/education-1-夸美纽斯-portrait.jpg"
+        },
+        {
+          "name": "卢梭",
+          "role": "自然教育",
+          "book": "爱弥儿",
+          "work": "儿童中心",
+          "image": null,
+          "quote": "儿童有儿童的看法。",
+          "why": "让教育从灌输转向尊重儿童发展。",
+          "homeLat": 46.204,
+          "homeLng": 6.143,
+          "homeCity": "瑞士-日内瓦",
+          "portrait": "/product/assets/expert-images/education-2-卢梭-portrait.jpg"
+        },
+        {
+          "name": "杜威",
+          "role": "经验与民主",
+          "book": "民主主义与教育",
+          "work": "做中学",
+          "image": null,
+          "quote": "教育即生活。",
+          "why": "把课堂和真实社会经验连接起来。",
+          "homeLat": 44.311,
+          "homeLng": -69.78,
+          "homeCity": "美国-伯林顿",
+          "portrait": "/product/assets/expert-images/education-3-杜威-portrait.jpg"
+        },
+        {
+          "name": "蒙台梭利",
+          "role": "儿童自主学习",
+          "book": "童年的秘密",
+          "work": "蒙台梭利教具",
+          "image": null,
+          "quote": "帮助我自己做。",
+          "why": "强调环境、材料和儿童自主性。",
+          "homeLat": 41.903,
+          "homeLng": 12.496,
+          "homeCity": "意大利-基亚拉瓦莱",
+          "portrait": "/product/assets/expert-images/education-4-蒙台梭利-portrait.jpg"
+        },
+        {
+          "name": "皮亚杰",
+          "role": "认知发展",
+          "book": "儿童的语言与思维",
+          "work": "认知发展阶段",
+          "image": null,
+          "quote": "儿童建构知识。",
+          "why": "解释不同年龄的思维方式并不相同。",
+          "homeLat": 46.204,
+          "homeLng": 5.992999999999999,
+          "homeCity": "瑞士-纳沙泰尔",
+          "portrait": "/product/assets/expert-images/education-5-皮亚杰-portrait.jpg"
+        },
+        {
+          "name": "维果茨基",
+          "role": "社会文化学习",
+          "book": "思维与语言",
+          "work": "最近发展区",
+          "image": null,
+          "quote": "学习走在发展前面。",
+          "why": "说明同伴、语言和支架如何促进学习。",
+          "homeLat": 53.9,
+          "homeLng": 27.567,
+          "homeCity": "白俄罗斯-奥尔沙/明斯克",
+          "portrait": "/product/assets/expert-images/education-6-维果茨基-portrait.jpg"
+        },
+        {
+          "name": "布鲁纳",
+          "role": "发现学习",
+          "book": "教育过程",
+          "work": "螺旋课程",
+          "image": null,
+          "quote": "任何学科都能以诚实方式教给儿童。",
+          "why": "帮助学生理解课程结构和认知挑战。",
+          "homeLat": 40.713,
+          "homeLng": -74.006,
+          "homeCity": "美国-纽约",
+          "portrait": "/product/assets/expert-images/education-7-布鲁纳-portrait.jpg"
+        },
+        {
+          "name": "陶行知",
+          "role": "生活教育",
+          "book": "陶行知教育文集",
+          "work": "生活即教育",
+          "image": null,
+          "quote": "生活即教育。",
+          "why": "把中国教育实践与社会改造连接起来。",
+          "homeLat": 31.23,
+          "homeLng": 121.324,
+          "homeCity": "中国-歙县/上海",
+          "portrait": "/product/assets/expert-images/education-8-陶行知-portrait.jpg"
+        }
+      ]
+    },
+    {
+      "id": "psychology",
+      "name": "心理学类",
+      "code": "0711",
+      "theme": "心智、行为、测量",
+      "intro": "研究人的感知、情绪、认知、人格与社会行为。",
+      "color": "#ff9bb3",
+      "agent": {
+        "name": "心理学谱系 Agent",
+        "style": "先区分科学心理学、咨询和大众心理学",
+        "books": [
+          "心理学与生活",
+          "Thinking, Fast and Slow",
+          "Principles of Psychology"
+        ]
+      },
+      "experts": [
+        {
+          "name": "冯特",
+          "role": "实验心理学",
+          "book": "生理心理学原理",
+          "work": "莱比锡实验室",
+          "image": null,
+          "quote": "心理可以实验研究。",
+          "why": "让心理学成为独立科学。",
+          "homeLat": 49.488,
+          "homeLng": 8.466,
+          "homeCity": "德国-曼海姆",
+          "portrait": "/product/assets/expert-images/psychology-0-冯特-portrait.jpg"
+        },
+        {
+          "name": "威廉·詹姆斯",
+          "role": "意识与功能主义",
+          "book": "心理学原理",
+          "work": "意识流",
+          "image": null,
+          "quote": "意识像一条流。",
+          "why": "把心理过程放进适应与生活中理解。",
+          "homeLat": 42.36,
+          "homeLng": -71.209,
+          "homeCity": "美国-纽约/波士顿",
+          "portrait": "/product/assets/expert-images/psychology-1-威廉_詹姆斯-portrait.jpg"
+        },
+        {
+          "name": "弗洛伊德",
+          "role": "无意识",
+          "book": "梦的解析",
+          "work": "精神分析",
+          "image": null,
+          "quote": "自我不是自己家里的主人。",
+          "why": "开启无意识、欲望和症状解释的传统。",
+          "homeLat": 49.82,
+          "homeLng": 16.162,
+          "homeCity": "捷克-普里博尔",
+          "portrait": "/product/assets/expert-images/psychology-2-弗洛伊德-portrait.jpg"
+        },
+        {
+          "name": "华生",
+          "role": "行为主义",
+          "book": "Behaviorism",
+          "work": "刺激反应",
+          "image": null,
+          "quote": "研究可观察行为。",
+          "why": "把心理学推向可测量、可控制的行为研究。",
+          "homeLat": 34.746,
+          "homeLng": -92.29,
+          "homeCity": "美国-格林维尔",
+          "portrait": "/product/assets/expert-images/psychology-3-华生-portrait.jpg"
+        },
+        {
+          "name": "斯金纳",
+          "role": "操作性条件反射",
+          "book": "科学与人类行为",
+          "work": "斯金纳箱",
+          "image": null,
+          "quote": "行为由后果塑造。",
+          "why": "解释奖励、惩罚与学习机制。",
+          "homeLat": 40.44,
+          "homeLng": -79.996,
+          "homeCity": "美国-萨斯奎汉纳",
+          "portrait": "/product/assets/expert-images/psychology-4-斯金纳-portrait.jpg"
+        },
+        {
+          "name": "皮亚杰",
+          "role": "发展心理学",
+          "book": "儿童心理学",
+          "work": "认知发展阶段",
+          "image": null,
+          "quote": "儿童不是小大人。",
+          "why": "让学生理解发展阶段与认知变化。",
+          "homeLat": 46.992,
+          "homeLng": 6.931,
+          "homeCity": "瑞士-纳沙泰尔",
+          "portrait": "/product/assets/expert-images/psychology-5-皮亚杰-portrait.jpg"
+        },
+        {
+          "name": "马斯洛",
+          "role": "人本主义",
+          "book": "动机与人格",
+          "work": "需求层次",
+          "image": null,
+          "quote": "人追求自我实现。",
+          "why": "把成长、意义和健康人格纳入心理学。",
+          "homeLat": 40.678,
+          "homeLng": -73.944,
+          "homeCity": "美国-布鲁克林",
+          "portrait": "/product/assets/expert-images/psychology-6-马斯洛-portrait.jpg"
+        },
+        {
+          "name": "卡尼曼",
+          "role": "判断与决策",
+          "book": "思考，快与慢",
+          "work": "双系统理论",
+          "image": null,
+          "quote": "我们常常对自己的判断过度自信。",
+          "why": "连接心理学、经济学和日常决策偏差。",
+          "homeLat": 31.768,
+          "homeLng": 35.214,
+          "homeCity": "以色列-特拉维夫",
+          "portrait": "/product/assets/expert-images/psychology-7-卡尼曼-portrait.jpg"
+        },
+        {
+          "name": "班杜拉",
+          "role": "社会学习",
+          "book": "Social Learning Theory",
+          "work": "自我效能",
+          "image": null,
+          "quote": "人通过观察学习。",
+          "why": "说明榜样、环境和自我信念如何影响行为。",
+          "homeLat": 53.546,
+          "homeLng": -113.491,
+          "homeCity": "加拿大-蒙代尔",
+          "portrait": "/product/assets/expert-images/psychology-8-班杜拉-portrait.jpg"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "name": "设计学类",
+      "code": "1305",
+      "theme": "形式、体验、媒介",
+      "intro": "研究如何把功能、审美和使用体验转化为产品、界面与视觉系统。",
+      "color": "#ffb86c",
+      "agent": {
+        "name": "设计谱系 Agent",
+        "style": "先问用户、场景、约束，再讨论形式",
+        "books": [
+          "The Design of Everyday Things",
+          "Designing Design",
+          "Grid Systems in Graphic Design"
+        ]
+      },
+      "experts": [
+        {
+          "name": "威廉·莫里斯",
+          "role": "工艺美术",
+          "book": "News from Nowhere",
+          "work": "红屋与图案设计",
+          "image": "/product/assets/expert-images/design-0-威廉_莫里斯-portrait.png",
+          "quote": "不要拥有无用或不美之物。",
+          "why": "把美、手工和日常生活连接起来。",
+          "homeLat": 51.751,
+          "homeLng": -1.408,
+          "homeCity": "英国-沃尔瑟姆斯托",
+          "portrait": "/product/assets/expert-images/design-0-威廉_莫里斯-portrait.jpg"
+        },
+        {
+          "name": "包豪斯 / 格罗皮乌斯",
+          "role": "现代设计教育",
+          "book": "The New Architecture and the Bauhaus",
+          "work": "包豪斯学校",
+          "image": null,
+          "quote": "艺术与技术的新统一。",
+          "why": "定义现代设计教育与工业生产的关系。",
+          "homeLat": 52.52,
+          "homeLng": 13.405,
+          "homeCity": "德国-柏林",
+          "portrait": "/product/assets/expert-images/design-1-包豪斯_格罗皮乌斯-portrait.jpg"
+        },
+        {
+          "name": "迪特·拉姆斯",
+          "role": "工业设计",
+          "book": "Less but Better",
+          "work": "博朗产品",
+          "image": null,
+          "quote": "好设计是尽可能少的设计。",
+          "why": "训练克制、功能和长期主义审美。",
+          "homeLat": 50.11,
+          "homeLng": 8.682,
+          "homeCity": "德国-威斯巴登",
+          "portrait": "/product/assets/expert-images/design-2-迪特_拉姆斯-portrait.jpg"
+        },
+        {
+          "name": "保罗·兰德",
+          "role": "品牌视觉",
+          "book": "Thoughts on Design",
+          "work": "IBM 标志",
+          "image": null,
+          "quote": "设计是关系。",
+          "why": "说明视觉不是装饰，而是识别系统。",
+          "homeLat": 40.713,
+          "homeLng": -74.156,
+          "homeCity": "美国-布鲁克林",
+          "portrait": "/product/assets/expert-images/design-3-保罗_兰德-portrait.jpg"
+        },
+        {
+          "name": "原研哉",
+          "role": "信息与空白",
+          "book": "设计中的设计",
+          "work": "无印良品视觉",
+          "image": null,
+          "quote": "设计不是制造物，而是制造感觉。",
+          "why": "把东方审美和信息设计连接起来。",
+          "homeLat": 35.676,
+          "homeLng": 139.65,
+          "homeCity": "日本-冈山/东京",
+          "portrait": "/product/assets/expert-images/design-4-原研哉-portrait.jpg"
+        },
+        {
+          "name": "深泽直人",
+          "role": "无意识设计",
+          "book": "Without Thought",
+          "work": "±0 产品",
+          "image": null,
+          "quote": "设计进入人的无意识。",
+          "why": "帮助学生理解体验设计不是炫技。",
+          "homeLat": 35.676,
+          "homeLng": 139.5,
+          "homeCity": "日本-山梨/东京",
+          "portrait": "/product/assets/expert-images/design-5-深泽直人-portrait.jpg"
+        },
+        {
+          "name": "唐纳德·诺曼",
+          "role": "用户体验",
+          "book": "设计心理学",
+          "work": "可供性",
+          "image": null,
+          "quote": "好设计让人知道该怎么用。",
+          "why": "把认知心理学带入产品和交互设计。",
+          "homeLat": 41.878,
+          "homeLng": -87.63,
+          "homeCity": "美国-芝加哥",
+          "portrait": "/product/assets/expert-images/design-6-唐纳德_诺曼-portrait.jpg"
+        },
+        {
+          "name": "苏珊·凯尔",
+          "role": "界面图标",
+          "book": "Icons",
+          "work": "Macintosh 图标",
+          "image": null,
+          "quote": "像素也能有人性。",
+          "why": "展示数字界面如何通过图标建立亲切感。",
+          "homeLat": 41.063,
+          "homeLng": -74.556,
+          "homeCity": "美国-纽约",
+          "portrait": "/product/assets/expert-images/design-7-苏珊_凯尔-portrait.jpg"
+        },
+        {
+          "name": "维克多·帕帕奈克",
+          "role": "社会责任设计",
+          "book": "为真实的世界设计",
+          "work": "负责任设计",
+          "image": null,
+          "quote": "设计影响真实世界。",
+          "why": "提醒学生设计必须承担社会与生态后果。",
+          "homeLat": 48.558,
+          "homeLng": 15.823999999999998,
+          "homeCity": "奥地利-维也纳",
+          "portrait": "/product/assets/expert-images/design-8-维克多_帕帕奈克-portrait.jpg"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "环境科学与工程类",
+      "code": "0825",
+      "theme": "生态、污染、治理",
+      "intro": "研究人类活动如何影响环境，以及如何监测、修复和治理。",
+      "color": "#7edb9a",
+      "agent": {
+        "name": "环境谱系 Agent",
+        "style": "先看系统边界、污染路径和治理成本",
+        "books": [
+          "寂静的春天",
+          "Design with Nature",
+          "Our Common Future"
+        ]
+      },
+      "experts": [
+        {
+          "name": "蕾切尔·卡森",
+          "role": "现代环保意识",
+          "book": "寂静的春天",
+          "work": "农药风险传播",
+          "image": null,
+          "quote": "自然不是人类的征服物。",
+          "why": "启动公众对污染和生态风险的现代警觉。",
+          "homeLat": 40.441,
+          "homeLng": -79.976,
+          "homeCity": "美国-斯普林代尔",
+          "portrait": "/product/assets/expert-images/environment-0-蕾切尔_卡森-portrait.jpg"
+        },
+        {
+          "name": "麦克哈格",
+          "role": "生态规划",
+          "book": "Design with Nature",
+          "work": "叠图分析",
+          "image": null,
+          "quote": "与自然设计。",
+          "why": "把生态数据变成规划和工程决策依据。",
+          "homeLat": 55.953,
+          "homeLng": -3.189,
+          "homeCity": "英国-克莱德班克",
+          "portrait": "/product/assets/expert-images/environment-1-麦克哈格-portrait.jpg"
+        },
+        {
+          "name": "洛夫洛克",
+          "role": "地球系统",
+          "book": "Gaia",
+          "work": "盖亚假说",
+          "image": null,
+          "quote": "地球像一个自调节系统。",
+          "why": "让环境问题从单点污染扩展到系统视角。",
+          "homeLat": 51.381,
+          "homeLng": -2.359,
+          "homeCity": "英国-莱奇沃思",
+          "portrait": "/product/assets/expert-images/environment-2-洛夫洛克-portrait.jpg"
+        },
+        {
+          "name": "格罗·布伦特兰",
+          "role": "可持续发展",
+          "book": "Our Common Future",
+          "work": "可持续发展定义",
+          "image": null,
+          "quote": "满足当代需求而不损害后代。",
+          "why": "成为环境、发展和政策之间的共同语言。",
+          "homeLat": 59.913,
+          "homeLng": 10.752,
+          "homeCity": "挪威-奥斯陆",
+          "portrait": "/product/assets/expert-images/environment-3-格罗_布伦特兰-portrait.jpg"
+        },
+        {
+          "name": "埃莉诺·奥斯特罗姆",
+          "role": "公共资源治理",
+          "book": "公共事务的治理之道",
+          "work": "共同治理",
+          "image": null,
+          "quote": "共同体可以自我治理。",
+          "why": "解释环境治理为什么不只是政府或市场。",
+          "homeLat": 34.052,
+          "homeLng": -118.394,
+          "homeCity": "美国-洛杉矶",
+          "portrait": "/product/assets/expert-images/environment-4-埃莉诺_奥斯特罗姆-portrait.jpg"
+        },
+        {
+          "name": "约翰·霍尔德伦",
+          "role": "能源与环境政策",
+          "book": "Energy",
+          "work": "能源环境分析",
+          "image": null,
+          "quote": "能源选择就是环境选择。",
+          "why": "把气候、能源与公共政策连接起来。",
+          "homeLat": 40.015,
+          "homeLng": -105.271,
+          "homeCity": "美国-苏厄德",
+          "portrait": "/product/assets/expert-images/environment-5-约翰_霍尔德伦-portrait.jpg"
+        },
+        {
+          "name": "王如松",
+          "role": "城市生态学",
+          "book": "城市生态学",
+          "work": "生态城市研究",
+          "image": null,
+          "quote": "城市也是生态系统。",
+          "why": "帮助学生理解中国城市环境治理语境。",
+          "homeLat": 31.580000000000002,
+          "homeLng": 120.924,
+          "homeCity": "中国-南京/北京",
+          "portrait": "/product/assets/expert-images/environment-6-王如松-portrait.jpg"
+        },
+        {
+          "name": "曲格平",
+          "role": "中国环境治理",
+          "book": "中国环境保护事业",
+          "work": "环境保护制度建设",
+          "image": null,
+          "quote": "环境保护是基本国策。",
+          "why": "让专业星图接入中国环境政策脉络。",
+          "homeLat": 34.746,
+          "homeLng": 113.625,
+          "homeCity": "中国-山东/北京",
+          "portrait": "/product/assets/expert-images/environment-7-曲格平-portrait.jpg"
+        },
+        {
+          "name": "马军",
+          "role": "环境信息公开",
+          "book": "中国水危机",
+          "work": "污染地图数据库",
+          "image": null,
+          "quote": "信息公开推动治理。",
+          "why": "展示数据、公众参与和企业环境责任的结合。",
+          "homeLat": 39.904,
+          "homeLng": 116.25699999999999,
+          "homeCity": "中国-北京",
+          "portrait": "/product/assets/expert-images/environment-8-马军-portrait.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "pei",
+  "name": "贝聿铭",
+  "nameEn": "I. M. Pei",
+  "birthYear": 1917,
+  "deathYear": 2019,
+  "chronOrder": 4,
+  "tier": "T1",
+  "eraId": "era_modern",
+  "lat": 31.30,
+  "lng": 120.62,
+  "city": "苏州",
+  "color": "#6a8caf",
+  "wikiUrl": "https://zh.wikipedia.org/wiki/贝聿铭",
+  "quotes": [
+    {
+      "text": "让光线来做设计。",
+      "textZh": "",
+      "lang": "zh",
+      "source": "贝聿铭设计哲学，见中文维基百科贝聿铭词条及公开访谈引述",
+      "sourceType": "secondary",
+      "verified": true
+    },
+    {
+      "text": "我和我的建筑都像竹子，再大的风雨，也只是弯弯腰而已。",
+      "textZh": "",
+      "lang": "zh",
+      "source": "访谈引述，见 The News Lens 等媒体报道",
+      "sourceType": "secondary",
+      "verified": true
+    }
+  ],
+  "works": [
+    {
+      "id": "louvre_pyramid",
+      "name": "卢浮宫金字塔",
+      "year": 1989,
+      "city": "巴黎",
+      "lat": 48.861,
+      "lng": 2.336,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Louvre_Museum_Wikimedia_Commons.jpg/640px-Louvre_Museum_Wikimedia_Commons.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/卢浮宫金字塔",
+      "modelNote": "玻璃金字塔与古典宫墙对话"
+    },
+    {
+      "id": "suzhou_museum",
+      "name": "苏州博物馆新馆",
+      "year": 2006,
+      "city": "苏州",
+      "lat": 31.323,
+      "lng": 120.629,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Suzhou_Museum_2015.jpg/640px-Suzhou_Museum_2015.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/苏州博物馆",
+      "modelNote": "现代几何与江南园林意匠"
+    }
+  ],
+  "persona": {
+    "tag": "Pei",
+    "speakStyle": "含蓄、几何与光",
+    "scope": ["现代主义", "博物馆", "光", "文化对话"],
+    "forbidden": ["伪造引文"]
+  },
+  "ragStatus": "pending"
+}
