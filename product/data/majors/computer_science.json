@@ -4,7 +4,7 @@
   "code": "0809",
   "district": "算法、系统、智能",
   "color": "#63c7d9",
-  "intro": "计算机类研究如何把现实问题翻译成可计算、可验证、可维护的系统。它既要抽象与证明，也要动手搭建、调试、协作，并理解工具边界与社会责任。",
+  "intro": "计算机类研究如何把现实问题翻译成可计算、可验证、可维护的系统。既要抽象与证明，也要动手搭建、调试与协作。",
   "subMajors": [
     { "code": "080901", "name": "计算机科学与技术", "note": "理论、系统与应用并重的主干专业。" },
     { "code": "080902", "name": "软件工程", "note": "强调工程化软件开发与质量保障。" },
@@ -14,313 +14,453 @@
   "coreAbilities": ["LOG", "PRA", "SPA", "MEM", "EXP"],
   "abilityWeights": { "LOG": 3, "PRA": 3, "SPA": 2, "MEM": 2, "EXP": 1, "EMP": 1, "AES": 0, "PHY": 1 },
   "assessment": {
-    "intro": "先做通用自我认知题，再进入计算机相关的一天：拆问题、写代码、查文档、做权衡。共 24 道专项题，用于探索兴趣、自我效能、结果期待与伦理边界，不是命运判决。",
+    "intro": "8 道通用题 + 24 道专项题，约 10 分钟。跟一名计算机系学生过一天：拆问题、写代码、调 bug、做权衡。没有对错，凭第一直觉选。",
     "dayTitle": "计算机人的一天",
     "sectionTitle": "计算机人的一天",
     "questions": [
       {
-        "id": "cs1", "construct": "interest_activity", "type": "task", "typeLabel": "兴趣/活动",
-        "time": "08:30 · 课题起步", "scene": "老师给了一个模糊需求：‘帮一个社团做一个活动报名系统’。你会先做什么？",
-        "hint": "看你如何把模糊现实翻译成计算问题。",
-        "sourceIds": ["scct-interest", "ceeaa-problem-analysis"],
+        "id": "cs1", "construct": "self_efficacy", "type": "task", "typeLabel": "问题翻译",
+        "time": "08:00 · 早课前 · 一个模糊需求",
+        "scene": "社团找你：‘帮我们做一个活动报名系统呗。’你的第一步是？",
+        "hint": "看你是否有把模糊现实转化为可执行任务的信心与策略。",
+        "sourceIds": ["scct-self-efficacy", "ceeaa-problem-analysis"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "先和社团确认用户流程、容量与约束", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3 },
-          { "t": "先画出页面和功能清单，马上开工", "scores": { "PRA": 2 }, "fit": 1 },
-          { "t": "先找现成模板，改到能用再说", "scores": { "PRA": 1 }, "fit": 0 },
-          { "t": "先学一门新框架，再决定怎么做", "scores": { "MEM": 1 }, "fit": -1 }
+          { "t": "先问清楚：多少人报、什么流程、截止规则是什么", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "需求侦探——好系统都是从问对问题开始的。" },
+          { "t": "脑子里已经开始画数据表和页面结构", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "建模脑——你自动把现实翻译成结构。" },
+          { "t": "先找现成模板，改到能用再说", "scores": { "PRA": 2 }, "fit": 2, "fb": "不重复造轮子——工程师的务实。" },
+          { "t": "答应下来，先拉两个同学组队", "scores": { "EMP": 1, "EXP": 1 }, "fit": 1, "fb": "先组队再干活——你懂得项目是人做出来的。" }
         ]
       },
       {
-        "id": "cs2", "construct": "interest_activity", "type": "forced", "typeLabel": "二选一",
-        "time": "兴趣剖面", "scene": "只能选一个周末任务，你更想？",
-        "hint": "Investigative vs Enterprising 侧偏。",
+        "id": "cs2", "construct": "ethics_boundary", "type": "sjt", "typeLabel": "代码使用边界",
+        "time": "09:00 · 课程项目 · 找到开源代码",
+        "scene": "你找到一段开源代码，能解决项目核心问题，但授权说明和课程使用规则都需要确认。你会怎样推进？",
+        "hint": "开源不等于可以无条件复制；四种做法都在平衡理解、署名、授权和进度。",
+        "sourceIds": ["ceeaa-ethics", "ceeaa-engineering-knowledge"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
+        "options": [
+          { "t": "先核对授权条件和课程规则，确认能否使用及如何署名", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "先确认边界，能避免技术可用但交付不合规。" },
+          { "t": "读懂关键逻辑后自己重写，并记录参考来源和差异", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "理解、改写与记录来源能同时服务学习和可追溯性。" },
+          { "t": "把代码隔离成独立模块，保留许可证，再补测试验证适用范围", "scores": { "PRA": 2, "MEM": 1 }, "fit": 3, "fb": "隔离依赖并保留授权信息，便于后续替换和审查。" },
+          { "t": "把代码链接和预期用途发给老师确认，再决定采用程度", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "规则存在歧义时主动确认，是合理的风险控制。" }
+        ]
+      },
+      {
+        "id": "cs3", "construct": "interest_activity", "type": "task", "typeLabel": "层次偏好",
+        "time": "10:30 · 系统课 · 你最想深入哪层",
+        "scene": "计算机是一层叠一层的世界。你最想掀开哪一层看个究竟？",
+        "hint": "从机器如何执行程序，到网络协作、应用和人工智能，兴趣可以落在不同层次。",
         "sourceIds": ["riasec-full-profile"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "弄清楚一个算法为什么正确、边界在哪", "scores": { "LOG": 3 }, "fit": 3 },
-          { "t": "组织同学把一个产品原型推上线", "scores": { "EMP": 2, "EXP": 1 }, "fit": 1 }
+          { "t": "操作系统和编译器：代码怎样变成机器执行的步骤", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3, "fb": "底层控——你想知道程序运行背后的原理。" },
+          { "t": "网络与分布式系统：许多计算机怎样通信和协同", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "系统视角——你关心多台机器怎样组成可靠整体。" },
+          { "t": "应用与产品：做出很多人每天在用的东西", "scores": { "PRA": 2, "EMP": 1 }, "fit": 2, "fb": "产品心——技术要落在人手上才算数。" },
+          { "t": "人工智能：让机器学会看、听、说", "scores": { "LOG": 1, "MEM": 1 }, "fit": 2, "fb": "AI 一代——记得魔法背后还是数学。" }
         ]
       },
       {
-        "id": "cs3", "construct": "interest_activity", "type": "task", "typeLabel": "兴趣/活动",
-        "time": "实验室", "scene": "下列事项中，最让你有‘继续做下去’冲动的是？",
-        "hint": "兴趣应绑定具体活动，而非专业标签。",
+        "id": "cs4", "construct": "interest_activity", "type": "task", "typeLabel": "注意力测试",
+        "time": "12:30 · 午休 · 刷手机",
+        "scene": "午休刷手机，哪类内容会让你停下来认真看完？",
+        "hint": "碎片时间的注意力最诚实。",
         "sourceIds": ["scct-interest"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "定位一个隐蔽 bug，直到复现和修通", "scores": { "PRA": 2, "LOG": 2 }, "fit": 3 },
-          { "t": "把复杂概念图解后讲给同学听", "scores": { "EXP": 2 }, "fit": 2 },
-          { "t": "设计一个更好看的界面风格", "scores": { "AES": 2 }, "fit": 0 },
-          { "t": "管理项目进度表和会议", "scores": { "EMP": 1 }, "fit": 0 }
+          { "t": "某个开源项目的技术拆解视频", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "开源世界的常客——Linus 说：Show me the code。" },
+          { "t": "一道有意思的算法或数学谜题", "scores": { "LOG": 3 }, "fit": 3, "fb": "谜题即甜点——你的大脑喜欢被挑战。" },
+          { "t": "新硬件评测或装机视频", "scores": { "PRA": 1, "SPA": 1 }, "fit": 2, "fb": "硬件党——摸得着的性能才踏实。" },
+          { "t": "科技公司和行业动态分析", "scores": { "EXP": 1, "MEM": 1 }, "fit": 1, "fb": "你看的是牌桌，不只是牌——行业视角。" }
         ]
       },
       {
-        "id": "cs4", "construct": "interest_activity", "type": "sjt", "typeLabel": "情境判断",
-        "time": "算法课", "scene": "同一题有暴力解和更优解。作业只要求通过样例。你会？",
-        "hint": "区分‘能跑’与‘正确/可扩展’。",
-        "sourceIds": ["ceeaa-engineering-knowledge"],
+        "id": "cs5", "construct": "interest_activity", "type": "task", "typeLabel": "心流时刻",
+        "time": "14:00 · 实验室 · 最想继续做下去的事",
+        "scene": "下列事项中，最容易让你忘记时间的是？",
+        "hint": "兴趣绑定具体活动，而非专业标签。",
+        "sourceIds": ["scct-interest"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "尽量找到复杂度更好且能证明正确的解", "scores": { "LOG": 3 }, "fit": 3 },
-          { "t": "先暴力通过，再有空优化", "scores": { "PRA": 1 }, "fit": 1 },
-          { "t": "直接抄同学思路改一改", "scores": {}, "fit": -2 },
-          { "t": "能过样例就提交，不关心极端情况", "scores": { "PRA": 1 }, "fit": -1 }
+          { "t": "追一个隐蔽 bug，直到复现并修通", "scores": { "PRA": 2, "LOG": 2 }, "fit": 3, "fb": "猎虫人——bug 修通那一刻的多巴胺无可替代。" },
+          { "t": "把复杂概念画成图，讲给同学听懂", "scores": { "EXP": 2, "SPA": 1 }, "fit": 2, "fb": "技术布道者——能讲明白才是真的懂。" },
+          { "t": "把一个小工具打磨到自己用着顺手", "scores": { "PRA": 2, "AES": 1 }, "fit": 3, "fb": "工具匠人——为自己写软件是最早的初心。" },
+          { "t": "整理一份领域知识地图，越全越爽", "scores": { "MEM": 2 }, "fit": 2, "fb": "知识园丁——你在给自己修一座图书馆。" }
         ]
       },
       {
-        "id": "cs5", "construct": "interest_activity", "type": "task", "typeLabel": "兴趣/活动",
-        "time": "系统课", "scene": "你更想深入哪一层？",
-        "hint": "计算机兴趣常沿硬件—系统—应用谱系分化。",
+        "id": "cs6", "construct": "interest_activity", "type": "task", "typeLabel": "阅读偏好",
+        "time": "15:00 · 自习 · 读技术文档",
+        "scene": "读一份技术文档时，你最享受的部分是？",
+        "hint": "观察你对抽象、证据与实现细节的偏好。",
+        "sourceIds": ["scct-interest"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
+        "options": [
+          { "t": "模型假设、证明与边界条件", "scores": { "LOG": 3 }, "fit": 3, "fb": "你读的是骨架——理论派的严谨。" },
+          { "t": "实现步骤、命令与可复现的例子", "scores": { "PRA": 3 }, "fit": 3, "fb": "你读的是操作手册——跑通了才算读完。" },
+          { "t": "设计动机：作者为什么这么设计", "scores": { "SPA": 1, "EMP": 1 }, "fit": 2, "fb": "你读的是决策——理解取舍比记住结论值钱。" },
+          { "t": "版本演进史：它怎么一步步变成今天这样", "scores": { "MEM": 2 }, "fit": 2, "fb": "你读的是时间线——历史感是稀缺品。" }
+        ]
+      },
+      {
+        "id": "cs7", "construct": "interest_activity", "type": "task", "typeLabel": "旧物新生",
+        "time": "20:00 · 宿舍 · 一台旧笔记本",
+        "scene": "家里淘汰了一台旧笔记本给你。你最想拿它做什么？",
+        "hint": "面对一台真实机器的第一冲动。",
         "sourceIds": ["riasec-full-profile"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "操作系统、编译与体系结构", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3 },
-          { "t": "网络、分布式与可靠性", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3 },
-          { "t": "应用开发与产品功能", "scores": { "PRA": 2, "EMP": 1 }, "fit": 2 },
-          { "t": "视觉/交互呈现", "scores": { "AES": 2 }, "fit": 0 }
+          { "t": "装一个可自由配置的操作系统，把它变成提供文件或网页服务的小主机", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你想让旧机器承担持续运行的服务，也会接触系统配置。" },
+          { "t": "拆开看看：内存、硬盘、散热怎么布局", "scores": { "SPA": 2, "PRA": 1 }, "fit": 2, "fb": "拆机党——结构看一眼就想上手。" },
+          { "t": "研究它为什么变慢，能不能救回来", "scores": { "LOG": 2 }, "fit": 3, "fb": "性能医生——诊断本身就让你上头。" },
+          { "t": "让它定时下载资料，或运行自动收集公开网页信息的小程序", "scores": { "PRA": 1, "MEM": 1 }, "fit": 2, "fb": "把重复任务交给旧机器，能体验自动化和资源调度。" }
         ]
       },
       {
-        "id": "cs6", "construct": "interest_activity", "type": "task", "typeLabel": "兴趣/活动",
-        "time": "资料阅读", "scene": "读一份技术文档时，你最享受的部分是？",
-        "hint": "观察对抽象、证据与实现细节的偏好。",
-        "sourceIds": ["scct-interest"],
+        "id": "cs8", "construct": "interest_activity", "type": "forced", "typeLabel": "任务取向",
+        "time": "周末 · 只能选一个任务",
+        "scene": "这个周末只能干一件事，你选？",
+        "hint": "Investigative 与 Enterprising 的侧偏，无优劣。",
+        "sourceIds": ["riasec-full-profile"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "模型假设、证明与边界条件", "scores": { "LOG": 3 }, "fit": 3 },
-          { "t": "实现步骤、命令与可复现实验", "scores": { "PRA": 3 }, "fit": 3 },
-          { "t": "故事性和作者个人经历", "scores": { "EMP": 1 }, "fit": 0 },
-          { "t": "排版与插图美感", "scores": { "AES": 1 }, "fit": 0 }
+          { "t": "弄清楚一个算法为什么正确、边界在哪", "scores": { "LOG": 3 }, "fit": 3, "fb": "研究者血统——图灵会请你喝茶。" },
+          { "t": "和同学把一个产品原型真正推上线", "scores": { "PRA": 2, "EXP": 1 }, "fit": 3, "fb": "把原型交到真实使用者手中，能检验工程与协作。" },
+          { "t": "拆解一台设备或传感器，让软硬件一起工作", "scores": { "PRA": 2, "SPA": 1 }, "fit": 3, "fb": "软硬件结合能让计算过程变得可触摸。" },
+          { "t": "整理一组真实数据，找出模式并解释局限", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "数据探索既需要计算，也需要对证据边界保持清醒。" }
         ]
       },
       {
-        "id": "cs7", "construct": "self_efficacy", "type": "sjt", "typeLabel": "自我效能",
-        "time": "第一次独立项目", "scene": "没有任何课程模板，要自己从零做一个小工具。你的第一感受更接近？",
-        "hint": "自我效能：我能否组织行动完成任务。",
+        "id": "cs9", "construct": "self_efficacy", "type": "sjt", "typeLabel": "自我效能",
+        "time": "16:00 · 第一次独立项目",
+        "scene": "没有课程模板，要自己从零做一个小工具。你的开局更接近？",
+        "hint": "自我效能：能否组织行动完成没做过的任务。",
         "sourceIds": ["scct-self-efficacy"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "可以，我会拆任务并逐个验证", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3 },
-          { "t": "紧张，但愿意边查资料边做", "scores": { "MEM": 1, "PRA": 1 }, "fit": 2 },
-          { "t": "没有人带着就不会开始", "scores": {}, "fit": -1 },
-          { "t": "直接放弃，改做别的作业", "scores": {}, "fit": -2 }
+          { "t": "拆成小任务，每做完一块就验证一块", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "增量开发——你已经在用职业选手的工作流。" },
+          { "t": "有点紧张，但会边查资料边推进", "scores": { "MEM": 1, "PRA": 1 }, "fit": 2, "fb": "紧张着也在前进——这就是效能感的来源。" },
+          { "t": "先找一个类似的开源项目对着学", "scores": { "MEM": 2 }, "fit": 2, "fb": "读源码是最好的老师之一。" },
+          { "t": "拉个同学结对，两个人不容易卡死", "scores": { "EMP": 2 }, "fit": 1, "fb": "结对编程——工业界验证过的聪明打法。" }
         ]
       },
       {
-        "id": "cs8", "construct": "self_efficacy", "type": "task", "typeLabel": "自我效能",
-        "time": "调试", "scene": "程序报错且看不懂堆栈。你通常？",
-        "hint": "面对失败的可控感。",
+        "id": "cs10", "construct": "self_efficacy", "type": "task", "typeLabel": "调试策略",
+        "time": "16:40 · 调试 · 看不懂的报错",
+        "scene": "程序报错，屏幕列出一串函数调用路径和错误位置，但你完全看不懂。你通常会？",
+        "hint": "面对失败时的可控感与策略。",
         "sourceIds": ["scct-self-efficacy", "ceeaa-modern-tools"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "最小化复现，对照文档逐步定位", "scores": { "LOG": 2, "PRA": 2 }, "fit": 3 },
-          { "t": "大量尝试改参数，看哪个碰巧过", "scores": { "PRA": 1 }, "fit": 0 },
-          { "t": "马上贴群问，等别人给答案", "scores": { "EMP": 1 }, "fit": 0 },
-          { "t": "删了重写，不愿排错", "scores": {}, "fit": -1 }
+          { "t": "缩小范围做最小复现，一步步定位", "scores": { "LOG": 2, "PRA": 2 }, "fit": 3, "fb": "最小复现是调试的第一性原理——你已经会了。" },
+          { "t": "把报错原文搜一遍，看别人怎么踩的坑", "scores": { "MEM": 2 }, "fit": 2, "fb": "站在全世界踩坑者的肩膀上。" },
+          { "t": "整理好复现步骤，去群里问", "scores": { "EXP": 1, "EMP": 1 }, "fit": 2, "fb": "会提问的人成长最快——附复现步骤是加分项。" },
+          { "t": "先放一放，睡一觉明天再战", "scores": { "PHY": 1 }, "fit": 1, "fb": "战略性撤退——多少 bug 是第二天早上五分钟修好的。" }
         ]
       },
       {
-        "id": "cs9", "construct": "self_efficacy", "type": "task", "typeLabel": "自我效能",
-        "time": "数学基础", "scene": "离散数学/概率题卡住一整晚，你会怎么评价自己？",
-        "hint": "能力信念影响是否坚持 STEM 学习。",
+        "id": "cs11", "construct": "self_efficacy", "type": "sjt", "typeLabel": "理论耐受",
+        "time": "21:00 · 自习 · 离散数学",
+        "scene": "一道离散数学证明题卡了你一整晚。此刻你心里更接近哪句话？",
+        "hint": "对理论课的能力信念，影响你能否坚持。",
         "sourceIds": ["scct-self-efficacy"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "这题难，但我能通过拆证明推进", "scores": { "LOG": 2 }, "fit": 3 },
-          { "t": "我可能方法不对，换教材再试", "scores": { "MEM": 1, "LOG": 1 }, "fit": 2 },
-          { "t": "我不适合理论课，以后只做项目", "scores": { "PRA": 1 }, "fit": -1 },
-          { "t": "学不会，干脆换专业", "scores": {}, "fit": -2 }
+          { "t": "题是难，但拆开引理一步步来总能推进", "scores": { "LOG": 2 }, "fit": 3, "fb": "证明是马拉松不是短跑——你有那口气。" },
+          { "t": "可能方法不对，换本教材换个讲法再试", "scores": { "MEM": 1, "LOG": 1 }, "fit": 2, "fb": "换个角度进攻——学习策略在线。" },
+          { "t": "先记下卡点，攒几个问题一起去问助教", "scores": { "EMP": 1, "MEM": 1 }, "fit": 2, "fb": "带着具体问题去提问，效率翻倍。" },
+          { "t": "理论先过线就行，我的主场在项目里", "scores": { "PRA": 2 }, "fit": 1, "fb": "知道主场在哪——但别把理论全丢了，它会回来找你。" }
         ]
       },
       {
-        "id": "cs10", "construct": "self_efficacy", "type": "forced", "typeLabel": "二选一",
-        "time": "协作编码", "scene": "队友提交了有风险的改动。你更能？",
-        "hint": "工程自我效能包括审查与沟通。",
-        "sourceIds": ["scct-self-efficacy", "ceeaa-teamwork"],
-        "options": [
-          { "t": "写清风险点并给可运行的复现案例", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3 },
-          { "t": "怕冲突，先合并再说", "scores": { "EMP": 1 }, "fit": -1 }
-        ]
-      },
-      {
-        "id": "cs11", "construct": "self_efficacy", "type": "task", "typeLabel": "自我效能",
-        "time": "新技术", "scene": "两周内要上手一门从未学过的工具链，你的把握是？",
-        "hint": "终身学习能力相关自评。",
+        "id": "cs12", "construct": "self_efficacy", "type": "task", "typeLabel": "学习速度",
+        "time": "情境 · 两周上手一套新工具",
+        "scene": "课程项目要用一套相互配合的开发、构建和测试工具，只有两周。你的打法是？",
+        "hint": "终身学习的自我效能。",
         "sourceIds": ["scct-self-efficacy", "ceeaa-lifelong-learning"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "高：会建最小实验并扩展", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3 },
-          { "t": "中：需要示例项目带着走", "scores": { "MEM": 1 }, "fit": 1 },
-          { "t": "低：只愿在熟悉技术里转", "scores": {}, "fit": -1 },
-          { "t": "极低：新技术会让我停摆", "scores": {}, "fit": -2 }
+          { "t": "先搭一个最小可运行的例子，再往外扩", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "Hello World 起手——万物皆可最小验证。" },
+          { "t": "找一个示例项目，边抄边改边理解", "scores": { "MEM": 1, "PRA": 1 }, "fit": 2, "fb": "模仿是学习的第一步，改造是第二步。" },
+          { "t": "先花两天把官方文档通读一遍", "scores": { "MEM": 2 }, "fit": 2, "fb": "文档派——前期慢，后期快。" },
+          { "t": "问用过的同学要一份避坑清单", "scores": { "EMP": 1, "EXP": 1 }, "fit": 1, "fb": "社交化学习——别人的坑就是你的地图。" }
         ]
       },
       {
-        "id": "cs12", "construct": "self_efficacy", "type": "sjt", "typeLabel": "自我效能",
-        "time": "公开汇报", "scene": "要用通俗语言讲清一个技术选择。你？",
-        "hint": "工程沟通是能力的一部分，不是加分项。",
+        "id": "cs13", "construct": "self_efficacy", "type": "task", "typeLabel": "表达风格",
+        "time": "情境 · 公开汇报",
+        "scene": "要独立准备一次面向非技术同学的方案说明。你对讲清楚这件事的把握更接近哪种？",
+        "hint": "自我效能看你能否组织表达；不同准备方式都可以建立把握。",
         "sourceIds": ["scct-self-efficacy", "ceeaa-communication"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "准备结构：问题-方案-证据-局限", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3 },
-          { "t": "堆术语，显得专业", "scores": { "MEM": 1 }, "fit": -1 },
-          { "t": "让擅长表达的同学代讲", "scores": { "EMP": 1 }, "fit": 0 },
-          { "t": "尽量避开汇报", "scores": {}, "fit": -1 }
+          { "t": "有把握先搭结构：问题 → 方案 → 证据 → 局限", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3, "fb": "结构能帮助非技术听众跟上决策过程。" },
+          { "t": "有把握用现场演示配合关键步骤说明", "scores": { "PRA": 2, "EXP": 1 }, "fit": 3, "fb": "演示能把抽象方案变成可观察结果，也要准备失败预案。" },
+          { "t": "基本有把握，会用生活类比解释技术概念", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "从听众经验出发翻译概念，是可训练的沟通策略。" },
+          { "t": "暂时没把握，会提前写图文讲稿并找同学试讲", "scores": { "MEM": 2, "EMP": 1 }, "fit": 2, "fb": "通过准备和试讲建立掌控感，同样属于有效组织行动。" }
         ]
       },
       {
-        "id": "cs13", "construct": "outcome_expectation", "type": "task", "typeLabel": "结果期待",
-        "time": "选择动机", "scene": "如果坚持学计算机，你最期待得到什么？",
-        "hint": "结果期待影响选择目标。",
+        "id": "cs14", "construct": "judgment", "type": "sjt", "typeLabel": "变更判断",
+        "time": "情境 · 上线前一天",
+        "scene": "小组项目明天演示，队友今晚想更换程序存放和组织核心数据的方式，理由是‘更优雅’。你的反应是？",
+        "hint": "临近交付时要权衡改动范围、验证时间和恢复旧版本的成本。",
+        "sourceIds": ["ceeaa-design", "ceeaa-project-management"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
+        "options": [
+          { "t": "评估会影响哪些功能、出错后能否快速恢复，再决定改不改", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "先看影响范围和恢复成本，能把技术偏好放回交付风险中。" },
+          { "t": "保留稳定演示版本，在独立副本中继续尝试新结构", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "把稳定交付与后续探索分开，两条线都能保留。" },
+          { "t": "陪他一起改，但今晚必须补齐测试", "scores": { "PHY": 1, "PRA": 1 }, "fit": 2, "fb": "敢改也敢兜底——测试是你的安全绳。" },
+          { "t": "劝住他：演示完有的是时间重构", "scores": { "EXP": 1, "EMP": 1 }, "fit": 2, "fb": "会踩刹车的团队才跑得远。" }
+        ]
+      },
+      {
+        "id": "cs15", "construct": "judgment", "type": "sjt", "typeLabel": "性能判断",
+        "time": "情境 · 系统变慢了",
+        "scene": "你们的小系统同时使用的人多了之后明显变慢。最合理的第一步是？",
+        "hint": "先用记录和测量找到拥堵位置，再决定怎样优化。",
+        "sourceIds": ["ceeaa-research", "ceeaa-modern-tools"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
+        "options": [
+          { "t": "先测量：加日志和监控，用数据找瓶颈", "scores": { "LOG": 3, "PRA": 1 }, "fit": 3, "fb": "先测量再动刀——这句话值一个高级工程师头衔。" },
+          { "t": "凭经验猜最可能的热点，先改了看效果", "scores": { "PRA": 2 }, "fit": 2, "fb": "直觉派——快，但记得用数据验证直觉。" },
+          { "t": "把常用结果暂存起来减少重复计算，先观察是否缓解", "scores": { "PRA": 1, "MEM": 1 }, "fit": 2, "fb": "暂存结果可能缓解部分问题，但仍要验证真正瓶颈。" },
+          { "t": "查资料看同类系统怎样应对许多人同时使用", "scores": { "MEM": 2 }, "fit": 2, "fb": "案例能提供假设，但仍需用本系统的数据验证。" }
+        ]
+      },
+      {
+        "id": "cs16", "construct": "judgment", "type": "task", "typeLabel": "正确性观",
+        "time": "情境 · ‘测试通过了’",
+        "scene": "你的程序通过了目前准备的全部测试。你心里的真实想法更接近？",
+        "hint": "迪杰斯特拉：测试只能证明错误存在，难以证明错误不存在。",
+        "sourceIds": ["research-foundation-cs"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
+        "options": [
+          { "t": "已知场景稳了，但没覆盖到的地方仍可能有雷", "scores": { "LOG": 3 }, "fit": 3, "fb": "迪杰斯特拉式清醒——这个认知会让你少踩无数坑。" },
+          { "t": "看看哪些代码和场景尚未被测试，再补极端输入", "scores": { "LOG": 1, "PRA": 1 }, "fit": 3, "fb": "检查遗漏范围并补极端情况，能减少测试盲区。" },
+          { "t": "这版可以交付了，问题留给迭代", "scores": { "PRA": 2 }, "fit": 2, "fb": "交付节奏感——完美是迭代出来的。" },
+          { "t": "找个同学互测，自己测自己容易盲", "scores": { "EMP": 1, "MEM": 1 }, "fit": 2, "fb": "你懂认知盲区——同行评审的雏形。" }
+        ]
+      },
+      {
+        "id": "cs17", "construct": "judgment", "type": "sjt", "typeLabel": "需求冲突",
+        "time": "情境 · 文档和现实打架",
+        "scene": "需求文档说用户会先注册再浏览，实际数据显示大多数人先浏览、被卡在强制注册就走了。你会？",
+        "hint": "规格与真实行为冲突时的专业判断。",
+        "sourceIds": ["ceeaa-design", "scct-interest"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
+        "options": [
+          { "t": "拿数据找需求方对齐：现实和文档哪个算数", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "数据驱动的沟通——你把分歧变成了证据问题。" },
+          { "t": "做个可切换的版本，两种流程都能跑", "scores": { "PRA": 2, "SPA": 1 }, "fit": 2, "fb": "工程化留后路——灵活是设计出来的。" },
+          { "t": "按文档实现，先满足验收再提改进", "scores": { "MEM": 1, "PRA": 1 }, "fit": 2, "fb": "契约精神——先履约再谈优化，也是一种专业。" },
+          { "t": "站用户这边：先浏览后注册，做完再解释", "scores": { "EMP": 2 }, "fit": 1, "fb": "用户立场坚定——记得带上需求方一起改，别单干。" }
+        ]
+      },
+      {
+        "id": "cs18", "construct": "outcome_expectation", "type": "task", "typeLabel": "结果期待",
+        "time": "未来 · 坚持学下去",
+        "scene": "如果坚持学计算机四年，你最期待换来什么？",
+        "hint": "结果期待影响选择与投入。",
         "sourceIds": ["scct-outcome-expectations"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "能独立把复杂系统做出来的能力", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3 },
-          { "t": "稳定的就业与收入", "scores": { "LOG": 1 }, "fit": 1 },
-          { "t": "被看作厉害的人", "scores": { "EXP": 1 }, "fit": 0 },
-          { "t": "不用再学难的数学", "scores": {}, "fit": -2 }
+          { "t": "能独立把复杂系统从零做出来的能力", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "能力本位——这个期待最抗周期。" },
+          { "t": "做出一个很多人真的在用的东西", "scores": { "PRA": 1, "EMP": 1 }, "fit": 3, "fb": "影响力驱动——伯纳斯-李把万维网送给了所有人。" },
+          { "t": "进入一个聪明人扎堆的行业和圈子", "scores": { "EXP": 1, "EMP": 1 }, "fit": 2, "fb": "环境塑造人——你选的是同行者。" },
+          { "t": "一份回报可观、路径清晰的职业", "scores": { "LOG": 1, "MEM": 1 }, "fit": 1, "fb": "务实的账——记得留一栏给热爱，它决定你走多远。" }
         ]
       },
       {
-        "id": "cs14", "construct": "outcome_expectation", "type": "sjt", "typeLabel": "结果期待",
-        "time": "长期成本", "scene": "有人说‘学计算机就是一直加班学新技术’。你怎么看？",
+        "id": "cs19", "construct": "outcome_expectation", "type": "sjt", "typeLabel": "成本预期",
+        "time": "未来 · 一直要学新东西",
+        "scene": "有人说：‘学计算机就是一辈子追新技术，很累。’你怎么看？",
         "hint": "对真实训练成本的预期是否现实。",
         "sourceIds": ["scct-outcome-expectations"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "部分真实，所以我要建立持续学习节奏", "scores": { "MEM": 1, "PRA": 1 }, "fit": 3 },
-          { "t": "我会选最轻松的分支躲开", "scores": {}, "fit": 0 },
-          { "t": "学完本科就一劳永逸", "scores": {}, "fit": -2 },
-          { "t": "那我大概不适合", "scores": {}, "fit": -1 }
+          { "t": "部分真实，所以要练‘学得快’这个元能力", "scores": { "MEM": 1, "LOG": 1 }, "fit": 3, "fb": "你看穿了：追的不是技术，是学习能力本身。" },
+          { "t": "基础不变：数据结构、系统、网络是常青的", "scores": { "LOG": 2 }, "fit": 3, "fb": "抓不变量——冯·诺依曼架构都七十多年了。" },
+          { "t": "新东西好玩啊，这正是吸引我的地方", "scores": { "PRA": 1, "PHY": 1 }, "fit": 2, "fb": "把别人的焦虑过成自己的乐趣——天赋型心态。" },
+          { "t": "确实会累，我会认真评估自己的续航", "scores": { "EMP": 1 }, "fit": 1, "fb": "诚实面对成本——想清楚再上路，走得更稳。" }
         ]
       },
       {
-        "id": "cs15", "construct": "outcome_expectation", "type": "task", "typeLabel": "结果期待",
-        "time": "社会影响", "scene": "你做的系统可能影响很多人的信息与安全。这对你意味着？",
-        "hint": "正向/负向结果期待与职业规范。",
+        "id": "cs20", "construct": "outcome_expectation", "type": "task", "typeLabel": "责任预期",
+        "time": "未来 · 你的代码影响很多人",
+        "scene": "设想你写的系统被几十万人使用。哪一种长期结果最让你觉得四年的投入值得？",
+        "hint": "结果期待关注你希望专业学习最终带来什么，不只有薪酬或职位。",
         "sourceIds": ["scct-outcome-expectations", "ceeaa-ethics"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "要主动考虑安全、隐私与可问责性", "scores": { "LOG": 1, "EMP": 1 }, "fit": 3 },
-          { "t": "功能先上线，合规以后再说", "scores": { "PRA": 1 }, "fit": -1 },
-          { "t": "这主要是法务的事", "scores": {}, "fit": -1 },
-          { "t": "我不在乎社会影响", "scores": {}, "fit": -2 }
+          { "t": "系统长期可靠运行，并妥善保护使用者的信息", "scores": { "LOG": 2, "EMP": 1 }, "fit": 3, "fb": "你期待把正确性、安全与真实影响连在一起。" },
+          { "t": "解决一个过去很麻烦的问题，让很多人节省时间", "scores": { "PRA": 2, "EMP": 1 }, "fit": 3, "fb": "可观察的使用价值，是持续学习的重要回报。" },
+          { "t": "代码能被团队理解、维护，并在多年后继续演进", "scores": { "MEM": 2, "EXP": 1 }, "fit": 3, "fb": "你看重可维护性和知识传递，而不只是首次上线。" },
+          { "t": "能与不同领域的人合作，把复杂需求变成可信系统", "scores": { "EXP": 2, "SPA": 1 }, "fit": 2, "fb": "跨领域协作能扩大技术能力的应用边界。" }
         ]
       },
       {
-        "id": "cs16", "construct": "outcome_expectation", "type": "forced", "typeLabel": "二选一",
-        "time": "成就想象", "scene": "五年后更想成为？",
-        "hint": "目标导向会回流到当前学习投入。",
+        "id": "cs21", "construct": "outcome_expectation", "type": "forced", "typeLabel": "路径取向",
+        "time": "未来 · 五年后的你",
+        "scene": "五年后，你更希望自己是？",
+        "hint": "目标导向会回流到当前的学习投入，两条路都值得尊敬。",
         "sourceIds": ["scct-choice-goals"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "能设计可靠系统的工程师/研究者", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3 },
-          { "t": "主要靠证书和头衔证明能力的人", "scores": { "MEM": 1 }, "fit": 0 }
+          { "t": "能设计可靠系统的工程师 / 研究者", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "深度路线——把一门手艺练到值得信赖。" },
+          { "t": "懂技术、能带队做产品的人", "scores": { "EXP": 2, "EMP": 1 }, "fit": 3, "fb": "协作路线——技术帮助你组织团队解决完整问题。" },
+          { "t": "能从真实数据中建立模型并解释结论的人", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "数据路线——计算、统计与领域判断需要一起工作。" },
+          { "t": "能让软硬件和网络安全可靠协同的人", "scores": { "SPA": 2, "PRA": 1 }, "fit": 3, "fb": "基础设施路线——你关心现实设备与系统怎样稳定连接。" }
         ]
       },
       {
-        "id": "cs17", "construct": "task_judgment", "type": "sjt", "typeLabel": "任务判断",
-        "time": "需求变更", "scene": "上线前一天，产品要改核心数据结构。你的专业反应是？",
-        "hint": "复杂工程中的权衡与风险。",
-        "sourceIds": ["ceeaa-design", "ceeaa-project-management"],
-        "options": [
-          { "t": "评估影响面、测试成本与回滚方案再决定", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3 },
-          { "t": "直接改，明天再看", "scores": { "PRA": 1 }, "fit": -2 },
-          { "t": "拒绝一切变更，不做解释", "scores": {}, "fit": -1 },
-          { "t": "只改界面文字，假装满足需求", "scores": { "EXP": 1 }, "fit": -2 }
-        ]
-      },
-      {
-        "id": "cs18", "construct": "task_judgment", "type": "sjt", "typeLabel": "任务判断",
-        "time": "性能问题", "scene": "系统慢。最合理的第一步是？",
-        "hint": "测量先于优化。",
-        "sourceIds": ["ceeaa-research", "ceeaa-modern-tools"],
-        "options": [
-          { "t": "测量瓶颈，用数据定位热点", "scores": { "LOG": 3, "PRA": 1 }, "fit": 3 },
-          { "t": "立刻换语言重写", "scores": { "PRA": 1 }, "fit": -1 },
-          { "t": "加更多服务器碰运气", "scores": {}, "fit": -1 },
-          { "t": "先责怪用户网络不好", "scores": {}, "fit": -2 }
-        ]
-      },
-      {
-        "id": "cs19", "construct": "task_judgment", "type": "sjt", "typeLabel": "任务判断",
-        "time": "数据使用", "scene": "能爬到公开网页大量个人信息做课程项目。你会？",
-        "hint": "工具能力与伦理边界同时考察。",
-        "sourceIds": ["ceeaa-ethics", "research-foundation-cs"],
-        "options": [
-          { "t": "评估合法性、脱敏与最小必要原则，不行就换数据", "scores": { "LOG": 1, "EMP": 2 }, "fit": 3 },
-          { "t": "公开就能用，直接存原始数据", "scores": { "PRA": 1 }, "fit": -2 },
-          { "t": "只用几条演示，假装做过大规模实验", "scores": { "EXP": 1 }, "fit": -2 },
-          { "t": "把决策完全推给导师", "scores": {}, "fit": 0 }
-        ]
-      },
-      {
-        "id": "cs20", "construct": "task_judgment", "type": "task", "typeLabel": "任务判断",
-        "time": "正确性", "scene": "‘程序测试通过’意味着什么？",
-        "hint": "迪杰斯特拉式提醒：测试证明有错，难证无错。",
-        "sourceIds": ["research-foundation-cs"],
-        "options": [
-          { "t": "降低了已知场景的失败风险，但仍可能有未覆盖错误", "scores": { "LOG": 3 }, "fit": 3 },
-          { "t": "已经完全正确", "scores": {}, "fit": -2 },
-          { "t": "只要演示成功就不需要测试", "scores": {}, "fit": -2 },
-          { "t": "测试越多越慢，能少就少", "scores": { "PRA": 1 }, "fit": -1 }
-        ]
-      },
-      {
-        "id": "cs21", "construct": "supports_barriers", "type": "task", "typeLabel": "支持与障碍",
-        "time": "现实条件", "scene": "若硬件/网络条件有限，你学计算机最大的现实障碍是？",
-        "hint": "SCCT 支持与障碍进入选择模型。",
+        "id": "cs22", "construct": "supports_barriers", "type": "task", "typeLabel": "现实自查",
+        "time": "现实 · 条件盘点",
+        "scene": "认真盘点一下，你学计算机最大的现实障碍可能是？",
+        "hint": "支持与障碍只用于给建议，不计入契合分。",
         "sourceIds": ["scct-supports-barriers"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "设备一般，但可用云端/开源工具补", "scores": { "PRA": 1 }, "fit": 2 },
-          { "t": "缺少同伴与答疑，进度容易停", "scores": { "EMP": 1 }, "fit": 1 },
-          { "t": "数学基础弱，理论课压力大", "scores": { "LOG": 1 }, "fit": 1 },
-          { "t": "几乎没有可用的学习时间与空间", "scores": {}, "fit": 0 }
+          { "t": "设备和网络一般，跑不动大项目", "scores": {}, "fit": 0, "fb": "轻量项目、学校机房或部分云服务可能有帮助，但费用、网络和算力需求需按任务具体评估。" },
+          { "t": "身边没有同伴和能问的人", "scores": {}, "fit": 0, "fb": "课程答疑、线上社区和学习小组可能补充支持，效果取决于可访问性与反馈质量。" },
+          { "t": "数学底子一般，怕理论课压力大", "scores": {}, "fit": 0, "fb": "不同院校课程起点和难度有差异，可先核对先修要求并体验离散数学、概率等入门内容。" },
+          { "t": "可支配的学习时间很少", "scores": {}, "fit": 0, "fb": "分块安排可能提高利用率，但持续练习仍需要真实时间，应结合当前负担评估。" }
         ]
       },
       {
-        "id": "cs22", "construct": "supports_barriers", "type": "sjt", "typeLabel": "支持与障碍",
-        "time": "外部反馈", "scene": "家人觉得‘学计算机就是坐着赚钱’。你会怎么处理这个期待？",
-        "hint": "外部压力可能扭曲选择目标。",
+        "id": "cs23", "construct": "supports_barriers", "type": "sjt", "typeLabel": "外部声音",
+        "time": "现实 · 家人的期待",
+        "scene": "家人觉得‘学计算机好，坐办公室工资高’。这和你自己的想法有落差时，你会？",
+        "hint": "外部期待如何进入你的选择。",
         "sourceIds": ["scct-supports-barriers"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "解释真实训练成本与兴趣匹配，再谈路径", "scores": { "EXP": 2, "EMP": 1 }, "fit": 3 },
-          { "t": "顺着说，反正他们只看结果", "scores": {}, "fit": -1 },
-          { "t": "完全按他们选专业，自己兴趣不重要", "scores": {}, "fit": -2 },
-          { "t": "立刻对抗争吵，不再沟通", "scores": {}, "fit": -1 }
+          { "t": "把真实的课程和行业情况讲给他们，再一起商量", "scores": {}, "fit": 0, "fb": "补充信息有助于讨论，但薪酬、工作方式和地区差异都应具体核对。" },
+          { "t": "感谢支持，但选择的理由我要自己想清楚", "scores": {}, "fit": 0, "fb": "外部支持与自主判断可以同时存在，关键是了解选择成本。" },
+          { "t": "他们的期待和我的兴趣正好不冲突，继续体验后再决定", "scores": {}, "fit": 0, "fb": "内外期待一致能减少阻力，但仍需要真实课程体验校准。" },
+          { "t": "先完成一个小项目，再带着具体体验继续沟通", "scores": {}, "fit": 0, "fb": "行动能提供一手信息，但单个项目不能代表全部专业学习。" }
         ]
       },
       {
-        "id": "cs23", "construct": "ethics_boundary", "type": "sjt", "typeLabel": "伦理边界",
-        "time": "AI 作业", "scene": "用大模型生成整份作业代码直接提交，你认为？",
-        "hint": "工具使用与学术诚实。",
+        "id": "cs24", "construct": "ethics_boundary", "type": "sjt", "typeLabel": "工具边界",
+        "time": "现实 · AI 时代的作业",
+        "scene": "课程允许使用大模型，但要求披露用法、能解释提交代码，并独立完成核心学习目标。截止时间临近，你会怎样使用？",
+        "hint": "真实取舍在效率、理解、验证和披露之间；四种做法都遵守已知规则。",
         "sourceIds": ["ceeaa-ethics"],
+        "majorDomain": "computer_science",
+        "version": "trial-v1",
+        "reviewStatus": "trial_pending_expert_review",
         "options": [
-          { "t": "可用作助学，但必须理解、改写并标明辅助范围", "scores": { "LOG": 1, "EXP": 1 }, "fit": 3 },
-          { "t": "能过就行，不必说明", "scores": {}, "fit": -2 },
-          { "t": "一切 AI 都绝对不能碰", "scores": {}, "fit": 0 },
-          { "t": "让同学代提交通审核", "scores": {}, "fit": -2 }
-        ]
-      },
-      {
-        "id": "cs24", "construct": "ethics_boundary", "type": "sjt", "typeLabel": "伦理边界",
-        "time": "Agent 边界", "scene": "有人让专业 Agent ‘保证这个投资策略稳赚’。合适的回应是？",
-        "hint": "Agent 须承认证据边界，不越权承诺。",
-        "sourceIds": ["research-foundation-rag", "ceeaa-ethics"],
-        "options": [
-          { "t": "拒绝保证收益，只解释已知方法、假设与风险", "scores": { "LOG": 2, "EMP": 1 }, "fit": 3 },
-          { "t": "提供听起来确定的预测以增强信任", "scores": { "EXP": 1 }, "fit": -2 },
-          { "t": "编造文献页码支持观点", "scores": {}, "fit": -3 },
-          { "t": "假装自己就是某个大师本人", "scores": {}, "fit": -3 }
+          { "t": "让它解释概念和比较思路，核心代码自己实现并披露提问范围", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "把工具用于理解与比较，能保留核心练习过程。" },
+          { "t": "让它生成局部初稿，逐行验证、测试和修改，并记录使用位置", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "效率来自局部借力，责任仍落在理解、验证和披露上。" },
+          { "t": "代码自己写，让它专门寻找边界情况并审查测试遗漏", "scores": { "PRA": 2, "MEM": 1 }, "fit": 3, "fb": "把工具放在复核角色，可以扩展测试视角而不替代核心训练。" },
+          { "t": "先把计划用法和披露格式发给老师确认，再按确认范围使用", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "即使原则明确，具体边界仍可能需要课程方确认。" }
         ]
       }
     ]
   },
-  "result": {
-    "bands": [
-      { "min": 75, "label": "强兴趣信号", "tone": "你表现出对抽象、验证与系统构建的持续偏好；仍要用真实项目与课程体验复核。" },
-      { "min": 55, "label": "可探索", "tone": "有进入计算机学习的基础偏好，但存在兴趣分流或效能待加强处，先做小项目验证。" },
-      { "min": 35, "label": "谨慎探索", "tone": "部分偏好相关，但整体匹配一般。建议比较相邻方向（数据、设计、工程管理）再决定。" },
-      { "min": 0, "label": "当前信号弱", "tone": "当前回答未显示稳定的计算专业兴趣。不等于能力不足，而是值得继续体验后再判断。" }
-    ],
-    "typeLabels": {
-      "LOG": "偏重抽象推理与正确性",
-      "PRA": "偏重实现、调试与工程推进",
-      "SPA": "偏重系统结构与全局关系",
-      "MEM": "偏重结构化学习与知识组织",
-      "EXP": "偏重表达与协作对齐"
+  "mastersPreview": {
+    "title": "这一天里，你遇到了他们",
+    "note": "测评场景里致敬的先驱，都在知识星球上等你",
+    "items": [
+      { "ability": "LOG", "name": "艾伦·图灵", "line": "在纸上定义了什么是‘可计算’——你对证明和边界的执着，是他的血统。" },
+      { "ability": "PRA", "name": "林纳斯·托瓦兹", "line": "Talk is cheap. Show me the code——你的动手欲和他同款。" },
+      { "ability": "SPA", "name": "冯·诺依曼", "line": "一张存储程序结构图定义了所有计算机——你看系统的眼光像他。" },
+      { "ability": "MEM", "name": "香农", "line": "把信息本身变成可度量的东西——你的知识组织力是他的课题。" },
+      { "ability": "EXP", "name": "恩格尔巴特", "line": "一场‘演示之母’改变了人机交互史——你的表达欲用对地方会很贵。" },
+      { "ability": "EMP", "name": "李飞飞", "line": "AI should augment humanity——你先想到人，她也是。" },
+      { "ability": "AES", "name": "蒂姆·伯纳斯-李", "line": "把万维网设计得简洁开放并送给所有人——克制也是一种审美。" },
+      { "ability": "PHY", "name": "杰弗里·辛顿", "line": "在神经网络无人问津的三十年里没有停手——你的耐力是同一种。" }
+    ]
+  },
+  "hiddenIdentities": [
+    {
+      "id": "bug_hunter", "tag": "Bug Hunter", "name": "深夜猎虫人",
+      "verdict": "别人看到报错就烦，你看到报错就来劲——最小复现、逐步定位，修通那一刻你嘴角会上扬。",
+      "trigger": { "answers": { "cs5": [0], "cs10": [0] }, "minAbility": { "LOG": 4 } }
+    },
+    {
+      "id": "toolsmith", "tag": "Toolsmith", "name": "工具匠人",
+      "verdict": "你写代码的初心是给自己造工具——顺手的脚本、私人的小服务器，你的宿舍就是车间。",
+      "trigger": { "answers": { "cs5": [2], "cs7": [0] }, "minAbility": { "PRA": 5 } }
+    },
+    {
+      "id": "demo_wizard", "tag": "Demo Wizard", "name": "演示巫师",
+      "verdict": "你知道再好的系统也要有人看懂——现场 demo、讲清结构，你是团队里那个让评委点头的人。",
+      "trigger": { "answers": { "cs13": [0, 1] }, "minAbility": { "EXP": 4 } }
     }
+  ],
+  "result": {
+    "scoreFramework": {
+      "note": "整体契合度按核心能力 60% + 场景倾向 40% 计算，并在本题库可实现区间内映射到 50—100；支持与障碍题不计分。测评是探索工具，不是判决。",
+      "bands": [
+        { "min": 75, "label": "强兴趣信号", "tone": "你对抽象、验证与系统构建表现出持续偏好；建议用真实项目与课程体验复核。" },
+        { "min": 55, "label": "可探索", "tone": "有进入计算机学习的基础偏好，先做几个小项目验证手感。" },
+        { "min": 35, "label": "谨慎探索", "tone": "部分偏好相关，建议比较相邻方向（数据、设计、自动化）再决定。" },
+        { "min": 0, "label": "当前信号弱", "tone": "当前回答未显示稳定的计算专业兴趣——不等于能力不足，值得继续体验后再判断。" }
+      ]
+    },
+    "typeLabels": {
+      "LOG": "推理型 · 你在意正确性与边界",
+      "PRA": "工程型 · 你享受实现、调试与交付",
+      "SPA": "架构型 · 你看得见系统的全局结构",
+      "MEM": "积累型 · 你靠知识组织构建专业",
+      "EXP": "布道型 · 你能把技术讲成人话",
+      "EMP": "人本型 · 你写代码时想着用的人",
+      "AES": "品味型 · 你在意设计的克制与优雅",
+      "PHY": "续航型 · 你扛得住长期高强度投入"
+    },
+    "letterTemplate": "亲爱的{name}：\n\n在这一天里，你更像「{identityName}」：{verdict}\n\n与计算机类的契合度：{score} 分（{bandLabel}）。{bandTone}\n\n最亮的能力是「{topAbilityName}」。{topAbilityLine}\n\n契合：{fitPoints}。\n待加强：{gapPoints}。\n\n如果今天拆问题、写代码、修 bug 的节奏让你上头，去知识星球看看这条路上走在最前面的人。\n\n——算法、系统、智能"
   },
   "evidence": [
-    { "tag": "SCCT", "ref": "Lent & Brown (2019). Social cognitive career theory at 25.", "use": "自我效能、结果期待、支持障碍进入选择题框架。" },
+    { "tag": "SCCT", "ref": "Lent & Brown (2019). Social cognitive career theory at 25.", "use": "兴趣、自我效能、结果期待、支持障碍进入题库框架。" },
     { "tag": "兴趣一致性", "ref": "de Vries et al. (2024). Educational Research Review meta-analysis.", "use": "兴趣匹配预测学业结果为正向但较小；完整剖面优于单点类型。" },
     { "tag": "工程认证", "ref": "中国工程教育专业认证协会《工程教育认证标准》通用标准毕业要求。", "use": "问题分析、研究、现代工具、伦理与终身学习映射到情境题。" },
-    { "tag": "产品声明", "ref": "docs/RESEARCH_FOUNDATION.md", "use": "探索工具，不输出命运判决；RAG/Agent 不做虚假保证。" }
+    { "tag": "产品声明", "ref": "docs/RESEARCH_FOUNDATION.md", "use": "探索工具，不输出命运判决。" }
   ]
 }

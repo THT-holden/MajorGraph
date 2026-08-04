@@ -1,0 +1,325 @@
+{
+  "root": "design",
+  "id": "design",
+  "name": "设计学类",
+  "code": "1305",
+  "district": "形式、体验、媒介",
+  "color": "#ffb86c",
+  "intro": "设计学研究人、任务、媒介、形式与使用体验，既关心表达，也通过研究、原型和验证解决问题；设计不只是把东西做得好看。",
+  "subMajors": [
+    { "code": "130502", "name": "视觉传达设计", "note": "研究信息、品牌与视觉系统的有效表达。" },
+    { "code": "130503", "name": "环境设计", "note": "关注空间环境、人的活动与体验。" },
+    { "code": "130504", "name": "产品设计", "note": "连接产品功能、形态、制造与使用。" },
+    { "code": "130508", "name": "数字媒体艺术", "note": "探索数字媒介中的叙事、交互与体验。" }
+  ],
+  "coreAbilities": ["EMP", "AES", "SPA", "PRA", "EXP"],
+  "weights": { "EMP": 3, "AES": 3, "SPA": 2, "PRA": 2, "EXP": 2, "LOG": 1, "MEM": 1, "PHY": 1 },
+  "abilityWeights": { "EMP": 3, "AES": 3, "SPA": 2, "PRA": 2, "EXP": 2, "LOG": 1, "MEM": 1, "PHY": 1 },
+  "assessment": {
+    "intro": "8 道通用题 + 24 道专项题，约 10 分钟。跟一名设计学生过一天：观察、定义、原型、表达、测试与迭代。没有标准人格，凭第一直觉选。",
+    "dayTitle": "设计学生的一天",
+    "sectionTitle": "设计学生的一天",
+    "questions": [
+      {
+        "id": "d1", "construct": "interest_activity", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "观察兴趣", "time": "07:30 · 校园入口 · 赶早课", "scene": "你发现新生总在教学楼入口停下找路。什么最让你想继续观察？", "hint": "用户研究从具体行为和情境开始，不急着评价。",
+        "options": [
+          { "t": "记录他们在哪个岔口犹豫、回头或问人", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "你先看行为证据，观察已经开始形成问题线索。" },
+          { "t": "留意指示牌的字号、颜色和信息层级", "scores": { "AES": 2, "SPA": 1 }, "fit": 3, "fb": "你看见了视觉背后的信息组织，不只是配色。" },
+          { "t": "自己走一遍，从入口到教室计时", "scores": { "PRA": 2, "EMP": 1 }, "fit": 2, "fb": "亲自体验能暴露地图上看不到的摩擦。" },
+          { "t": "问新生原本期待怎样找到目的地", "scores": { "EXP": 1, "EMP": 2 }, "fit": 3, "fb": "你愿意听使用者讲述，但也可与行为观察互相验证。" }
+        ]
+      },
+      {
+        "id": "d2", "construct": "interest_activity", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "产品探索", "time": "08:10 · 工作室 · 台灯改造", "scene": "小组要为宿舍书桌改进一盏台灯，你最想认领哪项前期工作？", "hint": "产品设计会同时面对使用动作、材料结构、制造与试做。",
+        "options": [
+          { "t": "观察同学怎样调光、转灯头和整理桌面", "scores": { "EMP": 3 }, "fit": 3, "fb": "真实动作能暴露按钮位置和照明范围的问题。" },
+          { "t": "拆看灯臂、转轴和底座怎样连接与受力", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "理解结构关系，方案才有机会稳定地做出来。" },
+          { "t": "比较金属、塑料和再生材料的触感、成本与维护", "scores": { "AES": 2, "MEM": 1 }, "fit": 3, "fb": "材料选择连接感受、制造成本和长期使用。" },
+          { "t": "先用纸板和现成零件搭一个可转动的粗模型", "scores": { "PRA": 3 }, "fit": 3, "fb": "低成本模型能尽早验证尺寸和动作。" }
+        ]
+      },
+      {
+        "id": "d3", "construct": "interest_activity", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "定义问题", "time": "09:00 · 讨论区 · 线索铺满桌", "scene": "访谈里有人说‘标牌不好看’，你最想追问什么？", "hint": "设计不只是好看；描述背后可能是可见性、理解或行动问题。",
+        "options": [
+          { "t": "具体哪一步让你找不到路？当时看到了什么？", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "你把模糊评价还原成了可研究的使用情境。" },
+          { "t": "是看不见、看不懂，还是看见后仍不知怎么走？", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3, "fb": "清楚区分问题类型，方案才不会答非所问。" },
+          { "t": "你喜欢什么风格，我可以照那个方向做", "scores": { "AES": 2, "EMP": 1 }, "fit": 1, "fb": "审美偏好有价值，但还需继续追到任务与障碍。" },
+          { "t": "先收集更多人的说法，再判断是不是共性", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "你在防止被单个声音带偏，这是研究意识。" }
+        ]
+      },
+      {
+        "id": "d4", "construct": "interest_activity", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "空间原型", "time": "10:00 · 材料室 · 阅读角改造", "scene": "一小时后要展示走廊阅读角的空间构想，你最容易进入心流的是？", "hint": "环境设计要把尺度、行走、光线、声音和维护放进同一空间。",
+        "options": [
+          { "t": "用纸板按比例搭出座位、书架和通道", "scores": { "PRA": 3, "SPA": 1 }, "fit": 3, "fb": "比例模型让拥挤、遮挡和通行问题更早出现。" },
+          { "t": "画几种平面布局，比较停留与穿行是否冲突", "scores": { "SPA": 3, "LOG": 1 }, "fit": 3, "fb": "空间关系的比较能帮助你组织不同活动。" },
+          { "t": "研究自然光、灯光和吸音材料怎样影响阅读感受", "scores": { "AES": 2, "EMP": 1 }, "fit": 3, "fb": "环境体验来自多种感官条件，不只是摆放家具。" },
+          { "t": "设计可移动模块，模拟清洁、维修和活动切换", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "把维护和变化纳入方案，空间会更能长期使用。" }
+        ]
+      },
+      {
+        "id": "d5", "construct": "interest_activity", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "动态媒介", "time": "11:10 · 电脑前 · 校园短片", "scene": "社团要做一段三十秒的招新动态短片，核心信息确定后，你最想打磨哪一部分？", "hint": "动态媒体通过时间、画面、文字、声音和互动组织表达。",
+        "options": [
+          { "t": "分镜和镜头顺序，让故事在三十秒内成立", "scores": { "SPA": 2, "EXP": 2 }, "fit": 3, "fb": "分镜把时间中的叙事变成可讨论结构。" },
+          { "t": "动态字体、色彩和画面节奏，让重点按时出现", "scores": { "AES": 3, "SPA": 1 }, "fit": 3, "fb": "形式变化在引导注意力，而不只是制造热闹。" },
+          { "t": "声音、停顿和转场，使听觉与画面相互支持", "scores": { "AES": 2, "MEM": 1 }, "fit": 3, "fb": "声音也是动态媒介的重要设计材料。" },
+          { "t": "做两个结尾版本，测试观众是否理解报名行动", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "用反馈检验传播效果，能让表达回到真实目标。" }
+        ]
+      },
+      {
+        "id": "d6", "construct": "interest_activity", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "产品迭代", "time": "12:10 · 午休前 · 水壶试用", "scene": "同学试用你们做的运动水壶模型后，单手开盖总是失败。哪件事最能激起你的兴趣？", "hint": "产品迭代需要把动作、结构、材料和制造误差联系起来。",
+        "options": [
+          { "t": "慢放操作录像，找出手指在哪一步失去支点", "scores": { "LOG": 2, "EMP": 1 }, "fit": 3, "fb": "动作证据能帮助你定位失败发生的位置。" },
+          { "t": "比较不同手掌大小和握力的人怎样尝试开盖", "scores": { "EMP": 3 }, "fit": 3, "fb": "使用者差异会改变尺寸和阻力的合理范围。" },
+          { "t": "调整一个卡扣尺寸，快速做新件再测试", "scores": { "PRA": 3 }, "fit": 3, "fb": "控制单一变量能看清结构变化是否有效。" },
+          { "t": "检查材料弹性和加工误差是否让模型偏离图纸", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "实体产品的表现也受材料与制造过程影响。" }
+        ]
+      },
+      {
+        "id": "d7", "construct": "self_efficacy", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "陌生访谈", "time": "13:00 · 食堂门口 · 临时招募", "scene": "需要邀请陌生同学做五分钟测试，你的开局更接近？", "hint": "自我效能是能否组织行动，不要求天生外向。",
+        "options": [
+          { "t": "说明目的、时长和退出自由，再礼貌邀请", "scores": { "EXP": 2, "EMP": 2 }, "fit": 3, "fb": "清楚又尊重的邀请更容易建立信任。" },
+          { "t": "有点紧张，但按准备好的开场词去问", "scores": { "PHY": 1, "EXP": 1 }, "fit": 2, "fb": "紧张仍能行动，效能感会在一次次完成中增长。" },
+          { "t": "和同伴轮流主持、记录，先做一两轮", "scores": { "EMP": 2, "PRA": 1 }, "fit": 2, "fb": "合理分工是研究能力，不是依赖。" },
+          { "t": "先观察人流，选择不匆忙的同学邀请", "scores": { "LOG": 1, "EMP": 1 }, "fit": 3, "fb": "你会根据场景调整招募策略。" }
+        ]
+      },
+      {
+        "id": "d8", "construct": "self_efficacy", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "信息组织", "time": "13:40 · 工作室 · 材料混乱", "scene": "桌上有访谈摘录、照片和测试记录，你有信心怎样推进？", "hint": "设计过程常要从杂乱材料中寻找模式。",
+        "options": [
+          { "t": "先按行为、困难、期待分类，再找重复模式", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "你能为材料建立秩序，同时保留证据来源。" },
+          { "t": "画关系图，把人、地点、任务和触点连起来", "scores": { "SPA": 3 }, "fit": 3, "fb": "空间化整理帮助你看见系统关系。" },
+          { "t": "选三条最关键发现，为每条附原始记录", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3, "fb": "结论与证据成对出现，汇报会更可信。" },
+          { "t": "先做一个粗糙版本，整理中再调整分类", "scores": { "PRA": 2, "PHY": 1 }, "fit": 2, "fb": "允许框架在行动中生长，是务实的推进方式。" }
+        ]
+      },
+      {
+        "id": "d9", "construct": "self_efficacy", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "材料上手", "time": "14:20 · 模型工坊 · 陌生板材", "scene": "下午要用一种没加工过的薄木板制作产品外壳，你会怎么开始？", "hint": "材料和工艺会变化，自我效能体现在能否安全组织学习与试做。",
+        "options": [
+          { "t": "先查安全要求，用边角料测试切割、弯曲和连接", "scores": { "PRA": 3, "LOG": 1 }, "fit": 3, "fb": "小样试验能同时建立手感并控制安全风险。" },
+          { "t": "查看材料说明和成熟案例，整理厚度与受力限制", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "可靠资料能帮助你预判材料边界。" },
+          { "t": "先做最简单的接缝样片，成功后再扩大到外壳", "scores": { "PRA": 2, "PHY": 1 }, "fit": 3, "fb": "从最小结构逐步扩展，能快速建立掌控感。" },
+          { "t": "请工坊老师示范关键操作，再独立复做并记录参数", "scores": { "EMP": 1, "MEM": 1 }, "fit": 2, "fb": "借助专业示范学习高风险操作，是合理的行动组织。" }
+        ]
+      },
+      {
+        "id": "d10", "construct": "self_efficacy", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "批评应对", "time": "15:00 · 中期评图 · 意见尖锐", "scene": "老师说‘这个界面漂亮，但用户可能不知道下一步做什么’。你会？", "hint": "专业反馈指向作品，不等于对人的否定。",
+        "options": [
+          { "t": "请老师指出最可能卡住的具体场景", "scores": { "EMP": 1, "LOG": 2 }, "fit": 3, "fb": "你把抽象批评转成了可验证的问题。" },
+          { "t": "回到任务流程，检查主操作是否足够突出", "scores": { "SPA": 2, "AES": 1 }, "fit": 3, "fb": "你愿意让视觉层级重新服从使用目标。" },
+          { "t": "保留视觉方向，做两个交互版本去测试", "scores": { "PRA": 2, "AES": 1 }, "fit": 3, "fb": "不急着争辩，用比较测试寻找更好的平衡。" },
+          { "t": "先记下反馈，等情绪平稳后再逐条处理", "scores": { "PHY": 2 }, "fit": 2, "fb": "给自己一点缓冲并不妨碍专业迭代。" }
+        ]
+      },
+      {
+        "id": "d11", "construct": "self_efficacy", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "协作表达", "time": "15:40 · 小组同步 · 方案分歧", "scene": "队友对导航风格意见不同，你有信心怎样推进？", "hint": "设计协作需要解释选择，也需要容纳不同证据。",
+        "options": [
+          { "t": "先重述共同目标，再比较各方案怎样支持目标", "scores": { "EXP": 2, "EMP": 1 }, "fit": 3, "fb": "把分歧拉回共同问题，讨论更容易前进。" },
+          { "t": "把争议做成两版，让使用测试提供信息", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "可测试的分歧比审美争执更有产出。" },
+          { "t": "整理设计依据，说明每个选择对应哪条发现", "scores": { "MEM": 1, "EXP": 2 }, "fit": 3, "fb": "你的表达有证据链，意见不再只是偏好。" },
+          { "t": "请每个人先讲担心什么，再找可兼容的部分", "scores": { "EMP": 3 }, "fit": 3, "fb": "倾听担忧能发现隐藏约束，也能把协作关系转化为设计信息。" }
+        ]
+      },
+      {
+        "id": "d12", "construct": "self_efficacy", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "迭代续航", "time": "16:20 · 第二轮原型 · 时间不足", "scene": "距展示只剩两小时，测试暴露了三个问题。你会如何组织行动？", "hint": "自我效能也体现在优先级与可交付节奏。",
+        "options": [
+          { "t": "按影响范围和出现频率排优先级", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你用明确标准安排有限时间。" },
+          { "t": "先修阻断核心任务的问题，其余记入迭代清单", "scores": { "PRA": 3 }, "fit": 3, "fb": "聚焦核心任务，是成熟的交付判断。" },
+          { "t": "分工并行：流程、视觉、记录各由一人负责", "scores": { "SPA": 1, "EMP": 1, "PRA": 1 }, "fit": 2, "fb": "你能把复杂工作拆成协作接口。" },
+          { "t": "保留问题并在展示中说明，避免仓促改坏", "scores": { "EXP": 1, "PHY": 1 }, "fit": 2, "fb": "承认局限也是可靠交付的一部分。" }
+        ]
+      },
+      {
+        "id": "d13", "construct": "outcome_expectation", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-outcome-expectations"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "成长期待", "time": "17:00 · 展示前 · 想到四年后", "scene": "如果学习设计四年，你最期待获得什么？", "hint": "设计学习可进入产品、空间、视觉和动态媒介，结果期待不代表唯一出口。",
+        "options": [
+          { "t": "能把人的动作、材料和制造条件变成可用产品", "scores": { "EMP": 1, "PRA": 2 }, "fit": 3, "fb": "你期待把实体产品从观察推进到可靠实现。" },
+          { "t": "能组织尺度、光线和活动，塑造可持续使用的空间", "scores": { "SPA": 2, "EMP": 1 }, "fit": 3, "fb": "你希望用空间关系回应真实活动。" },
+          { "t": "建立清楚而有辨识度的视觉表达系统", "scores": { "AES": 3 }, "fit": 3, "fb": "你愿意长期训练形式、层级与跨媒介一致性。" },
+          { "t": "能用影像、声音和交互讲述动态体验", "scores": { "EXP": 2, "AES": 1 }, "fit": 3, "fb": "你期待在时间性媒介中组织叙事和反馈。" }
+        ]
+      },
+      {
+        "id": "d14", "construct": "outcome_expectation", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-outcome-expectations"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "影响期待", "time": "17:20 · 校园测试 · 看见改变", "scene": "哪一种设计结果最让你觉得投入值得？", "hint": "设计价值既可来自表达，也可来自更顺畅、更公平的体验。",
+        "options": [
+          { "t": "第一次来的人不再需要开口问路", "scores": { "EMP": 2, "PRA": 1 }, "fit": 3, "fb": "无声的顺利使用，是设计影响的一种证据。" },
+          { "t": "重要信息变得清楚，大家少走很多弯路", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "你期待用信息秩序减少行动成本。" },
+          { "t": "校园形成统一、耐看又易维护的视觉系统", "scores": { "AES": 2, "MEM": 1 }, "fit": 2, "fb": "你在意长期一致性，而不只是一次海报。" },
+          { "t": "原先被忽略的人也能顺利获得服务", "scores": { "EMP": 3 }, "fit": 3, "fb": "你的结果期待包含了更广泛的使用者。" }
+        ]
+      },
+      {
+        "id": "d15", "construct": "outcome_expectation", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-outcome-expectations"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "职业现实", "time": "17:40 · 学长交流 · 工作日常", "scene": "学长说设计工作常要反复修改、解释取舍。你怎么看？", "hint": "真实训练成本包含迭代、协作与约束。",
+        "options": [
+          { "t": "只要修改基于新证据，反复会让方案更可靠", "scores": { "LOG": 1, "PHY": 2 }, "fit": 3, "fb": "你能把迭代视为学习，而非否定。" },
+          { "t": "我愿意解释，但希望团队先约定决策标准", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3, "fb": "透明标准能减少无休止的偏好争论。" },
+          { "t": "会有压力，我想练习管理版本和反馈", "scores": { "MEM": 1, "PRA": 1 }, "fit": 2, "fb": "你对成本有现实认识，也看见了可训练的方法。" },
+          { "t": "我更期待独立创作，但愿意体验后再判断", "scores": { "AES": 2 }, "fit": 1, "fb": "创作期待很真实，先体验协作型项目能帮助校准选择。" }
+        ]
+      },
+      {
+        "id": "d16", "construct": "outcome_expectation", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-outcome-expectations"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "方向想象", "time": "18:00 · 展览走廊 · 未来画面", "scene": "五年后，哪个工作画面更让你心动？", "hint": "不同细分方向共享研究、表达和验证，只是媒介不同。",
+        "options": [
+          { "t": "在现场观察产品怎样进入人的日常动作", "scores": { "EMP": 2, "PRA": 1 }, "fit": 3, "fb": "你期待让产品与真实生活磨合。" },
+          { "t": "建立一套跨屏幕、印刷和空间的视觉系统", "scores": { "AES": 2, "SPA": 1 }, "fit": 3, "fb": "你想处理媒介变化中的一致性与辨识度。" },
+          { "t": "与工程师一起把复杂交互做得清楚可靠", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你期待设计进入实现与验证环节。" },
+          { "t": "为公共服务梳理流程，让更多人能顺利使用", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "你把设计影响投向了公共体验。" }
+        ]
+      },
+      {
+        "id": "d17", "construct": "judgment", "majorDomain": "design", "sourceIds": ["research-foundation-design", "design-usability"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "可用性判断", "time": "18:30 · 可用性测试 · 三人卡住", "scene": "三位测试者都没找到‘无障碍路线’入口，团队成员说‘他们没认真看’。你会？", "hint": "可用性问题先检查系统提供的线索，而不是责怪使用者。",
+        "options": [
+          { "t": "把共同卡点记为高优先级问题，检查入口可见性", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "重复出现的行为信号值得优先处理。" },
+          { "t": "追问他们以为入口会出现在哪里、叫什么", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "理解使用者的预期，有助于修正信息架构。" },
+          { "t": "增大按钮并改色，然后再测是否真的改善", "scores": { "AES": 1, "PRA": 2 }, "fit": 2, "fb": "改动后继续验证，避免把显眼等同于可理解。" },
+          { "t": "先检查任务说明是否误导，再判断界面问题", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你注意到测试方法本身也可能影响结果。" }
+        ]
+      },
+      {
+        "id": "d18", "construct": "judgment", "majorDomain": "design", "sourceIds": ["research-foundation-design", "design-information-hierarchy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "层级判断", "time": "19:00 · 展示修改 · 信息过多", "scene": "一块指示牌要放校名、活动宣传、地图、出口和安全提示，版面快塞满了。你先做什么？", "hint": "信息层级来自任务、时机与风险，不是简单删字。",
+        "options": [
+          { "t": "按到达者此刻最急需完成的任务排序", "scores": { "EMP": 1, "LOG": 2 }, "fit": 3, "fb": "你用使用时机决定优先级。" },
+          { "t": "把长期导向、临时活动与安全信息分层承载", "scores": { "SPA": 3 }, "fit": 3, "fb": "不同生命周期的信息不必挤在同一层。" },
+          { "t": "用字号、位置和留白建立清晰阅读顺序", "scores": { "AES": 3 }, "fit": 3, "fb": "形式在这里承担了组织注意力的任务。" },
+          { "t": "做两版放到真实距离下快速辨认测试", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "真实距离能检验电脑屏幕上的判断。" }
+        ]
+      },
+      {
+        "id": "d19", "construct": "judgment", "majorDomain": "design", "sourceIds": ["research-foundation-design", "design-iteration"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "迭代判断", "time": "19:30 · 数据复盘 · 反馈冲突", "scene": "多数测试者喜欢简洁版，但一位低视力同学说对比度不足。你如何判断？", "hint": "多数偏好不能自动覆盖关键可访问性需求。",
+        "options": [
+          { "t": "先按可访问性要求提高对比度，再验证整体体验", "scores": { "EMP": 2, "AES": 1 }, "fit": 3, "fb": "可访问性是设计约束，也能与审美共同优化。" },
+          { "t": "区分‘喜欢简洁’与‘能否看清’，两类证据不冲突", "scores": { "LOG": 3 }, "fit": 3, "fb": "你准确拆开了偏好与可用性指标。" },
+          { "t": "邀请更多不同视觉能力的人参与下一轮测试", "scores": { "EMP": 2, "MEM": 1 }, "fit": 3, "fb": "扩展样本能让设计覆盖更多真实差异。" },
+          { "t": "保留布局，只调整颜色与文字规格做对照测试", "scores": { "PRA": 2, "AES": 1 }, "fit": 2, "fb": "控制改动变量，有助于看清什么真正产生改善。" }
+        ]
+      },
+      {
+        "id": "d20", "construct": "judgment", "majorDomain": "design", "sourceIds": ["research-foundation-design", "design-problem-definition"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "需求冲突", "time": "20:00 · 最终会议 · 多方拉扯", "scene": "校方要统一形象，保卫处要醒目警示，学生希望少些干扰。你会怎样推进？", "hint": "设计判断常是在多目标与约束间寻找可验证的方案。",
+        "options": [
+          { "t": "列出各方目标、不可退让项和共同场景", "scores": { "SPA": 2, "EMP": 1 }, "fit": 3, "fb": "把立场拆成目标与约束，冲突就更可处理。" },
+          { "t": "按常态、紧急和活动时段设计不同信息状态", "scores": { "SPA": 2, "PRA": 1 }, "fit": 3, "fb": "时间维度让看似冲突的需求获得不同位置。" },
+          { "t": "用真实任务测试比较几种层级方案", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "共同看测试结果，比继续争偏好更有效。" },
+          { "t": "做一页决策说明，记录取舍、证据与未决问题", "scores": { "EXP": 2, "MEM": 1 }, "fit": 2, "fb": "透明记录能让协作和后续迭代更稳。" }
+        ]
+      },
+      {
+        "id": "d21", "construct": "supports_barriers", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-supports-barriers"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "现实盘点", "time": "20:30 · 回宿舍 · 条件自查", "scene": "如果继续探索设计，你目前最需要补上的支持是什么？", "hint": "支持与障碍用于给建议，不计入契合分。",
+        "options": [
+          { "t": "接触真实使用者和真实问题的机会", "scores": {}, "fit": 0, "fb": "可从校园小任务开始，真实对象比宏大题目更重要。" },
+          { "t": "基础工具、材料或可借用的设备", "scores": {}, "fit": 0, "fb": "纸笔和免费工具也能验证核心想法，设备可逐步补齐。" },
+          { "t": "能给具体反馈的老师、同伴或社群", "scores": {}, "fit": 0, "fb": "稳定反馈环境能帮助作品和判断一起成长。" },
+          { "t": "系统训练视觉、交互或研究方法的课程", "scores": {}, "fit": 0, "fb": "先选一条基础路径持续练习，比同时追很多工具更有效。" }
+        ]
+      },
+      {
+        "id": "d22", "construct": "supports_barriers", "majorDomain": "design", "sourceIds": ["research-foundation-design", "scct-supports-barriers"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "外部误解", "time": "21:00 · 家庭电话 · 专业选择", "scene": "家人说‘学设计就是画得漂亮，工作也不稳定’，与你的理解有落差。你会？", "hint": "外部声音会影响选择，先补信息再共同评估现实。",
+        "options": [
+          { "t": "用今天的研究、原型和测试过程解释设计工作", "scores": {}, "fit": 0, "fb": "具体过程比抽象争辩更容易消除误解。" },
+          { "t": "先问他们担心收入、能力还是就业，再逐项查证", "scores": {}, "fit": 0, "fb": "听清担心的对象，才能找到有效信息。" },
+          { "t": "一起查看培养方案、作品要求和不同职业路径", "scores": {}, "fit": 0, "fb": "把讨论落到课程和路径，选择会更可评估。" },
+          { "t": "先完成一个真实小项目，再带着体验继续讨论", "scores": {}, "fit": 0, "fb": "亲身体验能同时帮助你和家人校准想象。" }
+        ]
+      },
+      {
+        "id": "d23", "construct": "ethics_boundary", "majorDomain": "design", "sourceIds": ["research-foundation-design", "design-accessibility"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "无障碍边界", "time": "21:30 · 提交前 · 版面受限", "scene": "临时导向牌空间有限，但无障碍路线比普通路线多两个转弯，必须在清楚、完整和版面容量间取舍。你会？", "hint": "四种方案都保留可达性，区别在信息分层、媒介与验证方式。",
+        "options": [
+          { "t": "在每个决策点保留方向和距离，把完整路线分段呈现", "scores": { "EMP": 2, "SPA": 1 }, "fit": 3, "fb": "分段信息能降低单块版面压力，同时维持连续引导。" },
+          { "t": "保留核心文字与图形，再增加可选的语音或电子说明", "scores": { "AES": 1, "PRA": 2 }, "fit": 3, "fb": "多媒介可以补充容量，但不能替代现场必需信息。" },
+          { "t": "先核对真实路线和转弯点，再请相关使用者走一次完整路径", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "路线准确性和实际可用性需要一起验证。" },
+          { "t": "提交两种层级方案，说明各自占用空间与遗漏风险供团队决定", "scores": { "EXP": 2, "MEM": 1 }, "fit": 2, "fb": "透明呈现取舍有助于共同决策，但最低可达信息仍需守住。" }
+        ]
+      },
+      {
+        "id": "d24", "construct": "ethics_boundary", "majorDomain": "design", "sourceIds": ["research-foundation-design", "design-social-responsibility"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "社会责任", "time": "22:00 · 熄灯前 · 提醒方案", "scene": "活动报名率偏低，客户希望增加提醒；系统必须由学生主动同意、可随时退出，同时项目只有一周验证时间。你如何推进？", "hint": "真实取舍在触达效果、打扰程度、解释清楚和有限验证时间之间。",
+        "options": [
+          { "t": "在报名场景解释提醒价值，由学生主动开启并选择频率", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "把同意放在相关情境中，能兼顾理解和自主选择。" },
+          { "t": "先区分忘记报名、不了解活动等原因，再匹配不同提醒", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "先理解流失原因，能避免用更强打扰替代问题分析。" },
+          { "t": "设置安静时段、频率上限和清楚的暂停入口", "scores": { "SPA": 2, "PRA": 1 }, "fit": 3, "fb": "把控制权写进系统规则，能降低持续打扰风险。" },
+          { "t": "在明确同意的小样本中测试理解度、打扰感和退出成功率", "scores": { "PRA": 2, "EMP": 1 }, "fit": 3, "fb": "有限时间内先验证关键风险，且测试本身也遵守同意与退出要求。" }
+        ]
+      }
+    ]
+  },
+  "mastersPreview": {
+    "title": "这一天里，你遇到了他们",
+    "note": "以下均为设计知识星球 showcase 中的专家；说明为角色贡献概括，不作为直接引文。",
+    "items": [
+      { "ability": "EMP", "name": "唐纳德·诺曼", "line": "把认知与使用体验带入产品设计，提醒你从人的行动理解问题。" },
+      { "ability": "AES", "name": "迪特·拉姆斯", "line": "以克制、功能与长期性检验形式选择。" },
+      { "ability": "SPA", "name": "包豪斯 / 格罗皮乌斯", "line": "把艺术、技术、教育与生产放进同一套现代设计体系。" },
+      { "ability": "PRA", "name": "深泽直人", "line": "从日常动作与无意识使用中寻找产品落地的线索。" },
+      { "ability": "EXP", "name": "保罗·兰德", "line": "用视觉关系建立清楚、有辨识度的表达系统。" },
+      { "ability": "LOG", "name": "苏珊·凯尔", "line": "让有限像素承担明确识别与界面沟通任务。" },
+      { "ability": "MEM", "name": "原研哉", "line": "从信息、空白与感知经验中组织设计语言。" },
+      { "ability": "PHY", "name": "维克多·帕帕奈克", "line": "持续追问设计对社会与真实世界造成的后果。" }
+    ]
+  },
+  "hiddenIdentities": [
+    {
+      "id": "field_listener", "tag": "Field Listener", "name": "现场倾听者",
+      "verdict": "你不急着替人定义问题，而是先观察、追问并让不同经验进入方案。",
+      "trigger": { "answers": { "d2": [0], "d6": [1] }, "minAbility": { "EMP": 5 } }
+    },
+    {
+      "id": "prototype_weaver", "tag": "Prototype Weaver", "name": "原型编织者",
+      "verdict": "你擅长把模糊想法迅速变成可体验的版本，再用反馈一点点织密。",
+      "trigger": { "answers": { "d4": [0, 3], "d12": [1] }, "minAbility": { "PRA": 5 } }
+    },
+    {
+      "id": "system_storyteller", "tag": "System Storyteller", "name": "系统叙事者",
+      "verdict": "你能同时看见信息结构和表达顺序，让复杂方案变得可理解、可协作。",
+      "trigger": { "answers": { "d5": [2, 3], "d20": [0, 3] }, "minAbility": { "SPA": 4, "EXP": 3 } }
+    }
+  ],
+  "result": {
+    "scoreFramework": {
+      "note": "整体契合度按核心能力 60% + 场景倾向 40% 计算，并在本题库可实现区间内映射到 50—100；支持与障碍题不计分。结果仅供探索，不替代志愿决策与专业咨询。",
+      "bands": [
+        { "min": 75, "label": "强兴趣信号", "tone": "你对研究、表达、原型与迭代表现出持续偏好，建议用真实项目继续复核。" },
+        { "min": 55, "label": "可深入探索", "tone": "你具备多项设计学习偏好，可体验不同媒介和细分方向。" },
+        { "min": 35, "label": "谨慎探索", "tone": "部分活动与你契合，建议通过短项目比较研究、视觉与交互方向。" },
+        { "min": 0, "label": "当前信号较弱", "tone": "当前回答未显示稳定偏好，不代表能力不足；可在更多真实体验后再判断。" }
+      ]
+    },
+    "typeLabels": {
+      "EMP": "人本型 · 你从真实使用者与情境出发",
+      "AES": "表达型 · 你用形式组织注意力与意义",
+      "SPA": "系统型 · 你看得见信息、流程与媒介关系",
+      "PRA": "原型型 · 你喜欢做出来、测一轮、再改进",
+      "EXP": "叙事型 · 你能说明设计选择与证据",
+      "LOG": "判断型 · 你会区分问题、证据与约束",
+      "MEM": "积累型 · 你善于整理材料与建立设计语言",
+      "PHY": "续航型 · 你能承受反馈与反复迭代"
+    },
+    "letterTemplate": "亲爱的{name}：\n\n今日身份是「{identityName}」：{verdict}\n\n与设计学类的契合度：{score} 分（{bandLabel}）。{bandTone}\n\n最亮的能力是「{topAbilityName}」。{topAbilityLine}\n\n契合：{fitPoints}。\n待加强：{gapPoints}。\n\n如果今天从观察、定义到原型验证的节奏让你投入，去知识星球看看设计如何进入真实世界。\n\n——形式、体验、媒介"
+  },
+  "evidence": [
+    { "tag": "专业骨架", "ref": "docs/RESEARCH_FOUNDATION.md §3 设计学类", "use": "界定对象、核心活动、题库情境与‘设计不只是好看’的边界。" },
+    { "tag": "SCCT", "ref": "Lent & Brown (2019). Social cognitive career theory at 25.", "use": "兴趣、自我效能、结果期待与支持障碍构念进入题库。" },
+    { "tag": "兴趣一致性", "ref": "de Vries, Meeter & Huizinga (2024). Educational Research Review, 100619.", "use": "提醒兴趣匹配只是正向但较小的预测因素，结果用于探索而非判决。" },
+    { "tag": "研发状态", "ref": "docs/RESEARCH_FOUNDATION.md §4", "use": "24 题为试测版，待学科专家内容效度评审、认知访谈与项目分析。" },
+    { "tag": "专家名单", "ref": "content/major_atlas/showcase.json design", "use": "mastersPreview 仅使用 showcase 设计学类专家名，不把概括文字伪装为引文。" }
+  ]
+}

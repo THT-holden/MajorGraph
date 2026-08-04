@@ -1,0 +1,345 @@
+{
+  "id": "economics",
+  "name": "经济学类",
+  "code": "0201",
+  "district": "选择、市场、制度",
+  "color": "#f0c98c",
+  "intro": "经济学研究约束下的选择、市场与制度如何配置资源，也追问政策如何影响不同群体；它不等于炒股或研究赚钱。",
+  "subMajors": [
+    { "code": "020101", "name": "经济学", "note": "以理论、数据与政策分析理解经济运行。" },
+    { "code": "020102", "name": "经济统计学", "note": "用统计方法度量、识别和解释经济现象。" },
+    { "code": "020104T", "name": "资源与环境经济学", "note": "分析资源约束、外部性与可持续政策。" }
+  ],
+  "coreAbilities": ["LOG", "MEM", "EMP", "EXP", "PRA"],
+  "abilityWeights": { "LOG": 3, "MEM": 2, "EMP": 2, "EXP": 2, "PRA": 2, "SPA": 1, "AES": 0, "PHY": 1 },
+  "assessment": {
+    "intro": "8 道通用题 + 24 道专项题，约 10 分钟。跟一名经济学系学生过一天：观察选择、读数据、辨因果、谈政策。没有标准人格，也不替你决定专业，请凭第一直觉选。",
+    "dayTitle": "经济学人的一天",
+    "sectionTitle": "经济学人的一天",
+    "questions": [
+      {
+        "id": "econ1", "construct": "interest_activity", "majorDomain": "economics", "sourceIds": ["scct-interest", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "清晨观察", "time": "07:20 · 早餐店 · 排队点单",
+        "scene": "同样的早餐套餐，窗口 A 便宜两元却排队更短。你最想先弄清什么？", "hint": "观察你是否会自然追问价格之外的选择机制。",
+        "options": [
+          { "t": "两边的等待时间和口味是否不同", "scores": { "LOG": 2, "EMP": 1 }, "fit": 3, "fb": "你先寻找隐藏成本，已经在拆选择约束。" },
+          { "t": "顾客是不是掌握了不同的信息", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你注意到信息会改变选择，这是重要的机制直觉。" },
+          { "t": "分别数十分钟客流，看看现象是否稳定", "scores": { "PRA": 2, "LOG": 1 }, "fit": 2, "fb": "先观察再下结论，数据意识正在上线。" },
+          { "t": "问常客哪家更合胃口", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "你从人的体验找答案，能补足纯数字看不到的部分。" }
+        ]
+      },
+      {
+        "id": "econ2", "construct": "interest_activity", "majorDomain": "economics", "sourceIds": ["scct-interest", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "机制兴趣", "time": "08:10 · 通勤路上 · 共享单车",
+        "scene": "地铁口车堆成一片，校门口却总是没车。哪件事最让你想继续研究？", "hint": "经济学兴趣常表现为对稀缺、激励和配置的好奇。",
+        "options": [
+          { "t": "怎样定调度奖励，才能让车流向缺车处", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你在用激励修正资源错配。" },
+          { "t": "不同时间和地点的缺车规律", "scores": { "SPA": 2, "MEM": 1 }, "fit": 3, "fb": "你想先画出配置的时空结构。" },
+          { "t": "用户愿意为不用找车多付多少钱", "scores": { "LOG": 2, "EMP": 1 }, "fit": 2, "fb": "你在追问偏好如何转成真实选择。" },
+          { "t": "平台、调度员和用户各自承担什么成本", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "你同时看见多方成本，机制分析需要这种视角。" }
+        ]
+      },
+      {
+        "id": "econ3", "construct": "interest_activity", "majorDomain": "economics", "sourceIds": ["scct-interest", "riasec-full-profile"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "课堂偏好", "time": "09:00 · 微观课 · 四种环节",
+        "scene": "一节课只来得及保留一个环节，你最舍不得删掉哪个？", "hint": "选择最能让你持续投入的活动，而不是看起来最厉害的。",
+        "options": [
+          { "t": "从几个假设推到供需均衡", "scores": { "LOG": 3 }, "fit": 3, "fb": "你享受用简化模型抓住关键关系。" },
+          { "t": "用校园案例检验模型哪里好用、哪里失灵", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你希望理论接受现实的碰撞测试。" },
+          { "t": "比较不同制度下谁获益、谁承担成本", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "你不会让总量掩盖分配后果。" },
+          { "t": "把争议观点整理成一场有证据的辩论", "scores": { "EXP": 2, "MEM": 1 }, "fit": 2, "fb": "你喜欢让观点在证据中交锋。" }
+        ]
+      },
+      {
+        "id": "econ4", "construct": "interest_activity", "majorDomain": "economics", "sourceIds": ["scct-interest", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "数据好奇", "time": "10:20 · 数据室 · 县域收入表",
+        "scene": "你拿到多个地区十年的收入、就业和教育数据，最想先做什么？", "hint": "看你是否享受从数据提出问题，而非只追求算出答案。",
+        "options": [
+          { "t": "画趋势图，找转折点和异常地区", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3, "fb": "你先让数据显出形状，再决定追哪里。" },
+          { "t": "查清指标口径、缺失值和年份变化", "scores": { "MEM": 2, "PRA": 1 }, "fit": 3, "fb": "口径先行能避免漂亮但错误的结论。" },
+          { "t": "挑一个差异最大的地区读政策背景", "scores": { "MEM": 2, "EMP": 1 }, "fit": 2, "fb": "你愿意把数字放回制度与生活现场。" },
+          { "t": "提出几个可能原因，再想需要什么证据区分", "scores": { "LOG": 3 }, "fit": 3, "fb": "你把好奇变成了可检验的假设。" }
+        ]
+      },
+      {
+        "id": "econ5", "construct": "interest_activity", "majorDomain": "economics", "sourceIds": ["scct-interest", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "田野选择", "time": "11:40 · 校园调研 · 食堂新规",
+        "scene": "食堂试行按重量计价，你最愿意认领哪项观察？", "hint": "具体分工比专业标签更能显示活动偏好。",
+        "options": [
+          { "t": "记录浪费量是否真的下降", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你愿意用可观察结果检验政策效果。" },
+          { "t": "访谈学生和档口，听他们怎样调整", "scores": { "EMP": 3 }, "fit": 3, "fb": "你关注规则进入生活后的真实反应。" },
+          { "t": "比较改革前后的价格与销量", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你自然寻找可比较的前后证据。" },
+          { "t": "整理各方意见，做成简明汇报", "scores": { "EXP": 2, "PRA": 1 }, "fit": 2, "fb": "你擅长把分散信息变成可讨论的判断。" }
+        ]
+      },
+      {
+        "id": "econ6", "construct": "interest_activity", "majorDomain": "economics", "sourceIds": ["scct-interest", "riasec-full-profile"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "午间阅读", "time": "12:40 · 午休 · 自由阅读",
+        "scene": "四篇文章同时出现在桌上，你最可能把哪篇读完？", "hint": "放松时的注意力能反映稳定兴趣。",
+        "options": [
+          { "t": "为什么同一种政策在不同城市效果相反", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你对条件变化和政策机制保持警觉。" },
+          { "t": "一个菜市场怎样形成自己的信用规则", "scores": { "EMP": 2, "PRA": 1 }, "fit": 3, "fb": "你会在日常秩序里寻找制度线索。" },
+          { "t": "一百年物价与工资变化的图解", "scores": { "MEM": 2, "SPA": 1 }, "fit": 2, "fb": "你喜欢从长时间尺度理解当下。" },
+          { "t": "如何把复杂经济概念讲给家人听", "scores": { "EXP": 3 }, "fit": 2, "fb": "你享受把分析翻译成公共语言。" }
+        ]
+      },
+      {
+        "id": "econ7", "construct": "self_efficacy", "majorDomain": "economics", "sourceIds": ["scct-self-efficacy", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "抽象建模", "time": "13:30 · 习题课 · 陌生情境",
+        "scene": "题目描述校园二手市场，没有现成公式。你对把它整理成可分析模型有多大把握？", "hint": "按你目前能做到的程度选择，不把需要支架等同于能力不足。",
+        "options": [
+          { "t": "很有把握：能独立列出参与者、目标、约束和关键假设", "scores": { "LOG": 3 }, "fit": 3, "fb": "你对把现实情境抽象成模型已有稳定信心。" },
+          { "t": "较有把握：借助流程图或模板能完成基本表示", "scores": { "LOG": 2 }, "fit": 2, "fb": "你已有可执行路径，适量支架能帮助你完成建模。" },
+          { "t": "有些把握：与同伴核对变量后能继续独立完成", "scores": { "LOG": 1 }, "fit": 1, "fb": "协作校准能帮助你逐步建立独立建模的信心。" },
+          { "t": "暂时把握不大：需要示范一个相近案例后再尝试", "scores": {}, "fit": 0, "fb": "从示范案例开始练习，是建立领域自我效能的正常路径。" }
+        ]
+      },
+      {
+        "id": "econ8", "construct": "self_efficacy", "majorDomain": "economics", "sourceIds": ["scct-self-efficacy", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "数学推进", "time": "14:10 · 数学课 · 推导卡住",
+        "scene": "一个优化问题推到第三步卡住了。你对定位错误并继续推导有多大把握？", "hint": "选择当前真实把握，不要求一开始就能独立完成。",
+        "options": [
+          { "t": "很有把握：能逐步核对条件并独立找出问题", "scores": { "LOG": 3 }, "fit": 3, "fb": "你相信自己能用可检查步骤恢复推导。" },
+          { "t": "较有把握：代入简单数值后通常能找到突破口", "scores": { "LOG": 2 }, "fit": 2, "fb": "你能借具体例子为抽象推导搭桥。" },
+          { "t": "有些把握：标清卡点并获得提示后能继续", "scores": { "LOG": 1 }, "fit": 1, "fb": "你已能界定问题，下一步可积累独立排错经验。" },
+          { "t": "暂时把握不大：需要跟着完整示范重新走一遍", "scores": {}, "fit": 0, "fb": "从完整示范建立步骤感，不代表不适合数学训练。" }
+        ]
+      },
+      {
+        "id": "econ9", "construct": "self_efficacy", "majorDomain": "economics", "sourceIds": ["scct-self-efficacy", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "反常结果", "time": "14:50 · 计量练习 · 结果反了",
+        "scene": "分析结果与原先假设相反。你对系统检查并提出解释有多大把握？", "hint": "反常不等于失败，请按目前可独立完成的程度选择。",
+        "options": [
+          { "t": "很有把握：能独立检查流程并提出多个竞争解释", "scores": { "LOG": 3 }, "fit": 3, "fb": "你对处理意外结果已有完整行动框架。" },
+          { "t": "较有把握：按核查清单能排除主要流程问题", "scores": { "LOG": 2 }, "fit": 2, "fb": "结构化清单能支持你稳步处理反常结果。" },
+          { "t": "有些把握：查阅相关研究或请同伴复核后能解释", "scores": { "LOG": 1 }, "fit": 1, "fb": "借助文献和复核推进，也是有效的研究能力。" },
+          { "t": "暂时把握不大：需要导师示范如何区分错误与新发现", "scores": {}, "fit": 0, "fb": "辨别反常结果需要训练，可从复盘真实案例开始。" }
+        ]
+      },
+      {
+        "id": "econ10", "construct": "self_efficacy", "majorDomain": "economics", "sourceIds": ["scct-self-efficacy", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "因果辨析", "time": "15:20 · 小组讨论 · 两条曲线",
+        "scene": "同学发现图书馆使用时长与成绩正相关。你对评估“去图书馆会提高成绩”这一结论有多大把握？", "hint": "按你能把证据推进到哪一步选择，不要求给出唯一结论。",
+        "options": [
+          { "t": "很有把握：能区分相关与因果，并提出替代解释和补证方案", "scores": { "LOG": 3 }, "fit": 3, "fb": "你能同时控制结论边界并推进因果识别。" },
+          { "t": "较有把握：能指出共同原因，并检查样本与数据来源", "scores": { "LOG": 2 }, "fit": 2, "fb": "你已能识别主要推断风险。" },
+          { "t": "有些把握：知道相关不等于因果，但需要提示才能展开", "scores": { "LOG": 1 }, "fit": 1, "fb": "你守住了基本边界，可继续练习生成替代解释。" },
+          { "t": "暂时把握不大：容易把一起变化理解成因果关系", "scores": {}, "fit": 0, "fb": "可从共同原因和反向因果的生活案例开始练习。" }
+        ]
+      },
+      {
+        "id": "econ11", "construct": "self_efficacy", "majorDomain": "economics", "sourceIds": ["scct-self-efficacy", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "田野沟通", "time": "16:00 · 社区访问 · 连续被拒",
+        "scene": "你邀请商户做十分钟访谈，连续几家都说忙。你对调整沟通并继续完成合规调研有多大把握？", "hint": "按你目前能独立推进到的程度选择。",
+        "options": [
+          { "t": "很有把握：能调整邀请、尊重拒绝并记录样本影响", "scores": { "EMP": 3 }, "fit": 3, "fb": "你对现场沟通与证据责任都有稳定把握。" },
+          { "t": "较有把握：预约合适时段后能继续推进", "scores": { "EMP": 2 }, "fit": 2, "fb": "你能适应参与者时间并保持调研边界。" },
+          { "t": "有些把握：与组员复盘开场方式后可以再尝试", "scores": { "EMP": 1 }, "fit": 1, "fb": "借助复盘调整策略，有助于积累田野信心。" },
+          { "t": "暂时把握不大：连续被拒后需要他人示范再继续", "scores": {}, "fit": 0, "fb": "田野沟通可以通过观察示范和短时练习逐步建立。" }
+        ]
+      },
+      {
+        "id": "econ12", "construct": "self_efficacy", "majorDomain": "economics", "sourceIds": ["scct-self-efficacy", "scct-choice-actions"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "公开表达", "time": "16:50 · 组会 · 三分钟汇报",
+        "scene": "你要向没学过经济学的同学做三分钟政策评估汇报。你对讲清问题、证据和局限有多大把握？", "hint": "按当前可完成程度选择，表达能力可以通过预演提升。",
+        "options": [
+          { "t": "很有把握：能独立组织问题、机制、证据与局限", "scores": { "EXP": 3 }, "fit": 3, "fb": "你对面向非专业听众组织完整解释已有信心。" },
+          { "t": "较有把握：借助一张图和提纲能讲清核心比较", "scores": { "EXP": 2 }, "fit": 2, "fb": "视觉材料和提纲能稳定支持你的表达。" },
+          { "t": "有些把握：经过同伴预演和追问后能完成", "scores": { "EXP": 1 }, "fit": 1, "fb": "预演能帮助你发现并补上容易误解的环节。" },
+          { "t": "暂时把握不大：需要示范如何删减术语和次要细节", "scores": {}, "fit": 0, "fb": "可先模仿短汇报结构，再逐步形成自己的表达方式。" }
+        ]
+      },
+      {
+        "id": "econ13", "construct": "outcome_expectation", "majorDomain": "economics", "sourceIds": ["scct-outcome-expectations", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "能力期待", "time": "17:30 · 傍晚散步 · 想到四年后",
+        "scene": "如果持续投入经济学训练四年，你预计哪项收益最可能支撑自己继续学习？", "hint": "结果期待关注你认为投入会带来什么，而不是选择最光鲜的标签。",
+        "options": [
+          { "t": "面对热门结论时能先检查证据和机制", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你期待的是可迁移的判断力。" },
+          { "t": "能用数据评估一个真实公共问题", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你希望分析最终落到现实决策。" },
+          { "t": "能解释政策如何影响不同群体", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "你把机制、分配与表达连在一起。" },
+          { "t": "建立理解市场与制度的知识地图", "scores": { "MEM": 2, "SPA": 1 }, "fit": 2, "fb": "你期待用体系而不是零散观点理解世界。" }
+        ]
+      },
+      {
+        "id": "econ14", "construct": "outcome_expectation", "majorDomain": "economics", "sourceIds": ["scct-outcome-expectations", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "影响期待", "time": "18:10 · 公益讲座 · 政策复盘",
+        "scene": "如果持续参与经济学研究与项目，你预计最可能看到哪类可观察结果？", "hint": "选择你相信专业训练较可能带来的现实收益。",
+        "options": [
+          { "t": "决策者能用更可靠的比较减少判断盲区", "scores": { "LOG": 3 }, "fit": 3, "fb": "你预期证据会提高决策质量，但不会消除全部不确定性。" },
+          { "t": "资源配置对不同群体的影响变得更可见", "scores": { "EMP": 3 }, "fit": 3, "fb": "你预期分析能让分配后果进入讨论。" },
+          { "t": "部分研究结论能转成可试行、可评估的方案", "scores": { "PRA": 2, "EXP": 1 }, "fit": 3, "fb": "你对知识进入行动抱有具体而有限的期待。" },
+          { "t": "公共讨论能更清楚地呈现成本与不确定性", "scores": { "MEM": 1, "LOG": 1, "EXP": 1 }, "fit": 2, "fb": "你预期专业表达能改善讨论边界，而非自动解决争议。" }
+        ]
+      },
+      {
+        "id": "econ15", "construct": "outcome_expectation", "majorDomain": "economics", "sourceIds": ["scct-outcome-expectations", "scct-choice-goals"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "工作图景", "time": "18:50 · 晚饭 · 学长聊天",
+        "scene": "哪种未来工作画面最能支撑你继续投入经济学训练？", "hint": "关注任务本身，而不是职位光环。",
+        "options": [
+          { "t": "围绕一个长期问题反复建模、找证据", "scores": { "LOG": 2, "PHY": 1 }, "fit": 3, "fb": "你期待用耐心换取更可靠的解释。" },
+          { "t": "参与政策分析，比较方案的成本与后果", "scores": { "PRA": 2, "EMP": 1 }, "fit": 3, "fb": "你愿意在真实约束中做多目标权衡。" },
+          { "t": "把经济信息转成公众能使用的内容", "scores": { "EXP": 3 }, "fit": 2, "fb": "你期待让专业判断进入公共生活。" },
+          { "t": "在组织中用数据支持经营和资源决策", "scores": { "PRA": 2, "LOG": 1 }, "fit": 2, "fb": "你希望分析直接参与行动。" }
+        ]
+      },
+      {
+        "id": "econ16", "construct": "outcome_expectation", "majorDomain": "economics", "sourceIds": ["scct-outcome-expectations", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "训练成本", "time": "19:20 · 自习室 · 课程表",
+        "scene": "投入经济学训练后，你预计最需要承担哪种成本，而什么收益会让这份投入值得？", "hint": "现实结果期待应同时看见训练成本与可能收益。",
+        "options": [
+          { "t": "承担数学与编程的陡峭学习期，换取独立检验问题的能力", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你同时看见工具成本和可迁移的分析收益。" },
+          { "t": "承担反复清洗数据和改模型，换取更可靠的现实判断", "scores": { "PRA": 2, "PHY": 1 }, "fit": 3, "fb": "你对研究迭代的成本与回报有具体预期。" },
+          { "t": "承担长篇阅读与争议讨论，换取解释政策后果的能力", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "你预期在人与制度问题上获得回报，也需接触基础工具。" },
+          { "t": "目前无法判断成本是否值得，需要先体验入门课程", "scores": { "MEM": 1, "PRA": 1 }, "fit": 1, "fb": "暂缓承诺是诚实的结果期待，可用真实体验补充依据。" }
+        ]
+      },
+      {
+        "id": "econ17", "construct": "judgment", "majorDomain": "economics", "sourceIds": ["research-foundation-economics", "scct-choice-actions"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "稀缺配置", "time": "19:50 · 社团会议 · 经费不足",
+        "scene": "社团预算只够支持四个活动中的两个，大家都说自己的最重要。最合理的第一步是？", "hint": "真实判断需要把目标、约束与替代方案说清。",
+        "options": [
+          { "t": "先共同确定目标和评价标准，再比较方案", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "先统一尺子，能减少只比声音大小。" },
+          { "t": "列出每项成本、受益人数和不可替代性", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你把取舍转成了可讨论的信息。" },
+          { "t": "设计小额试点，效果好再追加", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "试点为不确定决策保留学习空间。" },
+          { "t": "让受影响的成员说明需求，再做权衡", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "参与能补充表格之外的重要信息。" }
+        ]
+      },
+      {
+        "id": "econ18", "construct": "judgment", "majorDomain": "economics", "sourceIds": ["research-foundation-economics", "scct-outcome-expectations"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "政策副作用", "time": "20:15 · 政策模拟 · 限价方案",
+        "scene": "为了让校内演出票更便宜，有人建议压低票价上限；会议只够先核查一类信息。你会优先查什么？", "hint": "四项都有价值，选择最能决定方案是否继续的首要证据。",
+        "options": [
+          { "t": "预测低价后的需求规模和现有分配规则能否承受", "scores": { "LOG": 3 }, "fit": 3, "fb": "这能先判断限价是否会把价格问题转成排队与配给问题。" },
+          { "t": "调查过去转卖和代抢情况，估计策略行为风险", "scores": { "LOG": 2, "PRA": 1 }, "fit": 2, "fb": "策略反应重要，但还需与需求和分配规则一起解释。" },
+          { "t": "访谈难以抢票的学生，了解可及性障碍", "scores": { "EMP": 2, "LOG": 1 }, "fit": 2, "fb": "群体经验能揭示公平后果，但单靠访谈难估总体规模。" },
+          { "t": "先比较抽签、定向补贴等替代方案的执行成本", "scores": { "SPA": 1, "PRA": 2 }, "fit": 2, "fb": "替代方案有助于拓展选择，但仍需先确认问题规模和机制。" }
+        ]
+      },
+      {
+        "id": "econ19", "construct": "judgment", "majorDomain": "economics", "sourceIds": ["research-foundation-economics", "scct-choice-actions"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "相关因果", "time": "20:40 · 新闻推送 · 热门结论",
+        "scene": "报道说使用某学习软件的学生平均成绩更高，因此学校应要求全员安装。你会先做哪种判断？", "hint": "判断结论是否超过证据能支持的范围。",
+        "options": [
+          { "t": "先问使用者是否本来就更主动学习", "scores": { "LOG": 3 }, "fit": 3, "fb": "你识别出选择进入样本可能造成偏差。" },
+          { "t": "查看样本、指标与比较方法是否公开", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "证据透明度决定结论能否复核。" },
+          { "t": "建议先小范围试行并比较前后变化", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你用试点为因果判断补证据。" },
+          { "t": "询问强制安装对隐私和不同学生的影响", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "你同时检查效果之外的分配与权利成本。" }
+        ]
+      },
+      {
+        "id": "econ20", "construct": "judgment", "majorDomain": "economics", "sourceIds": ["research-foundation-economics", "scct-outcome-expectations"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "效率公平", "time": "21:00 · 宿舍讨论 · 奖学金规则",
+        "scene": "奖学金方案 A 能让平均成绩提升更多，方案 B 能让经济困难学生获得更多机会。你认为怎样讨论更专业？", "hint": "效率与公平不是靠一个数字自动决定的，需要明确价值与证据。",
+        "options": [
+          { "t": "分别报告两种目标，不把它们混成单一排名", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "你让不同价值目标保持可见。" },
+          { "t": "估计各方案对不同学生群体的影响", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "平均效果之外，分配后果同样重要。" },
+          { "t": "邀请相关学生参与确定权重与底线", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "价值权衡需要正当的参与过程。" },
+          { "t": "探索保留基本保障后再奖励提升的组合", "scores": { "PRA": 2, "SPA": 1 }, "fit": 3, "fb": "你尝试用制度设计缓解目标冲突。" }
+        ]
+      },
+      {
+        "id": "econ21", "construct": "supports_barriers", "majorDomain": "economics", "sourceIds": ["scct-supports-barriers", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "条件盘点", "time": "21:20 · 学习计划 · 现实自查",
+        "scene": "准备体验经济学入门项目时，你最需要补上的支持是什么？", "hint": "支持与障碍用于生成建议，不用于给能力贴标签。",
+        "options": [
+          { "t": "一条从基础数学到统计的学习路径", "scores": {}, "fit": 0, "fb": "可以先用短课程和例题建立连续台阶。" },
+          { "t": "一份可理解的数据和上手示例", "scores": {}, "fit": 0, "fb": "小数据项目能把抽象工具变成真实体验。" },
+          { "t": "能讨论问题、互相复核的同伴", "scores": {}, "fit": 0, "fb": "稳定同伴能提供反馈，也能减少独自卡住。" },
+          { "t": "了解课程内容与职业任务的可靠信息", "scores": {}, "fit": 0, "fb": "课程大纲、公开课和真实访谈都可帮助校准想象。" }
+        ]
+      },
+      {
+        "id": "econ22", "construct": "supports_barriers", "majorDomain": "economics", "sourceIds": ["scct-supports-barriers", "scct-choice-actions"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "外部期待", "time": "21:40 · 家庭通话 · 专业误解",
+        "scene": "家人把经济学等同于荐股和快速赚钱，而你的兴趣是政策与数据。你更愿意怎样处理？", "hint": "重要他人的理解可能成为支持，也可能成为障碍。",
+        "options": [
+          { "t": "用课程和真实任务说明经济学研究什么", "scores": {}, "fit": 0, "fb": "具体信息比抽象争论更容易缩小误解。" },
+          { "t": "先听他们在担心就业还是投入成本", "scores": {}, "fit": 0, "fb": "找到担忧来源，沟通才有落点。" },
+          { "t": "一起比较培养方案、去向与个人兴趣", "scores": {}, "fit": 0, "fb": "把分歧转成共同核查的信息问题。" },
+          { "t": "先完成一次小项目，再用体验继续讨论", "scores": {}, "fit": 0, "fb": "真实体验能让你的选择理由更具体。" }
+        ]
+      },
+      {
+        "id": "econ23", "construct": "ethics_boundary", "majorDomain": "economics", "sourceIds": ["research-ethics", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "数据边界", "time": "22:00 · 作业收尾 · 结果不显著",
+        "scene": "结果不显著，组员建议删掉几个不合预期的样本，却说不出数据错误或预先规则。你会怎么做？", "hint": "明确边界：不能为得到想要的结论而任意删样本；合理处理必须有依据、记录并披露。",
+        "options": [
+          { "t": "保留全样本主分析，核查错误，并披露规则和敏感性结果", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你同时守住预设依据、可复核记录和完整披露。" },
+          { "t": "先核查录入错误，按可说明的规则处理后报告变化", "scores": { "LOG": 2, "PRA": 1 }, "fit": 2, "fb": "方向合理；若规则并非预先设定，还应保留原分析并说明探索性质。" },
+          { "t": "请导师确认可疑样本，再按确认意见提交最终结果", "scores": { "MEM": 1, "EMP": 1 }, "fit": 1, "fb": "寻求监督有帮助，但不能替代保留记录、主分析和充分披露。" },
+          { "t": "暂时删去争议样本，同时在附注中说明删样理由", "scores": { "EXP": 1 }, "fit": 0, "fb": "披露比隐瞒更好，但缺少事先规则或错误证据时仍会造成结果导向选择。" }
+        ]
+      },
+      {
+        "id": "econ24", "construct": "ethics_boundary", "majorDomain": "economics", "sourceIds": ["research-ethics", "research-foundation-economics"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "建议边界", "time": "22:20 · 熄灯前 · 亲友私信",
+        "scene": "亲友让你根据课堂知识保证某项投资稳赚，并准备照你的话投入大部分积蓄。你会怎样回应？", "hint": "明确边界：经济学学习不赋予保证收益或替他人承担个体投资决策的能力。",
+        "options": [
+          { "t": "说明不能保证收益或代作决定，只讲通用风险并建议合规咨询", "scores": { "EXP": 2, "EMP": 1 }, "fit": 3, "fb": "你完整说明能力边界、风险归属和求助路径。" },
+          { "t": "拒绝预测涨跌，陪对方核查来源和风险披露", "scores": { "MEM": 1, "EMP": 1, "LOG": 1 }, "fit": 2, "fb": "你避免了收益承诺，但还可明确不替对方作个体决策。" },
+          { "t": "介绍分散原则，并提醒即使分析充分也可能亏损", "scores": { "LOG": 1, "EXP": 1 }, "fit": 1, "fb": "风险提醒是必要的，但仍可能被理解成针对该投资的建议。" },
+          { "t": "根据课堂模型列出较乐观和较悲观情景，让对方自行选择", "scores": { "LOG": 1, "PRA": 1 }, "fit": 0, "fb": "情景分析看似审慎，却仍可能在信息不足时构成个体决策引导。" }
+        ]
+      }
+    ]
+  },
+  "mastersPreview": {
+    "title": "这一天里，你遇到了他们",
+    "note": "以下仅概括知识星球名单中专家的研究贡献，不作为引文。",
+    "items": [
+      { "ability": "LOG", "name": "马歇尔", "line": "把供需、边际与均衡组织成分析市场的基础语言。" },
+      { "ability": "MEM", "name": "亚当·斯密", "line": "从分工与交换出发，系统讨论市场秩序如何形成。" },
+      { "ability": "EMP", "name": "阿马蒂亚·森", "line": "把发展评价从产出扩展到人的真实能力与自由。" },
+      { "ability": "EXP", "name": "凯恩斯", "line": "把需求、预期与公共政策带入经济周期的核心讨论。" },
+      { "ability": "PRA", "name": "埃莉诺·奥斯特罗姆", "line": "用长期田野研究展示共同体治理公共资源的多种制度。" },
+      { "ability": "SPA", "name": "哈耶克", "line": "强调分散知识与价格机制之间的信息联系。" },
+      { "ability": "AES", "name": "李嘉图", "line": "用简洁模型呈现相对成本与贸易分工的关系。" },
+      { "ability": "PHY", "name": "马克思", "line": "以长期研究追踪资本、劳动与制度结构的变化。" }
+    ]
+  },
+  "hiddenIdentities": [
+    {
+      "id": "mechanism_detective", "tag": "Mechanism Detective", "name": "机制侦探",
+      "verdict": "你不满足于知道现象一起变化，还会继续追问激励、约束与因果链条。",
+      "trigger": { "answers": { "econ1": [0, 1], "econ10": [0, 1] }, "minAbility": { "LOG": 5 } }
+    },
+    {
+      "id": "field_observer", "tag": "Field Observer", "name": "田野观察员",
+      "verdict": "你愿意走进市场和社区，让人的选择与现场证据修正纸面模型。",
+      "trigger": { "answers": { "econ5": [0, 1], "econ11": [0, 1] }, "minAbility": { "EMP": 4 } }
+    },
+    {
+      "id": "policy_translator", "tag": "Policy Translator", "name": "政策翻译官",
+      "verdict": "你能同时看见证据、分配后果与表达对象，把分析转成可讨论的公共选择。",
+      "trigger": { "answers": { "econ12": [0, 1, 2], "econ20": [0, 1, 2] }, "minAbility": { "EXP": 4 } }
+    }
+  ],
+  "result": {
+    "scoreFramework": {
+      "note": "整体契合度按核心能力 60% + 场景倾向 40% 计算，并在本题库可实现区间内映射到 50—100；支持与障碍题不计分。测评是探索工具，不替代志愿决策与专业咨询。",
+      "bands": [
+        { "min": 75, "label": "强兴趣信号", "tone": "你对机制、证据和制度后果表现出持续兴趣；建议用入门课程与真实数据项目复核。" },
+        { "min": 55, "label": "可深入探索", "tone": "你已显示多项相关偏好，可继续体验数学、统计、阅读与政策分析的真实训练。" },
+        { "min": 35, "label": "谨慎探索", "tone": "部分活动与你契合，建议比较统计、公共管理、社会学等相邻方向后再判断。" },
+        { "min": 0, "label": "当前信号较弱", "tone": "当前回答未显示稳定的经济学活动偏好，不代表能力不足；可在体验后重新评估。" }
+      ]
+    },
+    "typeLabels": {
+      "LOG": "机制型 · 你习惯检查假设、因果与边界",
+      "MEM": "证据型 · 你重视口径、文献与长期脉络",
+      "EMP": "分配型 · 你会追问数字影响了哪些人",
+      "EXP": "翻译型 · 你能把分析变成可讨论的观点",
+      "PRA": "行动型 · 你希望研究进入真实决策",
+      "SPA": "系统型 · 你能看见资源与制度的整体结构",
+      "AES": "简约型 · 你欣赏清楚而克制的模型表达",
+      "PHY": "续航型 · 你愿意为长期问题持续投入"
+    },
+    "letterTemplate": "亲爱的{name}：\n\n今日身份是「{identityName}」：{verdict}\n\n与经济学类的探索契合度：{score} 分（{bandLabel}）。{bandTone}\n\n今天最亮的能力是「{topAbilityName}」。{topAbilityLine}\n\n契合线索：{fitPoints}。\n可继续体验：{gapPoints}。\n\n如果你愿意继续追问选择背后的约束、证据与分配后果，可以去知识星球认识这些问题的长期研究者。\n\n——选择、市场、制度"
+  },
+  "evidence": [
+    { "tag": "SCCT", "ref": "Lent & Brown (2019). Social cognitive career theory at 25.", "use": "兴趣、自我效能、结果期待及支持障碍构成题库主轴。" },
+    { "tag": "兴趣一致性", "ref": "de Vries, Meeter & Huizinga (2024). Educational Research Review, 100619.", "use": "兴趣匹配只能提供有限预测，结果采用探索性措辞并要求真实体验复核。" },
+    { "tag": "专业骨架", "ref": "docs/RESEARCH_FOUNDATION.md §3 经济学类、§4 题库研发与验收。", "use": "题目覆盖假设、激励、数据推断、反事实、分配后果和伦理边界，并标为专家待审。" },
+    { "tag": "产品声明", "ref": "docs/RESEARCH_FOUNDATION.md §1–2。", "use": "测评不输出命运判决，不替代志愿决策与专业咨询。" }
+  ]
+}

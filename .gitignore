@@ -1,36 +1,43 @@
-# Local secrets
+# Local credentials
 .env
 .env.local
+.env.*.local
+!.env.example
 *.pem
 *.key
 
-# Python cache/runtime
+# Python cache and test output
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+htmlcov/
 
-# Local tool state
+# Runtime state
+logs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.tmp-*
+*.tmp
+
+# Local tools and editors
 .agents/
 .codex/
 .cursor/
 .vscode/
+.idea/
+*.code-workspace
 
-# Historical duplicate materials; runtime game is in product/novel/city/
-archive/
-
-# Temporary screenshots and local QA artifacts
-.tmp-*
-*.tmp
-*.log
-
-# OS/editor noise
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Dependency folders if future tooling adds them
+# Dependencies and virtual environments
 node_modules/
 .venv/
 venv/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

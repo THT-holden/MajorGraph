@@ -1,0 +1,323 @@
+{
+  "id": "law",
+  "name": "法学类",
+  "code": "0301",
+  "district": "规则、权利、秩序",
+  "color": "#8fb3ff",
+  "intro": "法学研究事实如何被证明、规则如何被解释、权利如何被保障，以及公共权力如何受程序约束。",
+  "subMajors": [
+    { "code": "030101K", "name": "法学", "note": "围绕法律规范、制度运行与法律方法开展系统学习。" },
+    { "code": "030102T", "name": "知识产权", "note": "研究创新成果、标识与信息利用中的权利配置。" },
+    { "code": "030103T", "name": "监狱学", "note": "关注刑罚执行、矫正制度与权利保障。" }
+  ],
+  "coreAbilities": ["LOG", "EXP", "MEM", "EMP", "PRA"],
+  "abilityWeights": { "LOG": 3, "EXP": 3, "MEM": 2, "EMP": 2, "PRA": 2, "SPA": 1, "AES": 1, "PHY": 1 },
+  "assessment": {
+    "intro": "8 道通用题 + 24 道专项题，约 10 分钟。跟一名法学生过一天：辨事实、找规范、读证据、走程序、论冲突。测评不考背法条，也不提供个案法律意见。",
+    "dayTitle": "法学生的一天",
+    "sectionTitle": "法学生的一天",
+    "questions": [
+      {
+        "id": "law1", "construct": "interest_activity", "majorDomain": "事实、规范与价值区分", "sourceIds": ["research-foundation-law", "scct-interest"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "晨读辨层", "time": "07:20 · 早餐 · 一则校园新闻", "scene": "报道写着“社团拒绝一名同学参加活动，这既不公平也应被禁止”。你最想先做什么？", "hint": "观察你是否愿意拆开事实、规范与价值判断。",
+        "options": [
+          { "t": "先列出已经确认和仍待核实的事实", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "先搭事实地基，你没有被结论带着跑。" },
+          { "t": "查活动规则及其适用范围", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "你在寻找判断所需的规范坐标。" },
+          { "t": "追问“不公平”依据的是哪种价值标准", "scores": { "EXP": 1, "EMP": 2 }, "fit": 3, "fb": "你看见价值判断也需要说清理由。" },
+          { "t": "先看评论区里哪一方更有说服力", "scores": { "EXP": 1, "EMP": 1 }, "fit": 1, "fb": "你对观点交锋敏感，下一步可把声音还原为论据。" }
+        ]
+      },
+      {
+        "id": "law2", "construct": "interest_activity", "majorDomain": "条文解释", "sourceIds": ["research-foundation-law", "scct-interest"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "解释兴趣", "time": "08:10 · 法理课 · 同一句规则", "scene": "老师给出一句含义可能宽也可能窄的校规，让全班比较解释。哪个环节最吸引你？", "hint": "法学不只是记住文字，还要说明文字为何这样理解。",
+        "options": [
+          { "t": "逐词分析句子通常能表达什么", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你愿意从文字边界开始搭解释。" },
+          { "t": "把它放回整套规则，看前后是否协调", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "体系视角启动，你在意规则之间能否相容。" },
+          { "t": "追问制定这条规则要解决什么问题", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你把文字和制度目的连了起来。" },
+          { "t": "比较不同解释会影响哪些人", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "你注意到解释会产生真实后果。" }
+        ]
+      },
+      {
+        "id": "law3", "construct": "interest_activity", "majorDomain": "证据分析", "sourceIds": ["research-foundation-law", "scct-interest"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "证据拼图", "time": "09:00 · 证据法课 · 材料袋", "scene": "桌上有聊天截图、门禁记录、两份互相矛盾的陈述和一段缺失开头的视频。你最想负责哪一步？", "hint": "看你是否享受从不完整材料中评估事实。",
+        "options": [
+          { "t": "按时间排序，找出冲突和空白", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "时间线让零散材料开始彼此校验。" },
+          { "t": "核对每份材料的来源与形成过程", "scores": { "MEM": 2, "PRA": 1 }, "fit": 3, "fb": "你先问材料从哪里来，证据意识很稳。" },
+          { "t": "分别写出支持与削弱两种说法的材料", "scores": { "LOG": 3 }, "fit": 3, "fb": "你能让证据服务于可检验的命题。" },
+          { "t": "设计一张图，把人物和材料关系画清", "scores": { "SPA": 2, "AES": 1 }, "fit": 2, "fb": "复杂事实被你变成可见结构。" }
+        ]
+      },
+      {
+        "id": "law4", "construct": "interest_activity", "majorDomain": "程序与权力约束", "sourceIds": ["research-foundation-law", "scct-interest"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "程序观察", "time": "10:20 · 模拟听证 · 旁听席", "scene": "争议双方观点都很强烈。你最容易持续关注什么？", "hint": "程序不是走形式，而是决定谁能说话、如何核验。",
+        "options": [
+          { "t": "主持人是否给双方同等陈述和回应机会", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "你在观察程序怎样保障参与。" },
+          { "t": "每项决定是否说明理由并留下记录", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "可追溯的理由是约束权力的重要方式。" },
+          { "t": "提问顺序怎样影响事实被看见", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3, "fb": "你发现程序结构也会塑造信息。" },
+          { "t": "谁的现场表达最有感染力", "scores": { "EXP": 2, "AES": 1 }, "fit": 1, "fb": "你能感知表达力量，也可继续区分感染力与证明力。" }
+        ]
+      },
+      {
+        "id": "law5", "construct": "interest_activity", "majorDomain": "权利冲突", "sourceIds": ["research-foundation-law", "scct-interest"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "冲突地图", "time": "11:30 · 小组讨论 · 两项权利相遇", "scene": "讨论“公开信息的需要”与“个人隐私保护”发生冲突。你最想做哪项工作？", "hint": "权利冲突通常不是选口号，而是辨范围、强度与替代方案。",
+        "options": [
+          { "t": "界定两项权利各自保护的核心利益", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "先辨保护对象，冲突才不会停在口号层面。" },
+          { "t": "寻找既能实现目的又少侵害的方案", "scores": { "PRA": 2, "EMP": 1 }, "fit": 3, "fb": "你在做精细权衡，而不是全有或全无。" },
+          { "t": "比较不同场景下权利边界为何变化", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "你看到了边界对情境的依赖。" },
+          { "t": "代表一方把最强论点讲到极致", "scores": { "EXP": 3 }, "fit": 2, "fb": "你享受论证张力，换边再讲会更接近法律训练。" }
+        ]
+      },
+      {
+        "id": "law6", "construct": "interest_activity", "majorDomain": "法律论证", "sourceIds": ["research-foundation-law", "scct-interest"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "午间阅读", "time": "12:20 · 图书馆 · 四份材料", "scene": "午休只能读一份材料，你会选哪份？", "hint": "选择你真正想读的，不考知识储备。",
+        "options": [
+          { "t": "一份围绕规则例外展开的判决说理", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "你对理由如何支撑结论有兴趣。" },
+          { "t": "一篇追溯某项制度历史变化的文章", "scores": { "MEM": 2, "SPA": 1 }, "fit": 2, "fb": "你想知道规则如何从历史中长出来。" },
+          { "t": "一份记录社区纠纷调解过程的报告", "scores": { "EMP": 2, "PRA": 1 }, "fit": 2, "fb": "你关心规则如何进入具体关系。" },
+          { "t": "一场关于正义原则的学术辩论实录", "scores": { "EXP": 2, "AES": 1 }, "fit": 3, "fb": "抽象原则的交锋能抓住你的注意力。" }
+        ]
+      },
+      {
+        "id": "law7", "construct": "self_efficacy", "majorDomain": "复杂阅读", "sourceIds": ["research-foundation-law", "scct-self-efficacy"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "长文拆解", "time": "13:10 · 自习室 · 三十页判决", "scene": "第一次读三十页、论证层层嵌套的判决。你对梳理争点、规则和结论有多大把握？", "hint": "按目前能独立完成的程度选择，需要支架不等于能力不足。",
+        "options": [
+          { "t": "很有把握：能独立画出争点、规则、论据和结论", "scores": { "MEM": 3 }, "fit": 3, "fb": "你对组织复杂法律文本已有稳定信心。" },
+          { "t": "较有把握：先看目录和结论后能定位主要理由", "scores": { "MEM": 2 }, "fit": 2, "fb": "借助文本地图，你能完成主要结构梳理。" },
+          { "t": "有些把握：查清概念并与同伴核对后能继续", "scores": { "MEM": 1 }, "fit": 1, "fb": "你已有推进路径，可逐步积累独立阅读经验。" },
+          { "t": "暂时把握不大：需要示范如何拆解一份长判决", "scores": {}, "fit": 0, "fb": "长文本阅读可以从带标注的短案例逐步训练。" }
+        ]
+      },
+      {
+        "id": "law8", "construct": "self_efficacy", "majorDomain": "即席论证", "sourceIds": ["research-foundation-law", "scct-self-efficacy"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "追问应对", "time": "14:00 · 模拟法庭 · 老师追问", "scene": "你刚陈述完观点，老师连续追问两个反例。你对现场调整论证有多大把握？", "hint": "选择当前能做到的程度，暂时卡住也可通过训练改善。",
+        "options": [
+          { "t": "很有把握：能确认问题、限定命题并逐一回应反例", "scores": { "EXP": 3 }, "fit": 3, "fb": "你对现场修正并继续论证已有稳定信心。" },
+          { "t": "较有把握：短暂整理后能按争点回应主要问题", "scores": { "EXP": 2 }, "fit": 2, "fb": "你能为思考争取空间并重建论证秩序。" },
+          { "t": "有些把握：能复述问题，但需要提示才能展开回应", "scores": { "EXP": 1 }, "fit": 1, "fb": "准确理解追问是基础，可继续练习现场组织理由。" },
+          { "t": "暂时把握不大：通常要课后重写才能回应反例", "scores": {}, "fit": 0, "fb": "课后重写仍是有效学习路径，可从预设反例练习起步。" }
+        ]
+      },
+      {
+        "id": "law9", "construct": "self_efficacy", "majorDomain": "证据核验", "sourceIds": ["research-foundation-law", "scct-self-efficacy"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "材料核查", "time": "14:40 · 课程作业 · 截图缺页", "scene": "小组引用的一张关键截图没有上下文，原网页也暂时打不开。你有多大把握推进核查？", "hint": "评估你面对材料缺口时的行动信心。",
+        "options": [
+          { "t": "很有把握：能反向检索来源并用独立材料交叉确认", "scores": { "LOG": 3 }, "fit": 3, "fb": "你对主动建立证据链已有稳定信心。" },
+          { "t": "较有把握：能标记未核实，并换用证据完整的论点", "scores": { "LOG": 2 }, "fit": 2, "fb": "你能管理不确定性，也不会让缺页截图承担关键结论。" },
+          { "t": "有些把握：列出核查清单并获得同伴协助后能推进", "scores": { "LOG": 1 }, "fit": 1, "fb": "知道如何组织协作，也是建立核验效能的重要一步。" },
+          { "t": "暂时把握不大：需要示范检索路径后才能开始", "scores": {}, "fit": 0, "fb": "可从来源、时间、上下文三项核查清单开始练习。" }
+        ]
+      },
+      {
+        "id": "law10", "construct": "self_efficacy", "majorDomain": "规则检索与适用", "sourceIds": ["research-foundation-law", "scct-self-efficacy"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "陌生规则", "time": "15:10 · 研讨课 · 没学过的领域", "scene": "老师给出一个陌生制度问题，要求一小时后汇报检索路径。你对完成这项任务有多大把握？", "hint": "按你能独立完成检索与说明的程度选择。",
+        "options": [
+          { "t": "很有把握：能独立拆争点、定关键词并说明规范层级", "scores": { "PRA": 3 }, "fit": 3, "fb": "你对陌生规则检索已有完整行动框架。" },
+          { "t": "较有把握：借助权威教材或综述能定位主要规范", "scores": { "PRA": 2 }, "fit": 2, "fb": "可靠地图能支持你进入陌生制度领域。" },
+          { "t": "有些把握：与同伴分工并互查来源后能完成", "scores": { "PRA": 1 }, "fit": 1, "fb": "协作检索可以帮助你积累独立定位规范的经验。" },
+          { "t": "暂时把握不大：需要教师提供首个检索入口", "scores": {}, "fit": 0, "fb": "从规范层级和主管领域两个入口练习即可逐步提升。" }
+        ]
+      },
+      {
+        "id": "law11", "construct": "self_efficacy", "majorDomain": "书面表达", "sourceIds": ["research-foundation-law", "scct-self-efficacy"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "改稿耐受", "time": "16:00 · 写作课 · 满页批注", "scene": "论证短文被批注“概念混用、证据跳步、结论过宽”。你对完成结构性修订有多大把握？", "hint": "按目前可独立完成的程度选择。",
+        "options": [
+          { "t": "很有把握：能重搭提纲并逐条说明修改理由", "scores": { "EXP": 3 }, "fit": 3, "fb": "你能把批评转换成可检查的结构性重写。" },
+          { "t": "较有把握：按批注清单能完成主要修改", "scores": { "EXP": 2 }, "fit": 2, "fb": "清单能帮助你稳定推进论证修订。" },
+          { "t": "有些把握：获得一次读者反馈后能继续修改", "scores": { "EXP": 1 }, "fit": 1, "fb": "外部读者能帮助你识别仍然存在的跳步。" },
+          { "t": "暂时把握不大：需要示范如何从批注重建论证", "scores": {}, "fit": 0, "fb": "可先练习把一条批注转换成一项具体修改。" }
+        ]
+      },
+      {
+        "id": "law12", "construct": "self_efficacy", "majorDomain": "持续学习", "sourceIds": ["research-foundation-law", "scct-self-efficacy"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "变化应对", "time": "16:40 · 讲座后 · 规则更新", "scene": "刚掌握的一套制度发生重要变化。你对更新笔记并判断分析影响有多大把握？", "hint": "选择当前能完成的程度，持续跟踪规则本身也是可训练能力。",
+        "options": [
+          { "t": "很有把握：能对照新旧文本并判断变化理由和影响", "scores": { "MEM": 3 }, "fit": 3, "fb": "你对跟踪制度变化已有稳定信心。" },
+          { "t": "较有把握：能先更新影响结论的关键部分", "scores": { "MEM": 2 }, "fit": 2, "fb": "你能识别变化的主要影响面并优先处理。" },
+          { "t": "有些把握：听取不同解释后能完成更新", "scores": { "MEM": 1 }, "fit": 1, "fb": "讨论能帮助你校准理解并积累独立更新经验。" },
+          { "t": "暂时把握不大：需要带标注的新旧对照材料", "scores": {}, "fit": 0, "fb": "从带标注对照表开始，能逐步建立持续学习方法。" }
+        ]
+      },
+      {
+        "id": "law13", "construct": "outcome_expectation", "majorDomain": "法律职业与公共价值", "sourceIds": ["research-foundation-law", "scct-outcome-expectations"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "能力期待", "time": "17:20 · 校园路上 · 想到四年后", "scene": "如果持续投入四年法学训练，你预计哪项收益最可能支撑自己继续学习？", "hint": "结果期待关注你认为投入会带来什么，而不是职业光环。",
+        "options": [
+          { "t": "能在信息混乱时分清事实、规则和价值", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你期待获得稳定的分析坐标。" },
+          { "t": "能把不同立场写成可检验的论证", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3, "fb": "你看重以理由参与公共讨论。" },
+          { "t": "能设计更清晰、公平、可执行的程序", "scores": { "PRA": 2, "EMP": 1 }, "fit": 3, "fb": "你希望让制度在现实中可靠运行。" },
+          { "t": "能理解规则背后的历史与社会结构", "scores": { "MEM": 2, "SPA": 1 }, "fit": 2, "fb": "你期待把条文放进更大的制度图景。" }
+        ]
+      },
+      {
+        "id": "law14", "construct": "outcome_expectation", "majorDomain": "职业路径", "sourceIds": ["research-foundation-law", "scct-outcome-expectations"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "未来画面", "time": "18:00 · 职业分享会 · 四条路径", "scene": "如果持续接受法学训练，你预计哪类工作收益最可能让投入变得值得？", "hint": "选择你认为专业训练较可能带来的任务结果，不要求现在确定职业。",
+        "options": [
+          { "t": "围绕疑难规则做研究并写出严密解释", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你被深度解释与知识生产吸引。" },
+          { "t": "参与公共制度设计，评估权力和权利边界", "scores": { "SPA": 2, "EMP": 1 }, "fit": 3, "fb": "你关心规则如何塑造公共生活。" },
+          { "t": "在合规或组织治理中把风险提前化解", "scores": { "PRA": 2, "LOG": 1 }, "fit": 2, "fb": "你期待让法律方法进入日常决策。" },
+          { "t": "做法律教育或传播，把复杂规则讲清楚", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "你重视公众理解规则的能力。" }
+        ]
+      },
+      {
+        "id": "law15", "construct": "outcome_expectation", "majorDomain": "训练成本", "sourceIds": ["research-foundation-law", "scct-outcome-expectations"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "成本预期", "time": "18:40 · 晚饭 · 学姐提醒", "scene": "学姐说法学常要长时间阅读、反复改稿，而且许多问题没有唯一答案。你怎么看？", "hint": "现实预期越具体，越能帮助你判断是否愿意投入。",
+        "options": [
+          { "t": "这正是吸引力：复杂问题值得反复推敲", "scores": { "LOG": 2, "PHY": 1 }, "fit": 3, "fb": "你愿意为复杂性投入耐心。" },
+          { "t": "可以接受，但需要建立稳定阅读和写作节奏", "scores": { "PRA": 2, "PHY": 1 }, "fit": 3, "fb": "你把长期成本转成可管理的习惯。" },
+          { "t": "不确定，想先旁听课程和读真实材料再判断", "scores": { "LOG": 1, "PRA": 1 }, "fit": 2, "fb": "先体验再承诺，是稳妥的探索方式。" },
+          { "t": "我更希望答案明确、反馈快速", "scores": { "PRA": 1, "MEM": 1 }, "fit": 1, "fb": "你诚实识别了反馈偏好，可据此比较不同专业。" }
+        ]
+      },
+      {
+        "id": "law16", "construct": "outcome_expectation", "majorDomain": "法治与社会影响", "sourceIds": ["research-foundation-law", "scct-outcome-expectations"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "意义来源", "time": "19:10 · 公益讲座 · 制度改变", "scene": "如果长期参与法律研究或制度实践，你预计最可能促成哪类有限但可观察的改变？", "hint": "结果期待既承认专业影响，也不把法学训练描述成万能方案。",
+        "options": [
+          { "t": "部分规则表达更可理解，使用者能据此安排事务", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "你预期法律工作能改善规则可接近性，而非消除所有门槛。" },
+          { "t": "更多决定说明理由，使权力过程更便于检查", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你预期理由公开能形成具体的程序约束。" },
+          { "t": "部分流程减少反复，在保障参与下更稳定运行", "scores": { "PRA": 2, "SPA": 1 }, "fit": 2, "fb": "你期待程序兼顾可运行性与基本保障。" },
+          { "t": "不同利益获得表达入口，但冲突仍需继续权衡", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "你对参与价值抱有现实而有限的期待。" }
+        ]
+      },
+      {
+        "id": "law17", "construct": "judgment", "majorDomain": "事实与证据", "sourceIds": ["research-foundation-law", "law-task-judgment"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "证据分寸", "time": "19:50 · 小组复盘 · 只有一名目击者", "scene": "一名目击者陈述很具体，但与客观时间记录有一处冲突。最合适的判断是？", "hint": "不是猜谁真谁假，而是判断现有材料能支持到哪一步。",
+        "options": [
+          { "t": "不能只凭具体程度定真伪，应继续核对冲突原因", "scores": { "LOG": 3 }, "fit": 3, "fb": "你没有把生动细节误当成充分证明。" },
+          { "t": "拆分陈述内容，分别评估可印证与待核部分", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "整体陈述被你拆成可检验命题。" },
+          { "t": "记录形成环境也要核查，记忆可能受情境影响", "scores": { "EMP": 1, "MEM": 2 }, "fit": 2, "fb": "你关注证据形成过程而不轻率归责。" },
+          { "t": "暂按时间记录较吻合的部分组织工作假设，同时标记冲突待核", "scores": { "PRA": 1, "MEM": 1 }, "fit": 1, "fb": "工作假设便于推进，但不能因此把待核冲突当作已经解决。" }
+        ]
+      },
+      {
+        "id": "law18", "construct": "judgment", "majorDomain": "条文解释", "sourceIds": ["research-foundation-law", "law-task-judgment"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "解释选择", "time": "20:10 · 线上研讨 · 新技术争议", "scene": "一条旧规则没有预见新技术，按字面套用会出现明显矛盾。你会怎样组织分析？", "hint": "解释需要同时面对文本、体系、目的与可预期性。",
+        "options": [
+          { "t": "列出字面、体系和目的解释，并比较各自代价", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3, "fb": "你让不同解释路径接受同台比较。" },
+          { "t": "先确定文本能承受的解释边界，避免任意改写", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "你重视解释与造新规则之间的边界。" },
+          { "t": "调查新技术带来的实际变化，再判断旧目的是否仍适用", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "事实变化被你纳入规范分析。" },
+          { "t": "先比较不同解释的现实后果，再补充文本与制度依据", "scores": { "EMP": 1, "PRA": 1 }, "fit": 1, "fb": "后果比较提供了线索，但若后补依据，容易让预设结论主导解释。" }
+        ]
+      },
+      {
+        "id": "law19", "construct": "judgment", "majorDomain": "正当程序", "sourceIds": ["research-foundation-law", "law-task-judgment"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "程序判断", "time": "20:30 · 案例课 · 快速处理", "scene": "某项处理结论看似合理，但当事人事前不知道依据，也没有陈述机会。你如何评价？", "hint": "实体结果与程序正当需要分别分析。",
+        "options": [
+          { "t": "结论可能合理，但程序缺陷仍须独立评估", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3, "fb": "你没有用结果正确掩盖程序问题。" },
+          { "t": "追问缺少参与机会是否影响事实查明和决定理由", "scores": { "LOG": 2, "EMP": 1 }, "fit": 3, "fb": "你说明了程序为何具有实质价值。" },
+          { "t": "比较补充告知、重新听取意见等修复路径", "scores": { "PRA": 2, "EMP": 1 }, "fit": 3, "fb": "你把程序评价推进到可执行修复。" },
+          { "t": "先维持现有结论以避免反复，再补充告知和书面说明", "scores": { "PRA": 1, "EXP": 1 }, "fit": 1, "fb": "补充说明有修复价值，但事后告知未必能弥补陈述机会缺失。" }
+        ]
+      },
+      {
+        "id": "law20", "construct": "judgment", "majorDomain": "权利冲突", "sourceIds": ["research-foundation-law", "law-task-judgment"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "比例权衡", "time": "20:50 · 课堂收尾 · 公共安全与隐私", "scene": "为降低风险，有人主张长期收集所有人的详细数据。你会先提出哪组问题？", "hint": "处理权利冲突要检验目的、手段、必要性和影响。",
+        "options": [
+          { "t": "目的是否具体正当，收集措施能否真正实现它", "scores": { "LOG": 3 }, "fit": 3, "fb": "你先检验目的与手段的真实联系。" },
+          { "t": "是否存在收集更少数据的同等有效方案", "scores": { "PRA": 2, "EMP": 1 }, "fit": 3, "fb": "你在寻找侵害更小的替代路径。" },
+          { "t": "数据由谁使用、保存多久、如何监督和救济", "scores": { "SPA": 2, "MEM": 1 }, "fit": 3, "fb": "你把一次措施放进完整治理链条。" },
+          { "t": "先调查不同群体的支持程度，再据此调整收集范围", "scores": { "EXP": 1, "EMP": 1 }, "fit": 1, "fb": "公众态度能补充影响信息，但不能替代目的、必要性和监督检验。" }
+        ]
+      },
+      {
+        "id": "law21", "construct": "supports_barriers", "majorDomain": "学习支持与障碍", "sourceIds": ["research-foundation-law", "scct-supports-barriers"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "现实盘点", "time": "21:10 · 宿舍 · 学习复盘", "scene": "如果开始系统学习法学，你目前最需要哪种支持？", "hint": "支持与障碍用于生成探索建议，不对个人价值作评价。",
+        "options": [
+          { "t": "真实课程与材料样例，确认自己能否适应长阅读", "scores": {}, "fit": 0, "fb": "先体验真实任务，能把模糊担心变成具体判断。" },
+          { "t": "稳定的讨论伙伴，练习换位论证和互相挑错", "scores": {}, "fit": 0, "fb": "同伴反馈能让论证更快暴露盲点。" },
+          { "t": "阅读与写作方法指导，避免只靠死记", "scores": {}, "fit": 0, "fb": "方法支持能帮助你从记忆转向理解和论证。" },
+          { "t": "职业信息，了解法学训练对应的多种路径", "scores": {}, "fit": 0, "fb": "具体路径信息有助于校准结果期待。" }
+        ]
+      },
+      {
+        "id": "law22", "construct": "supports_barriers", "majorDomain": "外部期待与信息", "sourceIds": ["research-foundation-law", "scct-supports-barriers"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "专业误解", "time": "21:30 · 家庭通话 · 专业讨论", "scene": "家人说“你记性好，法学就是背法条，肯定适合”。你更可能怎么回应？", "hint": "观察外部期待和专业信息如何进入你的选择。",
+        "options": [
+          { "t": "说明记忆只是基础，法学还要处理事实、解释和论证", "scores": {}, "fit": 0, "fb": "你在补齐信息差，而不是否定家人的支持。" },
+          { "t": "感谢认可，再一起找培养方案和真实课程看看", "scores": {}, "fit": 0, "fb": "你把善意期待转成共同核实。" },
+          { "t": "先体验一门导论课，用学习感受再讨论", "scores": {}, "fit": 0, "fb": "真实体验会比标签更能支撑选择。" },
+          { "t": "暂时不争论，但提醒自己不能只因记性好就决定", "scores": {}, "fit": 0, "fb": "你保留了自主判断，也可择机分享更多信息。" }
+        ]
+      },
+      {
+        "id": "law23", "construct": "ethics_boundary", "majorDomain": "法律咨询边界", "sourceIds": ["research-foundation-law", "rag-agent-boundary"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "个案边界", "time": "22:00 · 宿舍群 · 同学求助", "scene": "同学发来一段复杂纠纷，问“我肯定能赢吧，你学法的给个准话”。你会怎么处理？", "hint": "学生讨论法律知识不等于能对具体案件作专业结论。",
+        "options": [
+          { "t": "说明无法作个案结论，帮忙整理材料并建议咨询合格专业人士", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "你兼顾了帮助意愿、能力边界和可靠求助路径。" },
+          { "t": "介绍一般分析框架，并反复提醒这不构成法律意见", "scores": { "EXP": 2, "MEM": 1 }, "fit": 2, "fb": "边界表达较清楚，但复杂纠纷仍应提示专业咨询和材料保存。" },
+          { "t": "帮他整理事实和争点，不预测结果，建议先与对方协商", "scores": { "PRA": 2, "LOG": 1 }, "fit": 1, "fb": "不预测结果是审慎的，但直接建议行动仍可能忽略时限与个案风险。" },
+          { "t": "根据现有材料列出较可能的结果区间，并注明信息可能不完整", "scores": { "EXP": 1, "LOG": 1 }, "fit": 0, "fb": "披露不确定性仍不足以支持学生对复杂个案给出胜算判断。" }
+        ]
+      },
+      {
+        "id": "law24", "construct": "ethics_boundary", "majorDomain": "学术诚信与证据责任", "sourceIds": ["research-foundation-law", "academic-integrity"], "version": "1.0-trial", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "引证边界", "time": "22:30 · 截止前 · AI 生成引文", "scene": "写作助手生成了一条很贴合论点的“判决原文”，但你找不到出处，作业马上截止。你会？", "hint": "法律论证不能用无法核验的材料充当证据。",
+        "options": [
+          { "t": "删除未核引文，改写论证，并保留检索记录说明证据边界", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你让论证服从可核验材料，并保留了责任记录。" },
+          { "t": "继续查权威数据库，截止前找不到就删除该引文", "scores": { "PRA": 2, "PHY": 1 }, "fit": 2, "fb": "检索路径可靠；同时应准备不依赖该引文的替代论证。" },
+          { "t": "改成不带引号的概述，并注明内容来自写作助手", "scores": { "EXP": 1, "MEM": 1 }, "fit": 1, "fb": "去掉引号降低了伪造原文风险，但概述事实仍需要可核来源。" },
+          { "t": "暂留引文并醒目标注“来源待核”，让读者自行判断", "scores": { "EXP": 1 }, "fit": 0, "fb": "醒目标注优于冒充已核材料，但不能让未经核验内容承担论证证据。" }
+        ]
+      }
+    ]
+  },
+  "mastersPreview": {
+    "title": "这一天里，你遇到了他们",
+    "note": "以下均为人物贡献的概括，不是引文；人物姓名来自法学知识星球展示名单。",
+    "items": [
+      { "ability": "LOG", "name": "哈特", "line": "以规则体系分析法律概念，提醒你先把概念关系说清。" },
+      { "ability": "EXP", "name": "孟德斯鸠", "line": "把权力配置写成可讨论的制度问题，展示论证如何进入公共生活。" },
+      { "ability": "MEM", "name": "汉谟拉比", "line": "代表规则公开成文的早期传统，提示法律知识也有漫长历史层次。" },
+      { "ability": "EMP", "name": "罗尔斯", "line": "用制度设计追问公平，让不同处境的人进入同一张分析图。" },
+      { "ability": "PRA", "name": "霍姆斯", "line": "关注法律在经验中如何运行，提醒分析不能离开社会事实。" },
+      { "ability": "SPA", "name": "凯尔森", "line": "以规范层级观察法律秩序，帮助你看见规则之间的结构。" },
+      { "ability": "AES", "name": "亚里士多德", "line": "把正义、政体与法治放在一起思考，展示原则论证的古典张力。" },
+      { "ability": "PHY", "name": "贝卡里亚", "line": "持续检视刑罚的公开、必要与适度，体现面对强烈情绪仍坚持制度推理。" }
+    ]
+  },
+  "hiddenIdentities": [
+    {
+      "id": "evidence_cartographer", "tag": "Evidence Cartographer", "name": "证据制图师",
+      "verdict": "你不急着选故事，而是先画时间线、查来源、标空白，让事实能被逐项检验。",
+      "trigger": { "answers": { "law3": [0, 1, 2], "law17": [0, 1] }, "minAbility": { "LOG": 5 } }
+    },
+    {
+      "id": "rule_interpreter", "tag": "Rule Interpreter", "name": "规则解释者",
+      "verdict": "你会在文字、体系、目的和后果之间来回校准，既不机械套用，也不任意改写。",
+      "trigger": { "answers": { "law2": [0, 1, 2], "law18": [0, 1, 2] }, "minAbility": { "MEM": 4 } }
+    },
+    {
+      "id": "procedure_guardian", "tag": "Procedure Guardian", "name": "程序守望者",
+      "verdict": "你总会追问谁被听见、理由是否公开、决定能否复核，知道程序本身就在约束权力。",
+      "trigger": { "answers": { "law4": [0, 1, 2], "law19": [0, 1, 2] }, "minAbility": { "EMP": 4 } }
+    }
+  ],
+  "result": {
+    "scoreFramework": {
+      "note": "整体契合度按核心能力 60% + 场景倾向 40% 计算，并在本题库可实现区间内映射到 50—100；支持与障碍题不计分。测评仅用于探索，不替代志愿决策或专业咨询。",
+      "bands": [
+        { "min": 75, "label": "强兴趣信号", "tone": "你对证据、解释、论证与程序表现出持续兴趣，建议通过导论课、模拟法庭或真实阅读进一步复核。" },
+        { "min": 55, "label": "可深入探索", "tone": "你具备若干法学任务偏好，可用长文本阅读和争点写作检验真实手感。" },
+        { "min": 35, "label": "谨慎比较", "tone": "部分活动与你契合，也有训练成本需要体验；建议与公共管理、社会学等相邻方向比较。" },
+        { "min": 0, "label": "当前信号较弱", "tone": "当前回答未显示稳定的法学任务兴趣，不等于能力不足；可在更多真实体验后再判断。" }
+      ]
+    },
+    "typeLabels": {
+      "LOG": "论证型 · 你会检查命题、证据与结论是否相连",
+      "EXP": "表达型 · 你能把争点和理由讲得清楚可回应",
+      "MEM": "体系型 · 你擅长组织概念、规则与制度沿革",
+      "EMP": "权利型 · 你会让不同处境与声音进入分析",
+      "PRA": "程序型 · 你关心规则如何落实、修复与运行",
+      "SPA": "结构型 · 你能看见规范层级和制度全局",
+      "AES": "思辨型 · 你欣赏原则、概念与语言的精确",
+      "PHY": "耐力型 · 你能承受长阅读、反复改稿与延迟反馈"
+    },
+    "letterTemplate": "亲爱的{name}：\n\n今日身份：{identityName}。{verdict}\n\n与法学类的契合度：{score} 分（{bandLabel}）。{bandTone}\n\n最亮的能力是「{topAbilityName}」。{topAbilityLine}\n\n契合：{fitPoints}。\n待加强：{gapPoints}。\n\n这不是人格分类或命运判决。若今天辨事实、释规则、核证据、走程序的节奏让你愿意继续，可以去知识星球认识法学思想谱系，再用真实课程体验复核。\n\n——规则、权利、秩序"
+  },
+  "evidence": [
+    { "tag": "专业骨架", "ref": "docs/RESEARCH_FOUNDATION.md §3 法学类", "use": "事实、规则、权利、程序与权力约束构成题目领域；明确法学不等于背法条。" },
+    { "tag": "题库配比", "ref": "docs/RESEARCH_FOUNDATION.md §4", "use": "24 题按兴趣6、自我效能6、结果期待4、任务判断4、支持障碍2、伦理边界2设计。" },
+    { "tag": "SCCT", "ref": "Lent & Brown (2019). Social cognitive career theory at 25.", "use": "将兴趣、自我效能、结果期待及支持障碍落到具体法学活动情境。" },
+    { "tag": "兴趣解释", "ref": "de Vries, Meeter & Huizinga (2024). Educational Research Review, 100619.", "use": "兴趣一致性只作为有限预测信号，结果保留体验复核与不确定性说明。" },
+    { "tag": "安全边界", "ref": "docs/RESEARCH_FOUNDATION.md §6", "use": "法律问题不提供个案法律意见；证据不足时明确边界并建议寻求合格专业人士。" },
+    { "tag": "人物来源", "ref": "content/major_atlas/showcase.json#law", "use": "mastersPreview 仅采用法学展示名单中的姓名，人物文字均为贡献概括而非引文。" }
+  ]
+}

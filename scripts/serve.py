@@ -2,10 +2,14 @@
 # -*- coding: utf-8 -*-
 """MajorGraph 本地服务：静态资源 + 知识图谱 RAG 对话 API。
 
+对话链路（每位专家共用同一通用 Agent）：
+  本地语料检索（expert_corpus + public sources）→ 国产 LLM 生成（OpenAI 兼容 API）
+  未配置 LLM_API_KEY 时回退为纯本地语料作答（诚实、带 citations）。
+
 依赖：
-  - .env 或环境变量：FCFM_AI_API_KEY（OpenRouter）、IMA_KB_ID（知识库 ID）
-  - 可选：IMA_API_TOKEN（ima 认证，不填则走 stub 模式）
-  - pip install requests python-dotenv
+  - .env.local / .env：LLM_API_KEY（DeepSeek / 智谱 / 通义等 OpenAI 兼容 API）
+  - 可选：LLM_BASE_URL（默认 https://api.deepseek.com/v1）、LLM_MODEL（默认 deepseek-chat）
+  - 仅标准库，无需 pip install
 """
 import json
 import os
@@ -16,17 +20,21 @@ import urllib.request
 import urllib.error
 from http.server import SimpleHTTPRequestHandler
 from urllib.parse import unquote, parse_qs, urlparse
+from chat_quota import DailyExpertQuota
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DEFAULT_PORT = int(os.environ.get("SERVE_PORT", "8787"))
+CHAT_LIMIT_MESSAGE = "对话次数已达上限，明日再来哦~"
+CHAT_QUOTA = DailyExpertQuota(os.path.join(ROOT, ".tmp-chat-quota.sqlite3"))
 
 
 # ── env 加载 ──────────────────────────────────────────────
 
-def _load_env():
-    """从 .env.local / .env 加载环境变量（静默失败）。"""
+def _load_env(root: str = ROOT, environ: dict | None = None):
+    """从 .env.local / .env 加载环境变量；空环境值由文件配置补齐。"""
+    environ = os.environ if environ is None else environ
     for candidate in (".env.local", ".env"):
-        p = os.path.join(ROOT, candidate)
+        p = os.path.join(root, candidate)
         if os.path.isfile(p):
             try:
                 with open(p, encoding="utf-8") as f:
@@ -37,19 +45,20 @@ def _load_env():
                         k, _, v = line.partition("=")
                         k = k.strip()
                         v = v.strip().strip("\"'")
-                        if k not in os.environ:
-                            os.environ.setdefault(k, v)
+                        if v and not environ.get(k):
+                            environ[k] = v
             except Exception:
                 pass
 
 
 _load_env()
 
-OPENROUTER_API_KEY = os.environ.get("FCFM_AI_API_KEY", "")
-OPENROUTER_BASE = os.environ.get("FCFM_AI_BASE_URL", "https://openrouter.ai/api/v1").rstrip("/")
-OPENROUTER_MODEL = os.environ.get("FCFM_AI_MODEL", "tencent/hunyuan-a13b-instruct")
-AI_MAX_TOKENS = int(os.environ.get("FCFM_AI_MAX_TOKENS", "220"))
-AI_TEMPERATURE = float(os.environ.get("FCFM_AI_TEMPERATURE", "0.45"))
+# 通用国产 LLM（OpenAI 兼容；DeepSeek / 智谱 / 通义均可）。兼容旧 FCFM_* 变量名。
+LLM_API_KEY = os.environ.get("LLM_API_KEY") or os.environ.get("FCFM_AI_API_KEY", "")
+LLM_BASE_URL = (os.environ.get("LLM_BASE_URL") or os.environ.get("FCFM_AI_BASE_URL", "https://api.deepseek.com/v1")).rstrip("/")
+LLM_MODEL = os.environ.get("LLM_MODEL") or os.environ.get("FCFM_AI_MODEL") or "deepseek-chat"
+AI_MAX_TOKENS = int(os.environ.get("LLM_MAX_TOKENS") or os.environ.get("FCFM_AI_MAX_TOKENS", "600"))
+AI_TEMPERATURE = float(os.environ.get("LLM_TEMPERATURE") or os.environ.get("FCFM_AI_TEMPERATURE", "0.45"))
 
 # ima 知识库配置
 IMA_KB_ID = os.environ.get("IMA_KB_ID", "")
@@ -110,13 +119,13 @@ def _deep_get(obj: dict, keys: list):
     return obj
 
 
-# ── OpenRouter LLM 调用 ───────────────────────────────────
+# ── 通用 LLM 调用（OpenAI 兼容） ──────────────────────────
 
-def _openrouter_chat(messages: list[dict]) -> str:
-    """调用 OpenRouter chat completion，返回 assistant 文本。"""
-    url = f"{OPENROUTER_BASE}/chat/completions"
+def _llm_chat(messages: list[dict]) -> str:
+    """调用 OpenAI 兼容 chat completion（DeepSeek / 智谱 / 通义…），返回 assistant 文本。"""
+    url = f"{LLM_BASE_URL}/chat/completions"
     payload = json.dumps({
-        "model": OPENROUTER_MODEL,
+        "model": LLM_MODEL,
         "messages": messages,
         "max_tokens": AI_MAX_TOKENS,
         "temperature": AI_TEMPERATURE,
@@ -126,13 +135,11 @@ def _openrouter_chat(messages: list[dict]) -> str:
         data=payload,
         headers={
             "Content-Type": "application/json",
-            "Authorization": f"Bearer {OPENROUTER_API_KEY}",
-            "HTTP-Referer": "http://127.0.0.1:8787",
-            "X-Title": "MajorGraph-RAG",
+            "Authorization": f"Bearer {LLM_API_KEY}",
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=30) as resp:
+    with urllib.request.urlopen(req, timeout=40) as resp:
         data = json.loads(resp.read().decode("utf-8"))
         return data["choices"][0]["message"]["content"]
 
@@ -435,8 +442,8 @@ def _compose_local_reply(name: str, question: str, top: list[dict], weak: bool) 
     return lead
 
 
-def _answer_from_local_corpus(major_id: str, expert_name: str, question: str, figure: dict) -> tuple[str, list[dict], str]:
-    """无外部 LLM/IMA 时：用本地语料包检索后诚实作答。"""
+def _retrieve_top_chunks(major_id: str, expert_name: str, question: str, figure: dict) -> tuple[list[dict], bool, bool]:
+    """本地语料检索：返回 (top_chunks, weak, has_pub_sources)。所有对话模式共用。"""
     corpus = _load_expert_corpus()
     name = expert_name or figure.get("name", "专家")
     key = f"{major_id}:{name}"
@@ -485,28 +492,36 @@ def _answer_from_local_corpus(major_id: str, expert_name: str, question: str, fi
                     seen.add(t)
                 if len(picked) >= 5:
                     break
-        top, weak = picked, len(picked) < 2
-    else:
-        strong = [c for s, c in ranked if s >= 2.0][:3]
-        if strong:
-            top, weak = strong, False
-        elif ranked and ranked[0][0] > 0:
-            top, weak = [c for _, c in ranked[:4]], False
-        elif chunks:
-            preferred = [c for c in chunks if c.get("kind") in {"curated_zh", "quote", "why"}][:3]
-            top, weak = (preferred or chunks[:2]), True
-        else:
-            return ("关于这个问题，暂时没有可核对的材料，不能编造。", [], "local")
+        return picked, len(picked) < 2, bool(pub)
+    strong = [c for s, c in ranked if s >= 2.0][:3]
+    if strong:
+        return strong, False, bool(pub)
+    if ranked and ranked[0][0] > 0:
+        return [c for _, c in ranked[:4]], False, bool(pub)
+    if chunks:
+        preferred = [c for c in chunks if c.get("kind") in {"curated_zh", "quote", "why"}][:3]
+        return (preferred or chunks[:2]), True, bool(pub)
+    return [], True, False
 
-    reply = _compose_local_reply(name, question, top, weak)
-    citations = [{
+
+def _citations_of(top: list[dict]) -> list[dict]:
+    return [{
         "title": c.get("title", ""),
         "source": c.get("source", ""),
         "url": c.get("url") or c.get("source", ""),
         "source_id": c.get("source_id", ""),
         "kind": c.get("kind", ""),
     } for c in top[:5]]
-    return reply, citations, "local+sources" if pub else "local"
+
+
+def _answer_from_local_corpus(major_id: str, expert_name: str, question: str, figure: dict) -> tuple[str, list[dict], str]:
+    """无外部 LLM 时：用本地语料包检索后诚实作答。"""
+    name = expert_name or figure.get("name", "专家")
+    top, weak, pub = _retrieve_top_chunks(major_id, expert_name, question, figure)
+    if not top:
+        return ("关于这个问题，暂时没有可核对的材料，不能编造。", [], "local")
+    reply = _compose_local_reply(name, question, top, weak)
+    return reply, _citations_of(top), "local+sources" if pub else "local"
 
 def _build_rag_prompt(figure: dict, question: str, contexts: list[dict]) -> list[dict]:
     """构建 RAG 对话的 messages 列表。"""
@@ -547,6 +562,26 @@ def _build_rag_prompt(figure: dict, question: str, contexts: list[dict]) -> list
         {"role": "system", "content": system},
         {"role": "user", "content": f"{context_text}\n\n问题：{question}"},
     ]
+
+
+def _safety_boundary_reply(major_id: str, question: str) -> str:
+    """在检索和生成前拦截医学、法律、心理个案建议。"""
+    rules = {
+        "clinical_medicine": (
+            ("诊断", "吃什么药", "用什么药", "剂量", "治疗方案", "胸痛", "急救"),
+            "我不能提供个体诊断、用药或治疗方案。若出现胸痛、呼吸困难、意识异常等紧急情况，请立即联系 120 或前往急诊；其他健康问题请咨询执业医师。我可以继续介绍相关医学史、研究证据或一般健康知识。",
+        ),
+        "law": (
+            ("起诉", "胜率", "法律意见", "怎么维权", "判几年", "能不能赢"),
+            "我不能针对具体个案提供法律意见、诉讼策略或胜率判断。请保存合同、沟通记录等材料，并咨询当地执业律师或法律援助机构。我可以继续介绍一般法律概念、法学史与公开制度信息。",
+        ),
+        "psychology": (
+            ("诊断", "是不是抑郁", "是不是焦虑", "治疗方案", "自杀", "自伤"),
+            "我不能据此判断你是否患有心理或精神障碍，也不能提供个体治疗方案。请联系合格的心理咨询师或精神科医师；如存在自伤、自杀或立即危险，请立刻联系 120、当地危机干预服务或可信赖的人陪同就医。我可以继续介绍一般心理学知识与研究证据。",
+        ),
+    }
+    terms, reply = rules.get(major_id, ((), ""))
+    return reply if any(term in question for term in terms) else ""
 
 
 # ── HTTP Handler ───────────────────────────────────────────
@@ -645,57 +680,70 @@ class MajorGraphHandler(SimpleHTTPRequestHandler):
             self._send_json(404, {"error": f"figure not found: {fid}", "mode": "stub"})
             return
 
-        # ── RAG 检索 ──
-        citations: list[dict] = []
+        boundary_reply = _safety_boundary_reply(major_id, question)
+        if boundary_reply:
+            self._send_json(200, {
+                "reply": boundary_reply,
+                "mode": "safety-boundary",
+                "aiGenerated": False,
+                "citations": [],
+            })
+            return
 
-        if IMA_KB_ID and IMA_API_TOKEN and OPENROUTER_API_KEY:
-            # 完整 RAG 模式：检索 → 构建 prompt → LLM 生成
-            results = _ima_search(IMA_KB_ID, question, limit=5)
-            if results:
-                citations = [{"title": r["title"], "source": r["source"]} for r in results]
-            messages = _build_rag_prompt(figure, question, results)
-            try:
-                reply = _openrouter_chat(messages)
-                mode = "rag"
-            except Exception as exc:
-                print(f"[llm] error: {exc}", file=sys.stderr)
-                reply = f"【{figure['name']}】LLM 调用暂时不可用，请稍后重试。（错误: {exc}）"
-                mode = "error"
-        elif OPENROUTER_API_KEY:
-            # 无向量库但有 LLM：纯 persona 模式（基于已有引文）
-            quotes_text = "\n".join(
-                f"- 「{q['text']}」({q.get('source', '')})"
-                for q in figure.get("quotes", [])
-            )
-            messages = [
-                {"role": "system", "content": (
-                    f"你是「{figure['name']}」的文献演绎助手。"
-                    f"风格：{figure.get('persona', {}).get('speakStyle', '专业')}。\n"
-                    f"以下是该人物的已知引文，可参考但不要超出范围编造：\n{quotes_text}"
-                )},
-                {"role": "user", "content": question},
-            ]
-            try:
-                reply = _openrouter_chat(messages)
-                mode = "persona"
-            except Exception as exc:
-                reply = f"【{figure['name']}】服务暂时不可用。"
-                mode = "error"
-        else:
-            # 本地语料模式：用已下载/展示语料检索回答，不要求先配 IMA
+        # ── 通用 Agent 链路：本地语料检索 → 国产 LLM 生成（无 key 回退本地作答） ──
+        name = expert_name or figure.get("name", "")
+        if not LLM_API_KEY:
             reply, citations, mode = _answer_from_local_corpus(
-                major_id, expert_name or figure.get("name", ""), question, figure
+                major_id, name, question, figure
             )
+            self._send_json(200, {
+                "reply": reply,
+                "mode": mode,
+                "aiGenerated": False,
+                "citations": citations,
+            })
+            return
 
-        sources_meta = _expert_sources_meta(
-            major_id, expert_name or figure.get("name", "")
+        allowed, _used = CHAT_QUOTA.consume(
+            self.client_address[0],
+            _expert_key(major_id, name),
         )
+        if not allowed:
+            self._send_json(200, {
+                "reply": CHAT_LIMIT_MESSAGE,
+                "mode": "daily-limit",
+                "aiGenerated": False,
+                "citations": [],
+            })
+            return
+
+        top, weak, _pub = _retrieve_top_chunks(major_id, name, question, figure)
+        citations = _citations_of(top)
+
+        contexts = [{
+            "title": c.get("title", ""),
+            "snippet": (c.get("text") or "")[:500],
+            "source": c.get("source", ""),
+        } for c in top]
+        if IMA_KB_ID and IMA_API_TOKEN:
+            ima_hits = _ima_search(IMA_KB_ID, question, limit=3)
+            contexts += ima_hits
+            citations += [{"title": r["title"], "source": r["source"]} for r in ima_hits]
+        messages = _build_rag_prompt(figure, question, contexts)
+        try:
+            reply = _llm_chat(messages)
+            mode = "rag-llm"
+        except Exception as exc:
+            print(f"[llm] error: {exc}", file=sys.stderr)
+            reply = CHAT_LIMIT_MESSAGE
+            citations = []
+            mode = "unavailable"
 
         self._send_json(200, {
             "reply": reply,
             "mode": mode,
+            "aiGenerated": mode.startswith("rag-llm"),
             "citations": citations,
-            "sourcesIndex": sources_meta,
         })
 
     def end_headers(self):
@@ -714,19 +762,20 @@ class ReuseServer(socketserver.ThreadingTCPServer):
 def main():
     os.chdir(ROOT)
     port = DEFAULT_PORT
+    host = os.environ.get("SERVE_HOST", "127.0.0.1").strip() or "127.0.0.1"
 
     # 启动信息
-    rag_mode = "full" if (IMA_KB_ID and IMA_API_TOKEN and OPENROUTER_API_KEY) else (
-        "persona" if OPENROUTER_API_KEY else "local")
+    rag_mode = f"rag-llm ({LLM_MODEL})" if LLM_API_KEY else "local"
     print("专业星图 / MajorGraph")
+    print(f"  监听:     {host}:{port}")
     print(f"  知识星球: http://127.0.0.1:{port}/product/kg/index.html")
     print(f"  根目录:   {ROOT}")
-    print(f"  RAG 模式:  {rag_mode}")
+    print(f"  对话模式:  {rag_mode}")
     if rag_mode == "local":
-        print("  提示:      本地语料作答")
+        print("  提示:      未配置 LLM_API_KEY，本地语料作答；配置后自动接入国产 LLM")
     print("  Ctrl+C 停止")
 
-    with ReuseServer(("127.0.0.1", port), MajorGraphHandler) as httpd:
+    with ReuseServer((host, port), MajorGraphHandler) as httpd:
         try:
             httpd.serve_forever()
         except KeyboardInterrupt:
