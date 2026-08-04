@@ -1,0 +1,373 @@
+{
+  "root": "environment",
+  "id": "environment",
+  "name": "环境科学与工程类",
+  "code": "0825",
+  "district": "生态、污染、治理",
+  "color": "#7edb9a",
+  "intro": "环境科学与工程研究生态系统、污染路径、监测与治理。喜欢自然或认同环保很有价值，但环保态度不等于对采样、计算、溯源和工程权衡等具体任务有兴趣。",
+  "subMajors": [
+    { "code": "082501", "name": "环境科学与工程", "note": "连接环境过程、监测评价与治理方案。" },
+    { "code": "082502", "name": "环境工程", "note": "聚焦污染控制设施、工艺与工程实施。" },
+    { "code": "082503", "name": "环境科学", "note": "研究环境过程、暴露风险与生态影响。" },
+    { "code": "082504", "name": "环境生态工程", "note": "面向生态系统保护、修复与工程协同。" }
+  ],
+  "coreAbilities": ["LOG", "PRA", "SPA", "MEM", "EMP"],
+  "weights": { "LOG": 3, "PRA": 3, "SPA": 3, "MEM": 2, "EMP": 2, "EXP": 1, "AES": 1, "PHY": 1 },
+  "abilityWeights": { "LOG": 3, "PRA": 3, "SPA": 3, "MEM": 2, "EMP": 2, "EXP": 1, "AES": 1, "PHY": 1 },
+  "assessment": {
+    "intro": "8 道通用题 + 24 道专项题，约 10 分钟。跟一名环境专业学生过一天：划边界、做采样、查污染、算物料、谈风险与治理。没有标准人格答案，请按你对具体任务的真实反应选择。",
+    "dayTitle": "环境专业学生的一天",
+    "sectionTitle": "环境专业学生的一天",
+    "questions": [
+      {
+        "id": "env1", "construct": "interest_activity", "majorDomain": "系统边界", "sourceIds": ["scct-interest", "research-foundation-environment-system-boundary"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "系统边界",
+        "time": "07:20 · 校门口 · 河道调查出发",
+        "scene": "老师让小组研究校园附近河段水质。面对地图，你最想先做哪件事？",
+        "hint": "环境问题先划系统边界；选你真正愿意投入的活动，不考环保态度。",
+        "options": [
+          { "t": "标出上游、支流、排口和取水点，先定研究范围", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "边界先行——你愿意先决定哪些过程必须纳入系统。" },
+          { "t": "查近几年水质记录，找季节变化和异常时段", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "历史线索能帮你避免把一次观测当成全部。" },
+          { "t": "准备采样瓶、标签和记录表，确认设备齐全", "scores": { "PRA": 3 }, "fit": 3, "fb": "现场可靠性从一张清单和一个干净瓶子开始。" },
+          { "t": "先和沿河居民聊聊，听他们观察到的变化", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "地方经验能提供线索，但仍需与测量相互验证。" }
+        ]
+      },
+      {
+        "id": "env2", "construct": "interest_activity", "majorDomain": "采样设计", "sourceIds": ["scct-interest", "research-foundation-environment-sampling"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "采样兴趣",
+        "time": "08:10 · 河岸 · 布设采样点",
+        "scene": "河面看起来很干净，但小组仍要按方案采水。哪部分最能让你进入状态？",
+        "hint": "外观不能替代数据；容器处理与感官观察必须遵守具体方法和现场安全规范。",
+        "options": [
+          { "t": "按上中下游和左右岸布点，比较空间差异", "scores": { "SPA": 2, "PRA": 1 }, "fit": 3, "fb": "你在用空间设计让样本代表一段河，而非一个点。" },
+          { "t": "按方法要求使用预处理容器、编号和计时，避免污染或破坏保存条件", "scores": { "PRA": 2, "MEM": 1 }, "fit": 3, "fb": "不同指标可能要求预清洗或预加保存剂，不能一律现场洗瓶。" },
+          { "t": "按安全规范记录水色、流速、天气和环境气味，不直接嗅闻未知样品", "scores": { "MEM": 2, "AES": 1 }, "fit": 2, "fb": "你愿意补齐现场语境，同时不把感官观察置于安全规范之上。" },
+          { "t": "负责拍照和采访，让调查过程更容易被人理解", "scores": { "EXP": 2, "EMP": 1 }, "fit": 1, "fb": "传播也是项目工作，但它和亲手采样是不同兴趣。" }
+        ]
+      },
+      {
+        "id": "env3", "construct": "interest_activity", "majorDomain": "污染溯源", "sourceIds": ["scct-interest", "research-foundation-environment-source-tracing"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "污染溯源",
+        "time": "09:30 · 实验室 · 异常数据出现",
+        "scene": "一个点位的氨氮突然升高。你最愿意接手哪项追查？",
+        "hint": "溯源需要把空间、时间、物质与人类活动拼成证据链。",
+        "options": [
+          { "t": "把异常点与排水管网、养殖区和降雨记录叠在一起", "scores": { "SPA": 2, "LOG": 2 }, "fit": 3, "fb": "多层证据叠合，能把嫌疑来源从一大片缩到少数几个。" },
+          { "t": "复测样品并核对空白样、标准样，先排除测量问题", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "先确认异常是真的，再解释它为什么发生。" },
+          { "t": "查不同来源可能留下的化学指纹和典型比例", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "你喜欢让物质特征替来源作证。" },
+          { "t": "联系相关单位补充生产与排放时段信息", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "沟通能补齐数据缺口，但结论仍要由多项证据支持。" }
+        ]
+      },
+      {
+        "id": "env4", "construct": "interest_activity", "majorDomain": "质量守恒", "sourceIds": ["scct-interest", "research-foundation-environment-mass-balance"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "质量守恒",
+        "time": "10:40 · 工程原理课 · 画物料图",
+        "scene": "老师给出一座小型污水站：进水、出水、污泥和挥发损失都有数据。你对哪项最有兴趣？",
+        "hint": "质量守恒追问污染物从哪里来、到哪里去、有没有漏项。",
+        "options": [
+          { "t": "画出输入、输出和积累，检查总量能否闭合", "scores": { "LOG": 3, "SPA": 1 }, "fit": 3, "fb": "守恒式像一盏灯，能照出系统里遗漏的去向。" },
+          { "t": "用表格逐项换算单位，找出数量级不对的数", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "单位与数量级是工程计算最朴素的防错网。" },
+          { "t": "研究污泥最终如何处理，别把污染从水转到土里", "scores": { "SPA": 2, "EMP": 1 }, "fit": 3, "fb": "你没有把处理设施出口误当成污染物的终点。" },
+          { "t": "把流程图整理得直观，让全组一眼看懂", "scores": { "AES": 2, "EXP": 1 }, "fit": 2, "fb": "清楚的图能让复杂物料路径变成共同语言。" }
+        ]
+      },
+      {
+        "id": "env5", "construct": "interest_activity", "majorDomain": "生命周期评价", "sourceIds": ["scct-interest", "research-foundation-environment-lifecycle"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "全生命周期",
+        "time": "11:50 · 食堂 · 可降解餐盒讨论",
+        "scene": "同学说换成“可降解餐盒”就一定更环保。你最想继续追问什么？",
+        "hint": "全生命周期要看原料、制造、运输、使用和末端条件。",
+        "options": [
+          { "t": "原料种植、加工和运输各用了多少能量与水", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "你把镜头从餐桌拉回了供应链上游。" },
+          { "t": "本地有没有匹配的工业堆肥设施和分类系统", "scores": { "PRA": 2, "SPA": 1 }, "fit": 3, "fb": "材料性能只有放进真实末端系统里才有意义。" },
+          { "t": "和普通餐盒相比，哪些影响指标更高、哪些更低", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "生命周期判断通常不是单一的好与坏，而是影响之间的转移。" },
+          { "t": "怎样把这些条件讲清，避免一句口号替代比较", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "你愿意把复杂结论说清楚，又不把不确定性藏掉。" }
+        ]
+      },
+      {
+        "id": "env6", "construct": "interest_activity", "majorDomain": "任务兴趣边界", "sourceIds": ["scct-interest", "research-foundation-environment-attitude-boundary"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "态度与任务",
+        "time": "12:30 · 午休 · 认领下午工作",
+        "scene": "你很认同环境保护。下午四项工作只能选一项，哪项最让你愿意连续做两小时？",
+        "hint": "环保态度不等于任务兴趣；此题只看你愿意做哪种具体工作。",
+        "options": [
+          { "t": "清洗仪器并重复测定十二组样品", "scores": { "PRA": 2, "PHY": 1 }, "fit": 3, "fb": "你愿意承担重复而关键的测量劳动，这是任务兴趣信号。" },
+          { "t": "整理地图与监测数据，寻找污染扩散路径", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "你更容易被空间线索和机制推理吸引。" },
+          { "t": "访谈社区居民，梳理他们承受的影响与诉求", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "你偏好在人与环境的交界处工作。" },
+          { "t": "制作环保活动海报，号召更多同学参与", "scores": { "AES": 2, "EXP": 1 }, "fit": 1, "fb": "这是有价值的传播兴趣，但与监测和工程任务并不相同。" }
+        ]
+      },
+      {
+        "id": "env7", "construct": "self_efficacy", "majorDomain": "现场采样安全", "sourceIds": ["scct-self-efficacy", "research-foundation-environment-sampling"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "现场调整",
+        "time": "13:30 · 河岸 · 突遇降雨",
+        "scene": "刚到第二个点位就开始下雨，河道流量快速变化，临水作业风险上升。你更接近哪种做法？",
+        "hint": "现场自我效能首先包括识别危险、停止作业、撤离并报告，再讨论采样调整。",
+        "options": [
+          { "t": "立即停止临水作业、撤到安全位置并报告老师，再记录变化和重排方案", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你把人身安全置于样品进度之前，并在安全后保留研究记录。" },
+          { "t": "先按老师指令撤离，到安全位置后再一起核对现场预案", "scores": { "MEM": 2, "PRA": 1 }, "fit": 2, "fb": "服从现场指挥是可靠做法；下一步可练习主动识别并报告风险。" },
+          { "t": "暂停采样但留在岸边收设备，等确认雨势后再决定", "scores": { "PHY": 1, "PRA": 1 }, "fit": 1, "fb": "暂停方向正确，但流量快速变化时不应为设备继续停留在危险区域。" },
+          { "t": "趁雨还不大快速完成这个点位，再向老师汇报变化", "scores": { "EXP": 1, "MEM": 1 }, "fit": 0, "fb": "抢样会把进度置于现场安全之前，不应在风险上升时继续临水作业。" }
+        ]
+      },
+      {
+        "id": "env8", "construct": "self_efficacy", "majorDomain": "实验质量控制", "sourceIds": ["scct-self-efficacy", "research-foundation-environment-lab"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "实验排错",
+        "time": "14:10 · 实验室 · 标准曲线异常",
+        "scene": "仪器的标准曲线不稳定，组员都等着数据。你觉得自己能怎样推进？",
+        "hint": "观察面对实验失败时的可控感和排错策略。",
+        "options": [
+          { "t": "从试剂、移液、仪器状态到空白样逐项排查", "scores": { "LOG": 2, "PRA": 2 }, "fit": 3, "fb": "可分解的问题就可推进，你具备系统排错的信心。" },
+          { "t": "先重做一组最小标准序列，确认问题能否复现", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "最小验证能快速区分偶发波动与稳定故障。" },
+          { "t": "查仪器日志和前几组记录，寻找变化发生的时点", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "你会让历史记录参与诊断，而不是只盯眼前结果。" },
+          { "t": "请熟悉仪器的同学带着做一遍，再独立复现", "scores": { "EMP": 1, "PRA": 1 }, "fit": 2, "fb": "借助示范建立掌握感，是正常而有效的学习方式。" }
+        ]
+      },
+      {
+        "id": "env9", "construct": "self_efficacy", "majorDomain": "物料衡算", "sourceIds": ["scct-self-efficacy", "research-foundation-environment-mass-balance"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "计算信心",
+        "time": "14:50 · 自习区 · 守恒计算卡住",
+        "scene": "物料衡算的单位很多，算到一半发现输入输出差了一个数量级。你通常会？",
+        "hint": "环境工程需要计算，但效能感也可以来自可学习的检查方法。",
+        "options": [
+          { "t": "相信能找出问题，重新画边界并逐项核对单位", "scores": { "LOG": 3, "SPA": 1 }, "fit": 3, "fb": "你把大错误拆成边界、单位和数据三个可检查环节。" },
+          { "t": "先用极端值估算合理范围，再回头查公式", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "数量级估算是避免精确地算错的好工具。" },
+          { "t": "对照例题重做一遍，边做边标记不同之处", "scores": { "MEM": 2, "PRA": 1 }, "fit": 2, "fb": "你会用范例搭脚手架，掌握后再撤掉。" },
+          { "t": "目前信心一般，需要同伴一起核算才更稳", "scores": { "EMP": 1, "PHY": 1 }, "fit": 1, "fb": "当前信心低不等于学不会，它提示你需要更多练习证据。" }
+        ]
+      },
+      {
+        "id": "env10", "construct": "self_efficacy", "majorDomain": "不确定性表达", "sourceIds": ["scct-self-efficacy", "research-foundation-environment-uncertainty"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "不确定性表达",
+        "time": "15:20 · 小组讨论 · 数据有误差",
+        "scene": "不同重复样之间差异不小，你要向全组解释结果。你觉得自己能做到哪一步？",
+        "hint": "专业表达不是装作确定，而是说明误差、范围和限制。",
+        "options": [
+          { "t": "报告均值和波动范围，并区分测量误差与真实差异", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "你能把一个数字展开成它应有的置信边界。" },
+          { "t": "画出所有重复值，让大家直接看到离散程度", "scores": { "AES": 1, "EXP": 1, "LOG": 1 }, "fit": 3, "fb": "展示原始分布，能减少摘要数字制造的错觉。" },
+          { "t": "列出可能误差来源，并提出下一轮怎样缩小它们", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你会把不确定性变成下一步可执行的改进。" },
+          { "t": "能诚实说明现在拿不准，再请组员补充", "scores": { "EMP": 1, "EXP": 1 }, "fit": 2, "fb": "承认边界并邀请校正，是团队研究中的有效表达。" }
+        ]
+      },
+      {
+        "id": "env11", "construct": "self_efficacy", "majorDomain": "生命周期建模", "sourceIds": ["scct-self-efficacy", "research-foundation-environment-lifecycle"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "跨环节建模",
+        "time": "15:50 · 机房 · 生命周期作业",
+        "scene": "作业要求比较两种包装，从原料到废弃环节都要找数据。面对陌生数据库，你的开局是？",
+        "hint": "观察你组织跨环节信息与学习新工具的能力信念。",
+        "options": [
+          { "t": "先画生命周期流程，按环节列出需要的数据", "scores": { "SPA": 3, "LOG": 1 }, "fit": 3, "fb": "先搭骨架再找数，你能让复杂任务保持可见。" },
+          { "t": "找一个公开示例跑通，再替换成自己的材料", "scores": { "PRA": 2, "MEM": 1 }, "fit": 3, "fb": "最小可运行案例能快速建立工具掌握感。" },
+          { "t": "阅读数据库字段说明，先统一功能单位和口径", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "口径一致比数据数量更重要，你愿意先做基础工作。" },
+          { "t": "和组员分环节查找，最后一起处理接口差异", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "协作能扩展信息覆盖，但合并时仍要统一边界与口径。" }
+        ]
+      },
+      {
+        "id": "env12", "construct": "self_efficacy", "majorDomain": "风险沟通", "sourceIds": ["scct-self-efficacy", "research-foundation-environment-communication"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "公众沟通",
+        "time": "16:20 · 社区会议室 · 临时发言",
+        "scene": "居民问：“检测值没超标，为什么还有气味？”你没有现成讲稿。你觉得自己会怎样回应？",
+        "hint": "沟通能力包括区分标准、感知与风险，不要求即时给出确定答案。",
+        "options": [
+          { "t": "先确认他们闻到气味的时间地点，再解释两者口径不同", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "你先理解问题，再解释监测指标与感知并非一回事。" },
+          { "t": "能用生活类比说明检出、超标和健康风险的区别", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3, "fb": "你有把专业概念翻译成公共语言的信心。" },
+          { "t": "会展示监测时段和限制，并承诺补查气味来源", "scores": { "PRA": 1, "EXP": 1, "MEM": 1 }, "fit": 3, "fb": "说明证据边界并给出下一步，比简单否定感受更有效。" },
+          { "t": "目前会紧张，希望先由老师示范再尝试", "scores": { "MEM": 1, "PHY": 1 }, "fit": 1, "fb": "表达效能可以通过观察、演练和反馈逐步建立。" }
+        ]
+      },
+      {
+        "id": "env13", "construct": "outcome_expectation", "majorDomain": "监测与治理能力", "sourceIds": ["scct-outcome-expectations", "research-foundation-environment-monitoring"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "能力期待",
+        "time": "16:45 · 返校路上 · 想到四年后",
+        "scene": "如果完成四年环境专业训练，你最希望获得哪种能力？",
+        "hint": "结果期待影响投入，但没有哪种职业画面天然更高尚。",
+        "options": [
+          { "t": "从混乱监测数据中识别污染路径与关键机制", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3, "fb": "你期待获得读懂复杂环境系统的分析能力。" },
+          { "t": "把治理方案从计算、设备到运行真正落地", "scores": { "PRA": 3 }, "fit": 3, "fb": "你期待的是工程闭环，而不只是一份建议。" },
+          { "t": "向不同人清楚说明风险、证据和不确定性", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "你看重专业知识进入公共决策的翻译能力。" },
+          { "t": "能比较生态、成本和公平，不被单一指标带走", "scores": { "LOG": 1, "EMP": 1, "SPA": 1 }, "fit": 3, "fb": "你期待建立多目标判断，而不是寻找万能答案。" }
+        ]
+      },
+      {
+        "id": "env14", "construct": "outcome_expectation", "majorDomain": "职业任务", "sourceIds": ["scct-outcome-expectations", "research-foundation-environment-careers"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "工作图景",
+        "time": "17:10 · 学长分享会 · 职业去向",
+        "scene": "四种真实工作图景中，哪一种最让你愿意接受它的日常成本？",
+        "hint": "请同时想象成就与重复、现场、沟通等成本。",
+        "options": [
+          { "t": "监测与研究：长期采样、清数据，再解释环境变化", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "你愿意用长期证据换取对变化机制的理解。" },
+          { "t": "工程设计运行：调参数、查故障，让设施稳定达标", "scores": { "PRA": 2, "PHY": 1 }, "fit": 3, "fb": "你接受治理效果来自持续运行，而非一次性建成。" },
+          { "t": "规划与政策：比较方案并协调部门、企业和社区", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "你期待在证据与多方诉求之间推进决策。" },
+          { "t": "环境信息：做地图与数据产品，让污染更可见", "scores": { "SPA": 2, "AES": 1 }, "fit": 2, "fb": "你期待用可视化和信息工具连接公众与治理。" }
+        ]
+      },
+      {
+        "id": "env15", "construct": "outcome_expectation", "majorDomain": "治理成效", "sourceIds": ["scct-outcome-expectations", "research-foundation-environment-impact"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "影响期待",
+        "time": "17:40 · 校车上 · 项目复盘",
+        "scene": "一个治理项目完成后，哪种结果最能让你觉得专业投入值得？",
+        "hint": "结果可能是机制理解、稳定运行、风险降低或更公平的决策。",
+        "options": [
+          { "t": "找到主要污染来源，让后续措施不再盲目", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3, "fb": "减少错误归因，本身就是重要的专业价值。" },
+          { "t": "设施在不同负荷下都稳定运行，故障率下降", "scores": { "PRA": 2, "PHY": 1 }, "fit": 3, "fb": "你重视经得起日常运行检验的效果。" },
+          { "t": "高暴露人群的实际风险下降，并有持续监测", "scores": { "EMP": 2, "MEM": 1 }, "fit": 3, "fb": "你关注平均值之外谁真正获得了改善。" },
+          { "t": "公众能看懂数据，也知道结论有哪些限制", "scores": { "EXP": 2, "LOG": 1 }, "fit": 2, "fb": "信息透明且不过度承诺，是治理的重要成果。" }
+        ]
+      },
+      {
+        "id": "env16", "construct": "outcome_expectation", "majorDomain": "跨学科训练", "sourceIds": ["scct-outcome-expectations", "research-foundation-environment-learning-cost"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "训练预期",
+        "time": "18:10 · 晚饭 · 听到一句劝退",
+        "scene": "同学说环境专业要学化学、生物、工程计算、统计和政策，跨度太大。你怎么看？",
+        "hint": "考察你对跨学科收益与学习成本的现实预期。",
+        "options": [
+          { "t": "跨度是吸引力，但我会先把一条方法主线学扎实", "scores": { "LOG": 1, "MEM": 2 }, "fit": 3, "fb": "你既期待跨学科，也知道不能靠概念拼盘。" },
+          { "t": "能接受，因为真实环境问题本来就跨越多个环节", "scores": { "SPA": 2, "PHY": 1 }, "fit": 3, "fb": "你愿意为系统视角承担更宽的学习范围。" },
+          { "t": "我更期待选定监测、工程或政策中的一个方向深入", "scores": { "PRA": 2, "LOG": 1 }, "fit": 2, "fb": "先建立专长再协作，也是现实的成长路径。" },
+          { "t": "这让我犹豫，我需要先体验实验和计算再判断", "scores": { "PRA": 1, "EMP": 1 }, "fit": 1, "fb": "用体验校准预期，比只凭专业名称作决定更可靠。" }
+        ]
+      },
+      {
+        "id": "env17", "construct": "judgment", "majorDomain": "污染转移与系统边界", "sourceIds": ["research-foundation-environment-system-boundary", "research-foundation-environment-lifecycle"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "边界判断",
+        "time": "18:40 · 组会 · 方案看似完美",
+        "scene": "方案能让厂内废水达标，但会增加大量污泥外运。最合理的下一步是什么？",
+        "hint": "比较技术核算、合规处置、全链条追踪与沟通时限之间的取舍。",
+        "options": [
+          { "t": "把污泥运输、处理和最终去向纳入方案比较", "scores": { "SPA": 3, "LOG": 1 }, "fit": 3, "fb": "扩大边界后，才能判断它是治理还是污染转移。" },
+          { "t": "先确认污泥产生量与成分，再评估处置路线", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "数量和性质决定后续风险，测清再选路线。" },
+          { "t": "先锁定有资质处置单位并建立转移联单，再补做全生命周期比较", "scores": { "MEM": 1, "PRA": 2 }, "fit": 2, "fb": "合规追踪能控制去向，但仍不能替代方案层面的污染转移比较。" },
+          { "t": "先向各方披露水污染下降与固废增加，请求补充核算后再定方案", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "透明沟通和延后决策较稳妥，后续仍需完成数量、成分和去向核算。" }
+        ]
+      },
+      {
+        "id": "env18", "construct": "judgment", "majorDomain": "风险评估", "sourceIds": ["research-foundation-environment-risk", "research-foundation-environment-uncertainty"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "风险判断",
+        "time": "19:10 · 组会 · 低浓度检出",
+        "scene": "水样检出一种新污染物，浓度很低，但毒性资料有限。怎样表述最合适？",
+        "hint": "比较事实陈述、暴露评估、类比证据与预防行动的证据强度。",
+        "options": [
+          { "t": "说明已检出、现有浓度与证据缺口，建议持续监测", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你把事实、未知和行动建议分开了。" },
+          { "t": "结合暴露途径、频率和敏感人群做分层评估", "scores": { "LOG": 2, "EMP": 1 }, "fit": 3, "fb": "风险取决于危害与暴露，且不同人群并不相同。" },
+          { "t": "说明目前浓度较低，先等待毒性资料更新，同时保留复测计划", "scores": { "EXP": 1, "PHY": 1 }, "fit": 1, "fb": "避免夸大是合理的，但仅凭低浓度等待可能遗漏暴露途径和敏感人群。" },
+          { "t": "参考结构相近物质设置临时筛查线，并明确它只是保守代理", "scores": { "PRA": 1, "LOG": 1 }, "fit": 2, "fb": "代理阈值可支持临时筛查，但必须披露不确定性并继续补充证据。" }
+        ]
+      },
+      {
+        "id": "env19", "construct": "judgment", "majorDomain": "污染溯源", "sourceIds": ["research-foundation-environment-source-tracing", "research-foundation-environment-uncertainty"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "溯源判断",
+        "time": "19:40 · 数据汇总 · 两条线索冲突",
+        "scene": "地图显示异常点靠近工厂，但污染物比例更像生活污水。你会怎样下结论？",
+        "hint": "比较怎样把邻近、化学指纹、传输路径与补充采样组合成可检验假设。",
+        "options": [
+          { "t": "暂列多个假设，补采上游、排口和支流样品验证", "scores": { "LOG": 3, "PRA": 1 }, "fit": 3, "fb": "冲突证据不是麻烦，而是设计下一轮采样的依据。" },
+          { "t": "核对管网、流向和排放时段，看路径是否连得上", "scores": { "SPA": 2, "MEM": 1 }, "fit": 3, "fb": "来源必须通过传输路径和时间关系才能到达异常点。" },
+          { "t": "把工厂列为优先核查假设，先补测其排口与异常点之间的路径", "scores": { "SPA": 1, "PRA": 1 }, "fit": 2, "fb": "用邻近关系安排核查顺序可以，但不能提前写成来源结论。" },
+          { "t": "把生活污水列为优先假设，再检验混合来源是否改变了化学比例", "scores": { "LOG": 1, "MEM": 1 }, "fit": 2, "fb": "指纹可以排序假设，同时保留混合与传输变化的可能。" }
+        ]
+      },
+      {
+        "id": "env20", "construct": "judgment", "majorDomain": "成本与公平", "sourceIds": ["research-foundation-environment-cost-fairness", "research-foundation-environment-governance"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "成本公平",
+        "time": "20:10 · 模拟听证 · 治理预算有限",
+        "scene": "两个方案减排总量相近：A 更便宜但改善主要在低暴露区；B 更贵但能显著降低学校周边暴露。怎样比较？",
+        "hint": "比较证据完整度、预算约束、敏感人群保护和补偿措施的组合。",
+        "options": [
+          { "t": "同时列出单位减排成本、暴露降低和受益人群", "scores": { "LOG": 2, "EMP": 1, "SPA": 1 }, "fit": 3, "fb": "你让效率与分配后果进入同一张决策表。" },
+          { "t": "优先核实学校周边暴露与健康风险差异有多大", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "公平判断也需要可靠的暴露和风险证据。" },
+          { "t": "倾向 A，同时为学校周边增加定向监测与局部减排措施", "scores": { "PRA": 2, "LOG": 1 }, "fit": 2, "fb": "组合方案兼顾预算，但需核算局部措施能否真正补足暴露差距。" },
+          { "t": "倾向 B，并把额外成本、资金来源和分阶段实施方案一并说明", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "优先敏感人群有依据；公开成本与实施路径能让取舍更可审查。" }
+        ]
+      },
+      {
+        "id": "env21", "construct": "supports_barriers", "majorDomain": "学习支持", "sourceIds": ["scct-supports-barriers", "research-foundation-environment-training"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "现实盘点",
+        "time": "20:40 · 宿舍 · 课程表摊开",
+        "scene": "想到环境专业的实验、计算和现场调查，你当前最需要哪种支持？",
+        "hint": "支持与障碍用于生成探索建议，不计入专业契合分。",
+        "options": [
+          { "t": "补化学和统计基础，减少进入专业课后的陌生感", "scores": {}, "fit": 0, "fb": "可先用入门课程和小练习建立基础，不必等到全部准备好。" },
+          { "t": "获得一次实验室或监测站体验，确认自己是否喜欢日常任务", "scores": {}, "fit": 0, "fb": "短期真实体验最适合检验任务兴趣，而非只看专业介绍。" },
+          { "t": "找到能一起做项目、互相核对数据的同伴", "scores": {}, "fit": 0, "fb": "协作支持能降低初学阶段的排错与坚持成本。" },
+          { "t": "了解实习、就业与地区机会，减少对路径的不确定", "scores": {}, "fit": 0, "fb": "访谈在读学生和从业者，有助于把模糊担心变成可比较信息。" }
+        ]
+      },
+      {
+        "id": "env22", "construct": "supports_barriers", "majorDomain": "机会与安全支持", "sourceIds": ["scct-supports-barriers", "research-foundation-environment-access"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "机会障碍",
+        "time": "21:00 · 电话 · 家庭讨论",
+        "scene": "家人支持你关心环境，但担心外地实习成本和现场工作的安全。哪种支持最能帮助你继续探索？",
+        "hint": "现实约束不说明能力高低，应转化为信息、资源与替代体验。",
+        "options": [
+          { "t": "一起查实习地点、费用、安全规范和补助，再做预算", "scores": {}, "fit": 0, "fb": "把担心拆成可核实项目，才能判断哪些障碍真实存在。" },
+          { "t": "先参加本地监测、实验室开放日或线上数据项目", "scores": {}, "fit": 0, "fb": "替代体验也能提供任务兴趣证据，并降低初次尝试成本。" },
+          { "t": "请老师或学长向家人介绍不同岗位的工作条件", "scores": {}, "fit": 0, "fb": "可信的一手信息能减少把所有环境岗位想成同一种工作的误解。" },
+          { "t": "把担心记下来，等拿到具体机会时再逐项评估", "scores": {}, "fit": 0, "fb": "暂缓不等于回避；设定复查节点能避免问题被无限搁置。" }
+        ]
+      },
+      {
+        "id": "env23", "construct": "ethics_boundary", "majorDomain": "数据伦理", "sourceIds": ["research-foundation-environment-ethics", "research-foundation-environment-uncertainty"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "数据边界",
+        "time": "21:30 · 宿舍 · 汇报前夜",
+        "scene": "有一个异常高值会让结论很难解释，组员建议先删掉让图更整齐。你会怎样处理？",
+        "hint": "比较质量核查、暂缓使用、敏感性分析与事后规则的可追溯性。",
+        "options": [
+          { "t": "核查采样、仪器和录入记录，有预设依据才处理并披露", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "异常值可以处理，但理由、规则和影响都要可追溯。" },
+          { "t": "保留原值，同时报告含与不含该值的敏感性结果", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "并列结果能让读者看到单个观测对结论的影响。" },
+          { "t": "先隔离标记为待核查，当前只报告不含它的临时结果和影响范围", "scores": { "PRA": 1, "MEM": 1 }, "fit": 2, "fb": "暂缓使用可以支持按时汇报，但必须明确临时状态并完成后续核查。" },
+          { "t": "小组事后约定统一阈值后删除，并在方法里披露这一决定", "scores": { "EMP": 1, "EXP": 1 }, "fit": 1, "fb": "披露优于隐瞒，但看过结果后制定阈值仍可能让规则迁就结论。" }
+        ]
+      },
+      {
+        "id": "env24", "construct": "ethics_boundary", "majorDomain": "证据与角色边界", "sourceIds": ["research-foundation-environment-ethics", "research-foundation-environment-cost-fairness"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "角色边界",
+        "time": "22:00 · 熄灯前 · 收到私信",
+        "scene": "居民私信问：“你们的数据能不能证明附近工厂一定导致我家人生病？”作为学生项目成员，你会怎样回应？",
+        "hint": "学生不收集个体病史、不判断个体病因；比较证据说明、升级回复与正规转介的完整度。",
+        "options": [
+          { "t": "说明数据能回答什么、不能证明个体病因，转交老师统一回复并建议正规健康服务", "scores": { "EXP": 2, "EMP": 1, "LOG": 1 }, "fit": 3, "fb": "你没有收集个体病史，同时完成证据限度说明、升级和健康转介。" },
+          { "t": "先回应其担忧，不询问家人病史，把问题匿名转交老师和项目负责人", "scores": { "EMP": 2, "PRA": 1 }, "fit": 3, "fb": "你减少敏感信息收集并回到正式回复渠道。" },
+          { "t": "发送带口径说明的公开检测结果，并建议向正规健康服务咨询个体问题", "scores": { "MEM": 1, "EXP": 1 }, "fit": 2, "fb": "公开信息和转介较安全，但还应明确有限环境数据不能完成个体归因。" },
+          { "t": "征得同意后收集最少的症状和就诊信息，再整理给老师判断", "scores": { "EMP": 1, "PRA": 1 }, "fit": 0, "fb": "即使征得同意，学生项目成员也不应为病因判断收集个体病史；应直接升级并转介。" }
+        ]
+      }
+    ]
+  },
+  "mastersPreview": {
+    "title": "这一天里，你遇到了他们",
+    "note": "以下人物姓名来自环境专业知识星球 showcase；文案为角色与工作的概述，不作为引文。",
+    "items": [
+      { "ability": "LOG", "name": "蕾切尔·卡森", "line": "把污染证据与生态风险带入公共讨论，提醒人们追问技术后果。" },
+      { "ability": "SPA", "name": "洛夫洛克", "line": "从地球系统尺度理解环境过程，代表跨边界的整体视角。" },
+      { "ability": "PRA", "name": "麦克哈格", "line": "把生态信息转化为叠图分析，使环境证据进入规划实践。" },
+      { "ability": "EMP", "name": "格罗·布伦特兰", "line": "连接当代需求与后代机会，强调发展决策的时间公平。" },
+      { "ability": "MEM", "name": "王如松", "line": "以城市生态研究连接复杂城市系统与中国治理语境。" },
+      { "ability": "EXP", "name": "马军", "line": "通过环境信息公开与污染地图，让数据参与公众治理。" },
+      { "ability": "AES", "name": "埃莉诺·奥斯特罗姆", "line": "研究公共资源的共同治理，展示制度安排的多样性。" },
+      { "ability": "PHY", "name": "曲格平", "line": "长期参与中国环境制度建设，体现治理工作的持续投入。" }
+    ]
+  },
+  "hiddenIdentities": [
+    {
+      "id": "boundary_mapper", "tag": "Boundary Mapper", "name": "边界绘图师",
+      "verdict": "你总会先问系统从哪里开始、到哪里结束，也警惕污染只是换了一个出口。",
+      "trigger": { "answers": { "env1": [0], "env17": [0] }, "minAbility": { "SPA": 5 } }
+    },
+    {
+      "id": "source_tracker", "tag": "Source Tracker", "name": "污染寻踪者",
+      "verdict": "异常值不会让你急着指认来源；你会沿空间、时间与物质指纹把证据链补齐。",
+      "trigger": { "answers": { "env3": [0, 1, 2], "env19": [0, 1] }, "minAbility": { "LOG": 6 } }
+    },
+    {
+      "id": "fairness_balancer", "tag": "Fairness Balancer", "name": "公平权衡者",
+      "verdict": "你不仅看减排总量，也会追问成本由谁承担、改善落在谁身上。",
+      "trigger": { "answers": { "env15": [2], "env20": [0, 1] }, "minAbility": { "EMP": 4 } }
+    }
+  ],
+  "result": {
+    "scoreFramework": {
+      "note": "整体契合度按核心能力 60% + 场景倾向 40% 计算，并在本题库可实现区间内映射到 50—100；支持与障碍题不计分。测评是探索工具，不替代志愿决策或专业咨询。",
+      "bands": [
+        { "min": 75, "label": "强任务兴趣信号", "tone": "你对监测、推理与治理权衡表现出持续偏好；建议用真实实验或项目继续复核。" },
+        { "min": 55, "label": "值得探索", "tone": "你与部分环境专业任务有较好连接，可比较科学、工程、生态与政策方向。" },
+        { "min": 35, "label": "选择性探索", "tone": "你的兴趣集中在部分环节，建议体验采样、计算或沟通任务后再判断。" },
+        { "min": 0, "label": "当前任务信号较弱", "tone": "当前回答未显示稳定的环境专业任务兴趣；这不否定你的环保态度或可培养能力。" }
+      ]
+    },
+    "typeLabels": {
+      "LOG": "分析型 · 你重视守恒、证据与因果边界",
+      "PRA": "实作型 · 你愿意采样、排错并让设施运行",
+      "SPA": "系统型 · 你能看见跨空间与生命周期的联系",
+      "MEM": "积累型 · 你靠记录、标准与长期数据建立判断",
+      "EMP": "公平型 · 你留意风险和收益落在谁身上",
+      "EXP": "沟通型 · 你能解释风险而不过度承诺",
+      "AES": "呈现型 · 你善于让复杂环境信息清晰可见",
+      "PHY": "续航型 · 你能承受现场与长期监测的节奏"
+    },
+    "letterTemplate": "亲爱的{name}：\n\n今日身份是「{identityName}」：{verdict}\n\n与环境科学与工程类的任务契合度：{score} 分（{bandLabel}）。{bandTone}\n\n最亮的能力是「{topAbilityName}」。{topAbilityLine}\n\n契合：{fitPoints}。\n待加强：{gapPoints}。\n\n环保态度不等于专业任务兴趣；如果今天划边界、做采样、追污染和谈权衡的节奏让你愿意继续，去知识星球认识把这些问题做深的人。\n\n——生态、污染、治理"
+  },
+  "evidence": [
+    { "tag": "SCCT", "ref": "Lent & Brown (2019). Social cognitive career theory at 25.", "use": "以领域具体的兴趣、自我效能、结果期待、支持与障碍组织试测题。" },
+    { "tag": "兴趣效度边界", "ref": "de Vries, Meeter & Huizinga (2024), DOI: 10.1016/j.edurev.2024.100619.", "use": "兴趣一致性是正向但较小的预测因素，结果只用于探索。" },
+    { "tag": "专业骨架", "ref": "docs/RESEARCH_FOUNDATION.md §3–4.", "use": "系统边界、采样、质量守恒、风险、治理权衡及 6/6/4/4/2/2 构念配比。" },
+    { "tag": "内容边界", "ref": "docs/RESEARCH_FOUNDATION.md §4.", "use": "24 题均标记为试测待专家复核，不冒充已验证量表。" },
+    { "tag": "人物来源", "ref": "content/major_atlas/showcase.json#environment.", "use": "mastersPreview 仅采用环境 showcase 已列人物姓名，不使用未核验引文。" }
+  ]
+}

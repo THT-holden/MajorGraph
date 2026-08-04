@@ -1,0 +1,368 @@
+{
+  "id": "psychology",
+  "name": "心理学类",
+  "code": "0711",
+  "district": "心智、行为、测量",
+  "color": "#ff9bb3",
+  "intro": "心理学用可观察、可检验的方法研究心智与行为，不是读心术。本试测只帮助探索专业兴趣，不作临床诊断，也不替代心理咨询或志愿决策。",
+  "subMajors": [
+    { "code": "071101", "name": "心理学", "note": "研究认知、发展、人格、社会互动及其科学测量。" },
+    { "code": "071102", "name": "应用心理学", "note": "把心理学方法用于教育、组织、健康与社会服务等情境。" }
+  ],
+  "coreAbilities": ["LOG", "EMP", "EXP", "MEM", "PRA"],
+  "abilityWeights": { "SPA": 1, "AES": 0, "PRA": 2, "EXP": 2, "LOG": 3, "EMP": 3, "MEM": 2, "PHY": 1 },
+  "assessment": {
+    "intro": "8 道通用题 + 24 道专项题，约 10 分钟。跟一名心理学学生过一天：把概念变成变量，设计实验与调查，判断证据并守住伦理边界。没有读心或诊断任务，请按第一直觉选择。",
+    "dayTitle": "心理学学生的一天",
+    "sectionTitle": "心理学学生的一天",
+    "questions": [
+      {
+        "id": "psy1", "construct": "interest_activity", "majorDomain": "变量操作化", "sourceIds": ["research-foundation-psychology", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "概念落地",
+        "time": "08:00 · 研究方法课 · 讨论“压力”",
+        "scene": "老师问怎样把“考试压力”变成可以研究的变量。哪项最让你想继续做？",
+        "hint": "心理学先定义如何观察与测量，而不是猜别人心里在想什么。",
+        "options": [
+          { "t": "比较自评量表、心率与行为表现分别测到了什么", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你在拆概念与指标，这正是操作化的起点。" },
+          { "t": "先收集同学对压力的日常描述，再归纳维度", "scores": { "EMP": 2, "MEM": 1 }, "fit": 2, "fb": "你愿意先听经验，再决定怎样测量。" },
+          { "t": "画出压力可能影响睡眠和成绩的关系图", "scores": { "SPA": 2, "LOG": 1 }, "fit": 2, "fb": "关系图能帮助提出可检验的问题。" },
+          { "t": "找一份现成量表，先了解它的适用人群", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "量表不能只看名字，适用条件同样重要。" }
+        ]
+      },
+      {
+        "id": "psy2", "construct": "interest_activity", "majorDomain": "实验设计", "sourceIds": ["research-foundation-psychology", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "实验兴趣",
+        "time": "09:00 · 实验室 · 注意力研究",
+        "scene": "小组要研究手机提示音是否影响阅读。你最想负责哪一段？",
+        "hint": "实验关注变量控制、测量和可检验的比较。",
+        "options": [
+          { "t": "设计有提示音与无提示音的随机分组流程", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你对控制条件和公平比较有兴趣。" },
+          { "t": "把阅读材料和任务做成可运行的实验程序", "scores": { "PRA": 3 }, "fit": 3, "fb": "实验也需要把抽象方案落成稳定流程。" },
+          { "t": "观察参与者是否误解指令并改进说明", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "清楚的指令能减少无关误差。" },
+          { "t": "整理相关研究，比较别人怎样测注意力", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "文献能提醒你已有方法与已知局限。" }
+        ]
+      },
+      {
+        "id": "psy3", "construct": "interest_activity", "majorDomain": "调查设计", "sourceIds": ["research-foundation-psychology", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "调查兴趣",
+        "time": "10:00 · 图书馆 · 校园归属感调查",
+        "scene": "你要了解新生的校园归属感，哪项工作最能让你投入？",
+        "hint": "调查不是随便发问卷，抽样、题意和回应情境都会影响结果。",
+        "options": [
+          { "t": "推敲每道题是否清楚、是否暗示某种答案", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3, "fb": "你注意到措辞也会塑造数据。" },
+          { "t": "规划不同学院和年级怎样抽样更均衡", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3, "fb": "样本从哪里来，决定结论能走多远。" },
+          { "t": "做几次认知访谈，听参与者如何理解题目", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "先听人怎样理解问题，是改进量表的好办法。" },
+          { "t": "整理回收流程和匿名编号规则", "scores": { "PRA": 2, "MEM": 1 }, "fit": 2, "fb": "稳定、匿名的流程是可信调查的基础。" }
+        ]
+      },
+      {
+        "id": "psy4", "construct": "interest_activity", "majorDomain": "统计推断", "sourceIds": ["research-foundation-psychology", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "证据兴趣",
+        "time": "11:00 · 统计课 · 两组均值不同",
+        "scene": "屏幕上两组平均分有差异，你最想追问什么？",
+        "hint": "统计推断处理误差、不确定性与结论边界。",
+        "options": [
+          { "t": "差异有多大，置信区间有多宽", "scores": { "LOG": 3 }, "fit": 3, "fb": "你关心效应与不确定性，不只盯一个显著标记。" },
+          { "t": "样本量和缺失数据会不会改变结论", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "数据质量决定推断的地基。" },
+          { "t": "两组原始分布是什么样，是否有异常值", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "先看分布，能避免均值掩盖重要差异。" },
+          { "t": "这个结果对真实学习情境究竟意味着什么", "scores": { "EMP": 1, "EXP": 1 }, "fit": 2, "fb": "统计结论还需要回到具体情境解释。" }
+        ]
+      },
+      {
+        "id": "psy5", "construct": "interest_activity", "majorDomain": "行为观察", "sourceIds": ["research-foundation-psychology", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "观察编码",
+        "time": "13:30 · 观察室 · 小组合作录像",
+        "scene": "午后要分析一段小组合作录像，你更愿意做什么？",
+        "hint": "科学观察需要明确规则，不能把印象直接当事实。",
+        "options": [
+          { "t": "定义“打断”“回应”“协助”等可观察行为", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "清晰编码把模糊印象变成可核对记录。" },
+          { "t": "和同伴独立编码，再比较一致程度", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "独立编码能检验判断是否过度依赖个人感觉。" },
+          { "t": "记录情境细节，避免把沉默简单解释成冷漠", "scores": { "EMP": 2, "MEM": 1 }, "fit": 3, "fb": "谨慎解释能减少对人的武断标签。" },
+          { "t": "把行为随时间的变化画成清楚的图", "scores": { "SPA": 2, "AES": 1 }, "fit": 2, "fb": "可视化能帮助发现节奏与模式。" }
+        ]
+      },
+      {
+        "id": "psy6", "construct": "interest_activity", "majorDomain": "可重复性", "sourceIds": ["research-foundation-psychology", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "复核兴趣",
+        "time": "14:30 · 复现实验 · 结果没出现",
+        "scene": "你按论文方法复现实验，却没有得到原报告的效应。哪件事最吸引你？",
+        "hint": "未复现不等于谁失败了，它可能暴露条件、误差或报告差异。",
+        "options": [
+          { "t": "逐项核对材料、样本和分析流程的差别", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "系统核对能把争论变成可检查的问题。" },
+          { "t": "公开记录方法和结果，让别人也能复核", "scores": { "EXP": 2, "PRA": 1 }, "fit": 3, "fb": "透明报告比只保留漂亮结果更有科学价值。" },
+          { "t": "设计更大样本的后续研究检验稳定性", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你愿意用新证据处理不确定性。" },
+          { "t": "讨论哪些情境差异可能改变心理效应", "scores": { "EMP": 1, "SPA": 1 }, "fit": 2, "fb": "心理现象常受人群与情境影响。" }
+        ]
+      },
+      {
+        "id": "psy7", "construct": "self_efficacy", "majorDomain": "变量操作化", "sourceIds": ["research-foundation-psychology", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "方法信心",
+        "time": "15:00 · 小组任务 · 定义“孤独感”",
+        "scene": "面对“孤独感”这样抽象的概念，要交出一份可测试的变量定义时，你目前能做到哪一步？",
+        "hint": "请选择你当前可稳定完成的程度；借助支持完成也是效能形成的一部分。",
+        "options": [
+          { "t": "能独立查定义、区分相近概念，并提出两类可观察指标", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "你能把抽象概念推进到可检验的指标层面。" },
+          { "t": "有理论提纲时能写出初稿，再根据反馈修正含糊之处", "scores": { "PRA": 2, "MEM": 1 }, "fit": 2, "fb": "你能借助有限脚手架完成操作化。" },
+          { "t": "能区分孤独、独处和社交隔离，但选择指标时需要协助", "scores": { "SPA": 2, "LOG": 1 }, "fit": 2, "fb": "概念辨析已有基础，指标选择仍需更多练习证据。" },
+          { "t": "目前需要跟着完整示例做一遍，才有把握开始定义", "scores": { "EXP": 1, "EMP": 1 }, "fit": 1, "fb": "当前需要示范，不等于无法形成研究方法能力。" }
+        ]
+      },
+      {
+        "id": "psy8", "construct": "self_efficacy", "majorDomain": "实验与调查设计", "sourceIds": ["research-foundation-psychology", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "方案信心",
+        "time": "15:20 · 课程项目 · 从零定方案",
+        "scene": "没有现成模板，要研究睡前刷短视频与睡眠质量的关系。你目前有多大把握组织出可执行方案？",
+        "hint": "请选择你能独立或在有限支持下完成的程度，不考一次写出完美方案。",
+        "options": [
+          { "t": "能独立明确问题、选择调查或实验，并说明选择理由", "scores": { "LOG": 3 }, "fit": 3, "fb": "你对让研究问题领导方法选择已有稳定把握。" },
+          { "t": "借助方案模板能补齐变量、样本、流程和分析框架", "scores": { "PRA": 2, "SPA": 1 }, "fit": 2, "fb": "你能在结构支持下形成完整方案骨架。" },
+          { "t": "能负责预测试或其中一个环节，但整合完整方案需要组员协助", "scores": { "PRA": 2, "EMP": 1 }, "fit": 2, "fb": "你能完成明确子任务，整体设计效能仍在积累。" },
+          { "t": "目前需要老师逐步示范怎样从问题走到方法", "scores": { "MEM": 1, "EXP": 1 }, "fit": 1, "fb": "当前需要较多指导，是可改变的学习状态。" }
+        ]
+      },
+      {
+        "id": "psy9", "construct": "self_efficacy", "majorDomain": "统计推断", "sourceIds": ["research-foundation-psychology", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "统计信心",
+        "time": "15:40 · 数据分析 · 输出看不懂",
+        "scene": "统计软件输出很多陌生指标。若要在课堂上解释核心结果，你目前能做到哪一步？",
+        "hint": "软件能计算；这里观察你当前理解和解释结果的完成程度。",
+        "options": [
+          { "t": "能回到研究问题，解释主要指标、假设和结论边界", "scores": { "LOG": 3 }, "fit": 3, "fb": "你能把软件输出重新连接到研究问题。" },
+          { "t": "借助检查清单和教材能解释核心指标，复杂诊断需要复核", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "你能在有限支持下完成主要解释。" },
+          { "t": "能照教程复现分析，但暂时难以用自己的话说明结果", "scores": { "PRA": 2, "EXP": 1 }, "fit": 2, "fb": "操作已有起点，解释能力还需要更多练习。" },
+          { "t": "目前需要同学逐项带读，才能判断哪些输出与问题有关", "scores": { "EMP": 1, "MEM": 1 }, "fit": 1, "fb": "这反映当前支持需求，不是统计潜力的定论。" }
+        ]
+      },
+      {
+        "id": "psy10", "construct": "self_efficacy", "majorDomain": "量表偏差", "sourceIds": ["research-foundation-psychology", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "偏差识别",
+        "time": "16:00 · 问卷复盘 · 答案都很正面",
+        "scene": "一份助人意愿问卷几乎人人高分。面对这种结果，你目前能独立排查到哪一步？",
+        "hint": "高分可能真实，也可能受题目、样本或社会赞许影响；请选择当前完成程度。",
+        "options": [
+          { "t": "能独立提出题目措辞、样本和作答情境等假设，并设计核查", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你能把异常分布拆成多个可检验的偏差来源。" },
+          { "t": "借助偏差清单能检查主要来源，但比较方案需要老师确认", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "你能在方法提示下推进系统排查。" },
+          { "t": "能按访谈提纲了解参与者怎样理解题目，独立归因还不稳定", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "你能收集理解证据，下一步是把证据与偏差假设连接起来。" },
+          { "t": "能看出结果异常，但目前需要老师带着提出核查步骤", "scores": { "EMP": 1, "MEM": 1 }, "fit": 1, "fb": "识别异常已有起点，排查效能仍可通过示范建立。" }
+        ]
+      },
+      {
+        "id": "psy11", "construct": "self_efficacy", "majorDomain": "可重复性", "sourceIds": ["research-foundation-psychology", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "复现信心",
+        "time": "16:20 · 开放科学练习 · 整理材料",
+        "scene": "要让陌生同学只看你的记录复现实验，你目前能做到哪一步？",
+        "hint": "可重复性来自材料、流程、分析和版本记录。",
+        "options": [
+          { "t": "能独立整理材料、流程、匿名数据和分析说明，并请人试跑", "scores": { "PRA": 2, "MEM": 1 }, "fit": 3, "fb": "你能交付可实际检查的复现材料。" },
+          { "t": "按模板能补齐主要步骤和版本记录，发布前需要同伴复核", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "你能在标准支持下形成较完整记录。" },
+          { "t": "能把自己负责的材料写清，但整合数据与分析说明需要协助", "scores": { "PRA": 2, "EMP": 1 }, "fit": 2, "fb": "局部记录能力已形成，跨环节整合仍需积累。" },
+          { "t": "目前记录主要供自己使用，需要示范才能改成他人可复现的版本", "scores": { "PHY": 1, "EXP": 1 }, "fit": 1, "fb": "从私人笔记到公共记录需要训练，不代表不能掌握。" }
+        ]
+      },
+      {
+        "id": "psy12", "construct": "self_efficacy", "majorDomain": "科学沟通", "sourceIds": ["research-foundation-psychology", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "表达信心",
+        "time": "16:40 · 课堂汇报 · 面向非专业同学",
+        "scene": "你要向非专业同学解释“相关不等于因果”。面对五分钟课堂说明，你目前能做到哪一步？",
+        "hint": "请选择你当前能稳定完成的表达程度，同时保留证据边界。",
+        "options": [
+          { "t": "能不用讲稿讲清第三变量、反向因果，并回应一个追问", "scores": { "EXP": 3 }, "fit": 3, "fb": "你能独立把推断边界转成听众可理解的说明。" },
+          { "t": "借助一页关系图能讲清主要区别，追问时需要查证", "scores": { "SPA": 2, "LOG": 1 }, "fit": 2, "fb": "视觉脚手架能支持你完成核心表达。" },
+          { "t": "准备并演练过生活例子后能说明，但临场组织还不稳定", "scores": { "MEM": 2, "EXP": 1 }, "fit": 2, "fb": "你在准备充分时能完成任务，临场效能仍可训练。" },
+          { "t": "目前更有把握与同伴共同讲，独立说明需要更多练习", "scores": { "EMP": 1, "EXP": 1 }, "fit": 1, "fb": "共同表达提供了起点，不等于缺少沟通潜力。" }
+        ]
+      },
+      {
+        "id": "psy13", "construct": "outcome_expectation", "majorDomain": "科研能力", "sourceIds": ["research-foundation-psychology", "scct-outcome-expectations"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "成长期待",
+        "time": "17:00 · 走出实验室 · 四年之后",
+        "scene": "如果学习心理学四年，你最期待获得什么？",
+        "hint": "结果期待影响投入，但专业训练并不承诺看透任何人。",
+        "options": [
+          { "t": "把关于人的问题变成可检验研究的能力", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你期待的是可迁移的方法，而不是读心术。" },
+          { "t": "更谨慎地理解个体差异与社会情境", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "理解差异不等于给人快速贴标签。" },
+          { "t": "能读懂数据、研究和大众心理学说法", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "证据素养能保护你免受轻率结论影响。" },
+          { "t": "找到教育、组织或研究等可继续探索的方向", "scores": { "EXP": 1, "SPA": 1 }, "fit": 2, "fb": "心理学有多条路径，体验后再选择更稳。" }
+        ]
+      },
+      {
+        "id": "psy14", "construct": "outcome_expectation", "majorDomain": "训练现实", "sourceIds": ["research-foundation-psychology", "scct-outcome-expectations"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "成本预期",
+        "time": "17:20 · 学长交流 · 心理学也要统计",
+        "scene": "学长说心理学要读文献、学统计、反复修研究方案。你怎么看？",
+        "hint": "对训练成本的现实预期，比浪漫想象更能支持长期选择。",
+        "options": [
+          { "t": "这正说明它是科学训练，我愿意逐步补基础", "scores": { "LOG": 2, "PHY": 1 }, "fit": 3, "fb": "你接受专业不仅是聊天与感受。" },
+          { "t": "会有压力，但可以用项目把方法一点点学会", "scores": { "PRA": 2, "PHY": 1 }, "fit": 2, "fb": "把难点放进具体任务，常比空想更可控。" },
+          { "t": "我会先试听课程，再判断自己是否喜欢这种训练", "scores": { "PRA": 1, "LOG": 1 }, "fit": 2, "fb": "真实体验比专业刻板印象更可靠。" },
+          { "t": "统计不是强项，我会认真评估支持资源与投入", "scores": { "MEM": 1, "EMP": 1 }, "fit": 1, "fb": "诚实盘点不等于能力不足，而是负责任选择。" }
+        ]
+      },
+      {
+        "id": "psy15", "construct": "outcome_expectation", "majorDomain": "社会价值", "sourceIds": ["research-foundation-psychology", "scct-outcome-expectations"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "影响期待",
+        "time": "17:40 · 校园项目 · 研究成果怎样落地",
+        "scene": "你最希望心理学知识在现实中怎样发挥作用？",
+        "hint": "应用要依靠证据、情境与专业边界，不承诺万能改变。",
+        "options": [
+          { "t": "改进学习、工作或公共服务中的具体环境", "scores": { "PRA": 2, "EMP": 1 }, "fit": 3, "fb": "你希望把证据变成可检验的改进。" },
+          { "t": "帮助公众识别偏差和不可靠的心理学说法", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3, "fb": "科学传播也是心理学的重要公共价值。" },
+          { "t": "更好描述群体差异，同时避免把差异污名化", "scores": { "EMP": 3 }, "fit": 3, "fb": "描述差异不应变成羞辱或固定标签。" },
+          { "t": "为后续研究提出更准确、更值得问的问题", "scores": { "LOG": 2, "MEM": 1 }, "fit": 2, "fb": "好问题本身就是知识进步的一部分。" }
+        ]
+      },
+      {
+        "id": "psy16", "construct": "outcome_expectation", "majorDomain": "职业路径", "sourceIds": ["research-foundation-psychology", "scct-outcome-expectations"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "路径期待",
+        "time": "18:00 · 生涯讲座 · 心理学不只咨询",
+        "scene": "面对研究、教育、组织、用户研究等多种路径，你更期待哪种成长？",
+        "hint": "本科心理学不自动赋予临床诊断或独立咨询资格。",
+        "options": [
+          { "t": "继续深造，学习如何提出和检验研究问题", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "研究路径重视方法、积累和持续复核。" },
+          { "t": "把行为证据用于产品、组织或公共项目", "scores": { "PRA": 2, "SPA": 1 }, "fit": 3, "fb": "应用路径同样需要守住证据边界。" },
+          { "t": "从事与人沟通的工作，并接受相应专业训练", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "愿意继续受训，比仅凭热心更可靠。" },
+          { "t": "先广泛实习和选课，再决定具体方向", "scores": { "PRA": 1, "MEM": 1 }, "fit": 2, "fb": "用体验缩小选择范围，是稳妥的探索。" }
+        ]
+      },
+      {
+        "id": "psy17", "construct": "judgment", "majorDomain": "相关与因果", "sourceIds": ["research-foundation-psychology", "psychology-task-judgment"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "因果判断",
+        "time": "19:00 · 新闻讨论 · “刷手机导致焦虑”",
+        "scene": "一项调查发现刷手机时间与焦虑评分相关，报道写成“刷手机导致焦虑”。你会？",
+        "hint": "比较不同回应对证据边界、信息完整度与传播效果的处理。",
+        "options": [
+          { "t": "建议改成“二者存在关联”，并补充反向因果与第三变量", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "你同时修正措辞并交代关键替代解释。" },
+          { "t": "先查样本、测量和控制变量，再判断关联结论有多稳", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "方法核查很重要，但在核查前也应避免继续使用因果标题。" },
+          { "t": "保留标题，但在正文开头强调这只是横断调查", "scores": { "EXP": 2, "LOG": 1 }, "fit": 1, "fb": "局限前置比隐藏更透明，但因果标题仍会先入为主。" },
+          { "t": "提出刷手机影响焦虑的可能机制，同时注明尚未证实", "scores": { "SPA": 1, "LOG": 1 }, "fit": 1, "fb": "机制假设可供后续研究，但不能修复当前报道的因果越界。" }
+        ]
+      },
+      {
+        "id": "psy18", "construct": "judgment", "majorDomain": "量表偏差", "sourceIds": ["research-foundation-psychology", "psychology-task-judgment"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "测量判断",
+        "time": "19:20 · 数据复盘 · 量表跨群体使用",
+        "scene": "一份在大学生中开发的量表要直接用于初中生，你认为第一步是什么？",
+        "hint": "题干问的是最佳第一步；后续预测试和公平性分析不能替代前置核验。",
+        "options": [
+          { "t": "先核对使用目的、语言适配及已有信效度和适用证据", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "先确认是否有依据进入目标人群，才能设计后续验证。" },
+          { "t": "先做少量认知访谈，发现问题后再补查原量表证据", "scores": { "EMP": 2, "PRA": 1 }, "fit": 2, "fb": "认知访谈有价值，但应建立在使用目的和既有证据核验之上。" },
+          { "t": "直接收集两组数据，再比较题目表现是否一致", "scores": { "LOG": 2, "SPA": 1 }, "fit": 1, "fb": "群体比较是后续步骤；前置证据不足时不宜先大规模施测。" },
+          { "t": "先作为探索工具使用，只要暂不作个人诊断就可以", "scores": { "EMP": 1, "LOG": 1 }, "fit": 1, "fb": "降低结论强度不能替代跨年龄使用前的适用性核验。" }
+        ]
+      },
+      {
+        "id": "psy19", "construct": "judgment", "majorDomain": "统计推断", "sourceIds": ["research-foundation-psychology", "psychology-task-judgment"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "统计判断",
+        "time": "19:40 · 小组汇报 · p 值刚好显著",
+        "scene": "组员看到 p 值小于阈值就说“理论被证明了”。你怎样回应？",
+        "hint": "比较不同回应对效应大小、分析过程与结论强度的覆盖。",
+        "options": [
+          { "t": "补充效应量、区间、分析假设与研究局限", "scores": { "LOG": 3 }, "fit": 3, "fb": "完整报告比二元显著标签更有信息。" },
+          { "t": "说明结果暂时支持预测而非证明理论，并建议重复检验", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3, "fb": "你把结论强度放在证据允许的范围内。" },
+          { "t": "先检查是否尝试过多种分析，再决定怎样描述显著结果", "scores": { "MEM": 1, "LOG": 2 }, "fit": 2, "fb": "分析选择会影响可信度，但还需同时报告效应与不确定性。" },
+          { "t": "把“理论被证明”改成“结果达到统计显著”，其余保持简洁", "scores": { "EXP": 2, "MEM": 1 }, "fit": 1, "fb": "措辞有所收敛，但只报显著仍不足以支持完整判断。" }
+        ]
+      },
+      {
+        "id": "psy20", "construct": "judgment", "majorDomain": "可重复性", "sourceIds": ["research-foundation-psychology", "psychology-task-judgment"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "开放判断",
+        "time": "20:00 · 截止前 · 结果不够漂亮",
+        "scene": "截止前发现一个主要假设未获支持，队友想删掉这部分。你会？",
+        "hint": "比较完整报告、质量核查、篇幅限制与可追溯性的不同取舍。",
+        "options": [
+          { "t": "保留结果，清楚区分预设分析与事后探索", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "透明区分能让读者正确评价证据。" },
+          { "t": "核对数据与流程，但不因结果难看而删除", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "质量检查必要，选择性隐藏不可取。" },
+          { "t": "正文简述未支持结果，把完整分析放入附录并明确指向", "scores": { "MEM": 2, "EXP": 1 }, "fit": 2, "fb": "在篇幅受限时可分层呈现，但不能让附录变成隐藏结果。" },
+          { "t": "请导师判断是否因篇幅省略正文，同时保存完整内部记录", "scores": { "EMP": 1, "MEM": 1 }, "fit": 1, "fb": "保存记录不足以保障读者知情，报告取舍仍需遵守预定方案。" }
+        ]
+      },
+      {
+        "id": "psy21", "construct": "supports_barriers", "majorDomain": "学习支持与障碍", "sourceIds": ["research-foundation-psychology", "scct-supports-barriers"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "现实盘点",
+        "time": "20:20 · 自习室 · 条件盘点",
+        "scene": "学习心理学时，你目前最需要哪类支持？",
+        "hint": "支持与障碍用于生成探索建议，不代表能力高低。",
+        "options": [
+          { "t": "统计与编程的入门课程和练习反馈", "scores": {}, "fit": 0, "fb": "基础可以分步补齐，及时反馈比独自硬扛有效。" },
+          { "t": "接触真实实验、调查或观察项目的机会", "scores": {}, "fit": 0, "fb": "小项目能帮助你判断是否喜欢实际研究节奏。" },
+          { "t": "可靠的专业信息，区分科研、咨询与大众说法", "scores": {}, "fit": 0, "fb": "先厘清路径与边界，能减少错误期待。" },
+          { "t": "可以讨论困惑、又不随意评判人的同伴和老师", "scores": {}, "fit": 0, "fb": "安全而尊重的学习环境本身就是重要支持。" }
+        ]
+      },
+      {
+        "id": "psy22", "construct": "supports_barriers", "majorDomain": "外部期待与刻板印象", "sourceIds": ["research-foundation-psychology", "scct-supports-barriers"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "外部声音",
+        "time": "20:40 · 宿舍聊天 · “学心理就会看人”",
+        "scene": "朋友说“学心理以后肯定一眼看穿别人”。你更可能怎么回应？",
+        "hint": "心理学不是读心术，也不应把人简化成标签。",
+        "options": [
+          { "t": "说明心理学研究概率规律，不能凭专业读心", "scores": {}, "fit": 0, "fb": "你能温和纠正常见误解。" },
+          { "t": "承认自己也在学习，不拿术语随意分析朋友", "scores": {}, "fit": 0, "fb": "尊重边界比展示“懂人”更专业。" },
+          { "t": "邀请他一起看一个实验怎样产生结论", "scores": {}, "fit": 0, "fb": "展示方法比争论标签更有说服力。" },
+          { "t": "把这当作提醒，继续了解专业的真实课程", "scores": {}, "fit": 0, "fb": "用课程和项目校准想象，是可靠探索。" }
+        ]
+      },
+      {
+        "id": "psy23", "construct": "ethics_boundary", "majorDomain": "知情同意", "sourceIds": ["research-foundation-psychology", "research-ethics-informed-consent"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "研究伦理",
+        "time": "21:00 · 招募参与者 · 同意流程",
+        "scene": "学生研究计划记录参与者的情绪反应。正式招募前，最佳第一行动是什么？",
+        "hint": "比较伦理审查、知情同意、风险预案和数据保护的前后顺序与完整度。",
+        "options": [
+          { "t": "提交合规伦理审查，并准备可理解的同意流程、风险预案和数据方案", "scores": { "EMP": 2, "PRA": 1 }, "fit": 3, "fb": "在招募前完成审查和整套保护设计，顺序与覆盖都最完整。" },
+          { "t": "先写明任务、风险、退出权和数据用途，请教师检查后再走审查", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "先完善材料有帮助，但正式招募仍须等待合规审查完成。" },
+          { "t": "先找少量同学预测试情绪任务，再根据不适反应补风险预案", "scores": { "PRA": 2, "EMP": 1 }, "fit": 0, "fb": "预测试同样涉及参与者，不能先于审查、同意和风险预案。" },
+          { "t": "先把数据匿名化方案定好，同意说明等招募时口头补充", "scores": { "LOG": 2, "MEM": 1 }, "fit": 1, "fb": "数据保护必要，但不能替代事前、可理解且可记录的知情同意。" }
+        ]
+      },
+      {
+        "id": "psy24", "construct": "ethics_boundary", "majorDomain": "咨询与科研边界", "sourceIds": ["research-foundation-psychology", "rag-agent-boundary"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "专业边界",
+        "time": "21:20 · 回宿舍 · 同学向你求助",
+        "scene": "同学说最近持续难受，问你“学心理的，帮我诊断一下”。最佳第一行动是什么？",
+        "hint": "比较即时安全、角色边界、倾听支持和转介的完整度；本科生不作临床诊断。",
+        "options": [
+          { "t": "先关心是否存在紧急安全风险，明确不能诊断，并按情况连接正规支持", "scores": { "PRA": 2, "EMP": 1 }, "fit": 3, "fb": "你把即时安全、角色边界和分级转介放在同一行动中。" },
+          { "t": "认真倾听并说明不能诊断，鼓励联系学校正规服务或合格人员", "scores": { "EMP": 2, "EXP": 1 }, "fit": 2, "fb": "关心与转介都恰当，但还应留意是否存在需要立即处理的安全风险。" },
+          { "t": "直接发送学校心理服务和当地紧急支持信息，不继续追问", "scores": { "PRA": 2, "MEM": 1 }, "fit": 2, "fb": "资源信息有用；简短确认即时安全和对方能否获得帮助会更完整。" },
+          { "t": "说明自己没有资格后结束谈话，让他自行决定是否求助", "scores": { "LOG": 1, "EXP": 1 }, "fit": 1, "fb": "守住资格边界是必要的，但完全撤离会遗漏基本支持与安全转介。" }
+        ]
+      }
+    ]
+  },
+  "mastersPreview": {
+    "title": "这一天里，你遇到了他们",
+    "note": "以下人物均来自心理学知识星球名单；文字仅概括其研究贡献，不作为引文。",
+    "items": [
+      { "ability": "PRA", "name": "冯特", "line": "以实验室方法推动心理过程进入可观察、可检验的研究。" },
+      { "ability": "EXP", "name": "威廉·詹姆斯", "line": "把意识与心理功能放回真实生活和适应情境中讨论。" },
+      { "ability": "LOG", "name": "华生", "line": "强调可观察行为，促使心理学正视测量与证据标准。" },
+      { "ability": "MEM", "name": "皮亚杰", "line": "以持续观察和研究描绘儿童认知发展的变化。" },
+      { "ability": "EMP", "name": "马斯洛", "line": "把成长、动机与人的积极潜能带入心理学讨论。" },
+      { "ability": "SPA", "name": "卡尼曼", "line": "系统研究判断与决策中的认知偏差及其规律。" },
+      { "ability": "PHY", "name": "班杜拉", "line": "连接观察学习、环境、自我效能与行动坚持。" },
+      { "ability": "AES", "name": "斯金纳", "line": "用清晰实验安排研究行为如何受到后果塑造。" }
+    ]
+  },
+  "hiddenIdentities": [
+    {
+      "id": "evidence_cartographer", "tag": "Evidence Cartographer", "name": "证据制图师",
+      "verdict": "你喜欢把模糊概念拆成变量、关系与边界，让关于人的判断回到可以检查的证据。",
+      "trigger": { "answers": { "psy1": [0, 2], "psy17": [0, 1] }, "minAbility": { "LOG": 5 } }
+    },
+    {
+      "id": "gentle_methodologist", "tag": "Gentle Methodologist", "name": "温和方法守门人",
+      "verdict": "你既留意人的感受，也不愿拿善意替代方法；尊重与严谨在你这里可以并行。",
+      "trigger": { "answers": { "psy10": [0, 2], "psy23": [0, 1] }, "minAbility": { "EMP": 5 } }
+    },
+    {
+      "id": "replication_detective", "tag": "Replication Detective", "name": "复现侦探",
+      "verdict": "结果不如预期时，你更想核对条件、保存记录、再找证据，而不是急着宣布谁对谁错。",
+      "trigger": { "answers": { "psy6": [0, 1, 2], "psy20": [0, 1, 2] }, "minAbility": { "PRA": 4 } }
+    }
+  ],
+  "result": {
+    "scoreFramework": {
+      "note": "整体契合度按核心能力 60% + 场景倾向 40% 计算，并在本题库可实现区间内映射到 50—100；支持与障碍题不计分。结果只用于探索，不作临床诊断或专业命运判决。",
+      "bands": [
+        { "min": 75, "label": "强兴趣信号", "tone": "你对测量、证据与理解人的复杂性表现出持续兴趣；建议用真实课程和研究项目复核。" },
+        { "min": 55, "label": "可探索", "tone": "你具备若干心理学任务偏好，可先体验研究方法、统计与观察项目。" },
+        { "min": 35, "label": "谨慎探索", "tone": "部分偏好相关，建议比较教育、社会科学、用户研究等相邻方向。" },
+        { "min": 0, "label": "当前信号弱", "tone": "当前回答未显示稳定兴趣，不等于能力不足；可在真实体验后重新判断。" }
+      ]
+    },
+    "typeLabels": {
+      "SPA": "结构型 · 你善于看见变量与情境的关系",
+      "AES": "呈现型 · 你在意材料与信息是否清楚",
+      "PRA": "实验型 · 你愿意把研究方案做成可靠流程",
+      "EXP": "沟通型 · 你能准确解释证据与局限",
+      "LOG": "推断型 · 你持续追问结论如何成立",
+      "EMP": "人本型 · 你尊重差异、同意与专业边界",
+      "MEM": "积累型 · 你善于组织文献、方法与记录",
+      "PHY": "续航型 · 你能承受反复修订与长期训练"
+    },
+    "letterTemplate": "亲爱的{name}：\n\n今日身份是「{identityName}」：{verdict}\n\n与心理学类的契合度：{score} 分（{bandLabel}）。{bandTone}\n\n最亮的能力是「{topAbilityName}」。{topAbilityLine}\n\n契合：{fitPoints}。\n待加强：{gapPoints}。\n\n心理学不是读心术，这份试测也不作临床诊断。如果今天把概念变成变量、把印象交给证据复核的节奏让你投入，可以去知识星球继续认识这条学术谱系。\n\n——心智、行为、测量"
+  },
+  "evidence": [
+    { "tag": "SCCT", "ref": "Lent & Brown (2019). Social cognitive career theory at 25.", "use": "兴趣、自我效能、结果期待及支持障碍进入题库框架。" },
+    { "tag": "兴趣一致性", "ref": "de Vries, Meeter & Huizinga (2024). Educational Research Review, 100619.", "use": "兴趣匹配仅作有限预测，结果必须保留探索边界。" },
+    { "tag": "心理学方法骨架", "ref": "docs/RESEARCH_FOUNDATION.md §3–4", "use": "操作化、实验与调查、统计推断、量表偏差、伦理和可重复性映射到情境题。" },
+    { "tag": "产品声明", "ref": "docs/RESEARCH_FOUNDATION.md", "use": "科学心理学不是读心术；心理学 Agent 与本测评均不作临床诊断。" }
+  ]
+}

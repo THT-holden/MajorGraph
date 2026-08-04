@@ -14,15 +14,18 @@ body{overflow-x:hidden}
 #globeViz canvas{display:block;width:100%!important;height:100%!important}
 .kg-title{position:absolute;left:24px;right:24px;top:24px;z-index:4;max-width:640px}
 .kg-title h1{font-size:clamp(36px,5vw,64px);line-height:1;margin:6px 0 8px;letter-spacing:0}
-.major-tabs{position:absolute;left:20px;right:20px;bottom:20px;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px;border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);background:rgba(7,16,20,.62);backdrop-filter:blur(16px)}
-.major-tabs button,.expert-rail button{flex:0 0 auto;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);color:var(--ink);padding:8px 11px;border-radius:var(--radius);cursor:pointer;font-size:13px}
+.major-tabs{position:fixed;left:24px;right:544px;bottom:20px;z-index:8;display:flex;gap:10px;overflow-x:auto;padding:13px 14px;border:1px solid rgba(255,255,255,.26);border-radius:var(--radius);background:rgba(7,16,20,.88);backdrop-filter:blur(16px);box-shadow:0 10px 28px rgba(0,0,0,.26)}
+.major-tabs button,.expert-rail button{flex:0 0 auto;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:var(--ink);padding:11px 16px;border-radius:var(--radius);cursor:pointer;font-size:15px;font-weight:700}
 .major-tabs button.on,.expert-rail button.on{border-color:var(--gold);color:#ffe5ae;background:rgba(216,170,91,.16)}
-.expert-rail{position:absolute;left:20px;right:20px;bottom:78px;z-index:5;display:flex;gap:8px;overflow-x:auto}
+.expert-rail{position:fixed;left:24px;right:544px;bottom:98px;z-index:8;display:flex;gap:10px;overflow-x:auto;padding:13px 14px;border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);background:rgba(7,16,20,.84);backdrop-filter:blur(16px);box-shadow:0 10px 28px rgba(0,0,0,.22)}
 .focus-card{position:absolute;left:24px;top:188px;z-index:4;width:min(360px,calc(100% - 48px));border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);background:rgba(6,14,18,.62);backdrop-filter:blur(14px);padding:14px;color:#eaf8fa}
 .focus-card b{display:block;font-size:18px}.focus-card span{display:block;color:#c8d9dd;font-size:13px;margin-top:4px}.focus-card .mini{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.focus-card i{font-style:normal;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:2px 8px;font-size:12px}
 .detail-panel{position:relative;z-index:6;min-height:calc(100vh - 64px);border-left:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(13,18,24,.98),rgba(7,10,13,.99));padding:26px;overflow:auto}
-.expert-photo{position:relative;aspect-ratio:16/10;border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);overflow:hidden;background:#101823;margin:14px 0}
-.expert-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;z-index:1}
+.expert-photo{position:relative;min-height:260px;border:0;border-radius:var(--radius);overflow:hidden;background:transparent;margin:14px 0}
+.portrait-link{position:relative;z-index:1;display:block;cursor:zoom-in}
+.expert-photo img{display:block;width:100%;height:auto;border-radius:var(--radius);background:transparent}
+.portrait-open{position:absolute;right:12px;bottom:12px;z-index:2;padding:8px 11px;border:1px solid rgba(255,255,255,.42);border-radius:999px;background:rgba(7,16,20,.84);color:#fff;font-size:13px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.28)}
+.portrait-open:hover{border-color:var(--gold);color:#ffe5ae}
 .photo-fallback{position:absolute;inset:0;z-index:0;display:grid;place-items:center;padding:22px;text-align:center;background:linear-gradient(135deg,rgba(216,170,91,.22),rgba(99,199,217,.14));color:#f5dfb6;font-weight:850}
 .photo-fallback small{display:block;margin-top:8px;color:#c8d9dd;font-weight:500;font-size:12px}
 .agent-box .btn{margin-top:14px;display:inline-flex}
@@ -44,8 +47,8 @@ body{overflow-x:hidden}
 .marker .work-lbl{font-size:10px;font-weight:750;color:#173038;background:rgba(235,250,250,.9);border:1px solid rgba(255,255,255,.75);padding:2px 8px;border-radius:999px;white-space:nowrap;max-width:148px;overflow:hidden;text-overflow:ellipsis}
 .marker .home-lbl{font-size:9px;color:#c8d9dd;opacity:.85;white-space:nowrap}
 .loading{position:absolute;inset:0;z-index:10;display:grid;place-items:center;color:var(--ink);background:rgba(240,248,248,.36)}
-@media(max-width:1080px){.kg-page{grid-template-columns:1fr}.kg-stage{min-height:720px}.detail-panel{min-height:auto;border-left:0;border-top:1px solid rgba(255,255,255,.12)}}
-@media(max-width:620px){.kg-stage{min-height:680px}.kg-title{left:16px;right:16px}.focus-card{left:16px;top:188px}.expert-rail{bottom:76px}.detail-panel{padding:18px}.person-head h2{font-size:30px}}
+@media(max-width:1080px){.kg-page{grid-template-columns:1fr}.kg-stage{min-height:720px}.detail-panel{min-height:auto;border-left:0;border-top:1px solid rgba(255,255,255,.12);padding-bottom:calc(190px + env(safe-area-inset-bottom))}.major-tabs{left:16px;right:16px}.expert-rail{left:16px;right:16px}}
+@media(max-width:620px){.kg-stage{min-height:680px}.kg-title{left:16px;right:16px}.focus-card{left:16px;top:188px}.expert-rail{bottom:90px}.major-tabs{bottom:14px}.major-tabs button,.expert-rail button{padding:9px 13px;font-size:14px}.detail-panel{padding:18px;padding-bottom:calc(178px + env(safe-area-inset-bottom))}.person-head h2{font-size:30px}}
 </style>
 </head>
 <body>
@@ -55,7 +58,6 @@ body{overflow-x:hidden}
     <a href="../index.html">首页</a>
     <a href="../assessment/index.html">测评</a>
     <a href="index.html" class="active">知识星球</a>
-    <a href="../novel/index.html">未来之城</a>
   </nav>
 </div></div>
 
@@ -117,8 +119,6 @@ body{overflow-x:hidden}
   function workImages(e){
     const list = Array.isArray(e.works) ? e.works.filter(w => w && w.image) : [];
     if(list.length) return list.map(w => ({ name: w.name || e.work || "", image: normalizeImageUrl(w.image), note: w.note || "" }));
-    const single = normalizeImageUrl(e.image);
-    if(single) return [{ name: e.work || "代表作", image: single, note: "" }];
     return [];
   }
   function chatHref(){
@@ -131,24 +131,24 @@ body{overflow-x:hidden}
     const home = expert.homeCity ? `<span>${esc(expert.homeCity)}</span>` : "";
     const idea = expert.work ? `<span>${esc(expert.work)}</span>` : "";
     const photoInner = `<div class="photo-fallback">${esc(expert.name)}<small>${img ? "加载头像中…" : "头像待补"}</small></div>` +
-      (img ? `<img src="${esc(img)}" alt="${esc(expert.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "");
+      (img ? `<a class="portrait-link" href="${esc(img)}" target="_blank" rel="noopener" aria-label="查看大图：${esc(expert.name)}"><img src="${esc(img)}" alt="${esc(expert.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a><a class="portrait-open" href="${esc(img)}" target="_blank" rel="noopener">查看大图 ↗</a>` : "");
     const worksHtml = works.length
       ? `<div class="section-label">代表作</div><div class="works-grid">${works.map(w =>
           `<div class="work-card"><img src="${esc(w.image)}" alt="${esc(w.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><span>${esc(w.name)}${w.note ? " · " + esc(w.note) : ""}</span></div>`
         ).join("")}</div>`
       : (expert.work ? `<div class="work-caption">${esc(expert.name)} · ${esc(expert.work)}</div>` : "");
-    const agentTitle = `${expert.name} Agent`;
+    const agentTitle = `${expert.name} · AI 文献助教`;
     const agentStyle = (major.agent && major.agent.style) || "先听原话，再聊主张。";
     const books = (major.agent && major.agent.books) || [];
     sidePanel.innerHTML = `<div class="person-head"><div class="kicker">${esc(major.name)} · ${esc(expert.role)}</div><h2>${esc(expert.name)}</h2><div class="person-meta">${home}${idea}</div></div>
       <div class="section-label">人物</div>
       <div class="expert-photo">${photoInner}</div>
       ${worksHtml}
-      <div class="section-label">名言</div><div class="quote-big">${esc(expert.quote)}</div>
+      <div class="section-label">思想摘记 · 待核验原始出处</div><div class="quote-big">${esc(expert.quote)}</div>
       <div class="section-label">为何重要</div><p class="why">${esc(expert.why)}</p>
       <div class="agent-box">
         <b>${esc(agentTitle)}</b>
-        <p class="muted">${esc(agentStyle)}</p>
+        <p class="muted">${esc(agentStyle)}。这是基于资料的 AI 阐释，不是本人发言。</p>
         <div class="book-list">${books.map(b=>`<span>${esc(b)}</span>`).join("")}</div>
         <a class="btn" href="${chatHref()}">进入对话</a>
       </div>`;

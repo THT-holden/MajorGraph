@@ -1,0 +1,376 @@
+{
+  "id": "clinical_medicine",
+  "name": "临床医学类",
+  "code": "1002",
+  "district": "人体、疾病、诊疗",
+  "color": "#78c98d",
+  "intro": "临床医学把生命科学、证据推理、沟通与照护伦理结合起来；学习过程漫长，结论必须接受证据和专业边界约束。",
+  "subMajors": [
+    { "code": "100201K", "name": "临床医学", "note": "以医学基础、临床能力与职业素养为主干。" },
+    { "code": "100202TK", "name": "麻醉学", "note": "关注围术期评估、监测与团队协作。" },
+    { "code": "100203TK", "name": "医学影像学", "note": "学习影像信息获取、解释及临床协作。" },
+    { "code": "100205TK", "name": "精神医学", "note": "关注精神健康的临床学习与人文照护。" }
+  ],
+  "coreAbilities": ["MEM", "EMP", "LOG", "PRA", "EXP", "PHY"],
+  "abilityWeights": { "MEM": 3, "EMP": 3, "LOG": 3, "PRA": 2, "EXP": 2, "PHY": 2, "SPA": 1, "AES": 0 },
+  "assessment": {
+    "intro": "8 道通用题 + 24 道专项题，约 10 分钟。跟一名医学生经历课程与见习的一天：观察、询问、查证、汇报和复盘。题目不提供诊疗建议，也不替代真实专业体验。",
+    "dayTitle": "医学生的见习一天",
+    "sectionTitle": "医学生的见习一天",
+    "questions": [
+      {
+        "id": "cm1", "construct": "interest_activity", "majorDomain": "病史沟通", "sourceIds": ["cmse-2022-clinical", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "问诊观察", "time": "07:40 · 教学病房 · 晨间见习",
+        "scene": "带教老师与一位反复腹痛的模拟患者交谈。你最想观察哪件事？",
+        "hint": "看你是否对从叙述中整理临床信息感兴趣；不要求医学知识。",
+        "options": [
+          { "t": "老师怎样用开放问题让对方完整讲述", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "你关注信息如何被安全地说出来，这是病史沟通的起点。" },
+          { "t": "症状出现的时间顺序怎样被整理清楚", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你在寻找时间线，临床推理常从结构化信息开始。" },
+          { "t": "记录里哪些事实来自本人、哪些仍待核实", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你对证据来源敏感，能区分已知与未知。" },
+          { "t": "交谈何时结束，好开始下一项安排", "scores": { "PHY": 1 }, "fit": 1, "fb": "你更在意节奏；见习也可以帮助你判断这种工作是否适合自己。" }
+        ]
+      },
+      {
+        "id": "cm2", "construct": "interest_activity", "majorDomain": "证据推理", "sourceIds": ["cmse-2022-science", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "线索整理", "time": "08:20 · 示教室 · 病例讨论",
+        "scene": "老师给出一份刻意省略结论的教学病例：主诉、病史、检查结果分散在三页纸上。你最想先做什么？",
+        "hint": "观察你是否享受在不完整信息中组织证据，而不是猜诊断。",
+        "options": [
+          { "t": "按时间和证据来源做一张信息表", "scores": { "LOG": 2, "MEM": 2 }, "fit": 3, "fb": "结构化整理能让矛盾和缺口更容易被看见。" },
+          { "t": "圈出互相支持或冲突的线索", "scores": { "LOG": 3 }, "fit": 3, "fb": "你对证据关系有兴趣，这是推理训练的核心。" },
+          { "t": "先查每个陌生术语，再回来读病例", "scores": { "MEM": 2, "PRA": 1 }, "fit": 2, "fb": "先补知识再判断，是稳健的学习路径。" },
+          { "t": "先听别人给答案，自己再记结论", "scores": { "MEM": 1 }, "fit": 1, "fb": "结论能帮助入门，但主动整理更能检验理解。" }
+        ]
+      },
+      {
+        "id": "cm3", "construct": "interest_activity", "majorDomain": "人体科学", "sourceIds": ["cmse-2022-science", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "机制兴趣", "time": "09:10 · 生理课 · 机制图",
+        "scene": "老师用一张流程图解释人体如何维持相对稳定。哪种学习活动最容易让你投入？",
+        "hint": "医学不仅要记名词，也要理解机制与变化。",
+        "options": [
+          { "t": "沿着因果箭头追问每一步为什么发生", "scores": { "LOG": 3 }, "fit": 3, "fb": "机制链条会吸引你，理解能减少孤立记忆。" },
+          { "t": "把结构、功能与常见变化整理成对照表", "scores": { "MEM": 2, "SPA": 1 }, "fit": 3, "fb": "你擅长把知识织成网络，而不是堆成清单。" },
+          { "t": "动手画一遍，再讲给同学听", "scores": { "EXP": 2, "PRA": 1 }, "fit": 2, "fb": "输出式学习能暴露理解断点。" },
+          { "t": "只标出考试重点，先保证记住", "scores": { "MEM": 1 }, "fit": 1, "fb": "应试策略有用，但临床学习还需要理解和迁移。" }
+        ]
+      },
+      {
+        "id": "cm4", "construct": "interest_activity", "majorDomain": "临床观察", "sourceIds": ["cmse-2022-clinical", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "观察偏好", "time": "10:20 · 技能中心 · 模拟查体",
+        "scene": "技能中心开放四种练习，你更愿意把时间花在哪一项？",
+        "hint": "只考察活动偏好；所有操作都应在教学规范和教师指导下完成。",
+        "options": [
+          { "t": "反复辨认模型上的解剖标志", "scores": { "MEM": 2, "SPA": 1 }, "fit": 3, "fb": "你愿意把抽象知识落到身体结构上。" },
+          { "t": "练习观察并准确描述模拟体征", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "准确描述先于解释，你对观察语言有耐心。" },
+          { "t": "扮演沟通者，先说明目的并征得同意", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "你把人的知情与感受放进了技能流程。" },
+          { "t": "在旁边看完整示范，暂时不想上手", "scores": { "MEM": 1 }, "fit": 1, "fb": "先观察很正常；后续可用低风险模拟练习验证手感。" }
+        ]
+      },
+      {
+        "id": "cm5", "construct": "interest_activity", "majorDomain": "循证阅读", "sourceIds": ["cmse-2022-science", "cochrane-evidence", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "文献兴趣", "time": "11:10 · 图书馆 · 小组检索",
+        "scene": "小组要比较两篇针对同一教学问题、结论却不同的研究。你最想承担哪部分？",
+        "hint": "循证学习要比较研究问题、方法、样本与局限，不是寻找一句权威答案。",
+        "options": [
+          { "t": "核对两篇研究的问题和纳入对象是否相同", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "先确认研究是否真的在回答同一个问题。" },
+          { "t": "检查研究设计和偏倚风险", "scores": { "LOG": 3 }, "fit": 3, "fb": "你关注证据质量，而不是只看结论方向。" },
+          { "t": "把差异和不确定性讲给组员听懂", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "你愿意翻译复杂证据，也保留它的边界。" },
+          { "t": "找摘要里的最终结论，快速完成任务", "scores": { "PRA": 1 }, "fit": 1, "fb": "摘要适合导航，但不足以独立支撑细致判断。" }
+        ]
+      },
+      {
+        "id": "cm6", "construct": "interest_activity", "majorDomain": "团队协作", "sourceIds": ["cmse-2022-clinical", "cmse-2022-professionalism", "scct-interest"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "协作兴趣", "time": "12:10 · 学生餐厅 · 见习复盘",
+        "scene": "同组同学、护理带教和药学老师分别注意到教学病例的不同信息。你对哪件事最有兴趣？",
+        "hint": "医疗工作依赖多专业协作，不是个人英雄叙事。",
+        "options": [
+          { "t": "把各方信息放到同一张问题清单里", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你想让分散信息真正汇合。" },
+          { "t": "弄清每个专业能提供什么独特视角", "scores": { "EMP": 2, "MEM": 1 }, "fit": 3, "fb": "理解角色边界，是尊重也是协作效率。" },
+          { "t": "负责主持讨论，确保每个人都能发言", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "你关注团队中的信息通道是否畅通。" },
+          { "t": "只完成自己被分配的记录部分", "scores": { "PRA": 1 }, "fit": 1, "fb": "完成本职很重要；临床团队还需要主动交接与核对。" }
+        ]
+      },
+      {
+        "id": "cm7", "construct": "self_efficacy", "majorDomain": "知识学习", "sourceIds": ["cmse-2022-science", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "知识组织", "time": "13:00 · 自习室 · 记忆任务",
+        "scene": "下午讨论前要复习一组相互关联的概念。若需要交出一页可供讨论的知识框架，你目前有多大把握完成？",
+        "hint": "请选择最接近你当前可独立做到的程度；需要支持不等于能力不足。",
+        "options": [
+          { "t": "能独立搭出框架，并用自测找出明显缺口", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "你已有把大量概念组织成可检查结构的把握。" },
+          { "t": "有教师提纲或示例时，能补全主要关系并说明依据", "scores": { "MEM": 2, "PRA": 1 }, "fit": 2, "fb": "借助脚手架完成任务，是正在形成的领域效能。" },
+          { "t": "和同伴分块后能完成自己的部分，但整合时需要协助", "scores": { "EXP": 1, "EMP": 1 }, "fit": 2, "fb": "你能承担明确子任务，下一步可积累独立整合的证据。" },
+          { "t": "目前只能辨认部分术语，需要带着做一遍才敢独立整理", "scores": { "MEM": 1 }, "fit": 1, "fb": "这是当前支持需求，不代表记忆或医学学习能力已经定型。" }
+        ]
+      },
+      {
+        "id": "cm8", "construct": "self_efficacy", "majorDomain": "病史沟通", "sourceIds": ["cmse-2022-clinical", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "沟通信心", "time": "13:40 · 标准化病人室 · 首次问询",
+        "scene": "轮到你向标准化病人了解病史，对方回答很简短。完成一次五分钟模拟问询时，你目前更接近哪种程度？",
+        "hint": "这是模拟教学情境；请选择你当前能稳定做到的程度，不评价人格好坏。",
+        "options": [
+          { "t": "能独立说明来意、展开开放提问，并根据回答继续澄清", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "你对组织基本问询并回应叙述已有较稳定把握。" },
+          { "t": "借助提纲能问到主要信息，偶尔需要老师提示追问", "scores": { "MEM": 1, "EMP": 1 }, "fit": 2, "fb": "你能在有限提示下完成核心任务，效能正在形成。" },
+          { "t": "能完成开场和基础问题，但遇到简短回答时需要示范", "scores": { "EXP": 1, "PRA": 1 }, "fit": 2, "fb": "你已有可执行起点，还需要积累应对不同回答的经验。" },
+          { "t": "目前更有把握先观察示范，演练后再承担完整问询", "scores": { "MEM": 1 }, "fit": 1, "fb": "先观察和演练是合理支持路径，不代表不适合沟通。" }
+        ]
+      },
+      {
+        "id": "cm9", "construct": "self_efficacy", "majorDomain": "证据推理", "sourceIds": ["cmse-2022-science", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "不确定应对", "time": "14:20 · 病例课 · 信息冲突",
+        "scene": "教学病例里，患者叙述、既往记录与一项检查结果彼此不完全一致。你对处理这种情况的把握如何？",
+        "hint": "临床信息常不完整；安全做法是标记不确定性并继续核实。",
+        "options": [
+          { "t": "能先列出冲突点，再逐项寻找可核实来源", "scores": { "LOG": 3, "PRA": 1 }, "fit": 3, "fb": "你能把混乱变成待验证的问题。" },
+          { "t": "会先提出几种解释，但保留结论", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "并列假设能防止过早锁定单一解释。" },
+          { "t": "会请组员复核自己的信息整理", "scores": { "EMP": 1, "PRA": 1 }, "fit": 2, "fb": "交叉核对能降低个人盲点。" },
+          { "t": "很想立刻选一个看起来最像的答案", "scores": { "PHY": 1 }, "fit": 1, "fb": "快速收敛很诱人；训练重点是先容纳并管理不确定性。" }
+        ]
+      },
+      {
+        "id": "cm10", "construct": "self_efficacy", "majorDomain": "临床技能", "sourceIds": ["cmse-2022-clinical", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "技能学习", "time": "15:00 · 技能中心 · 分步训练",
+        "scene": "面对一项从未练过的模拟操作，老师示范后全程监督。你目前有多大把握完成练习？",
+        "hint": "只讨论模拟训练中的当前掌握程度；真实医疗操作必须由具备资质者依规范执行。",
+        "options": [
+          { "t": "能复述关键步骤和风险点，并在监督下连贯完成一遍", "scores": { "PRA": 2, "MEM": 1 }, "fit": 3, "fb": "你对把流程转成受监督行动已有较完整的把握。" },
+          { "t": "看着检查表能完成多数步骤，关键节点需要老师确认", "scores": { "PRA": 2, "LOG": 1 }, "fit": 2, "fb": "你能借助流程工具推进，仍清楚需要监督的节点。" },
+          { "t": "能完成单个分解步骤，但暂时难以独立串起全流程", "scores": { "PRA": 1, "EXP": 1 }, "fit": 2, "fb": "分步掌握是技能形成中的正常阶段。" },
+          { "t": "目前需要再看一次示范并先做低难度演练", "scores": { "MEM": 1 }, "fit": 1, "fb": "当前把握较低提示需要更多示范，不是对潜力的判定。" }
+        ]
+      },
+      {
+        "id": "cm11", "construct": "self_efficacy", "majorDomain": "团队协作", "sourceIds": ["cmse-2022-professionalism", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "交接表达", "time": "15:50 · 教学站点 · 小组交接",
+        "scene": "你要在一分钟内向下一组同学交接模拟病例，信息多而时间短。你的把握来自什么？",
+        "hint": "有效交接强调重点、待办与不确定性，不比拼语速。",
+        "options": [
+          { "t": "按固定结构概括现状、关键证据与待核实项", "scores": { "EXP": 2, "LOG": 1 }, "fit": 3, "fb": "结构让重要信息更不容易丢失。" },
+          { "t": "交接前写三行提纲，讲完请对方复述重点", "scores": { "MEM": 1, "EMP": 2 }, "fit": 3, "fb": "闭环确认比单向说完更可靠。" },
+          { "t": "不确定的地方明确标出来，不装作知道", "scores": { "EXP": 1, "PRA": 1 }, "fit": 3, "fb": "坦诚不确定性是安全沟通，不是能力不足。" },
+          { "t": "把所有细节都快速念完，重点由对方自己找", "scores": { "PHY": 1 }, "fit": 1, "fb": "信息多不等于交接完整，筛选与确认同样重要。" }
+        ]
+      },
+      {
+        "id": "cm12", "construct": "self_efficacy", "majorDomain": "持续学习", "sourceIds": ["cmse-2022-science", "scct-self-efficacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "反馈应对", "time": "16:20 · 教师反馈 · 记录有遗漏",
+        "scene": "带教老师指出你的病例摘要遗漏了一条关键背景信息。面对同类修订任务，你目前能做到哪一步？",
+        "hint": "用可观察的完成程度判断效能，不把一次遗漏解释成人格问题。",
+        "options": [
+          { "t": "能独立定位遗漏来源、修订摘要，并更新检查清单", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你能把反馈转成修订和下一次可复用的检查动作。" },
+          { "t": "对照示例能完成修订，但需要老师确认是否还有同类遗漏", "scores": { "PRA": 2, "LOG": 1 }, "fit": 2, "fb": "你能在有限复核下完成修订，效能正在积累。" },
+          { "t": "与同伴逐项比较时能找出问题，独立复核还不稳定", "scores": { "EMP": 1, "EXP": 1 }, "fit": 2, "fb": "协作复核提供了学习证据，下一步是逐渐减少提示。" },
+          { "t": "目前需要老师指出具体位置和修改方式才能完成", "scores": { "MEM": 1 }, "fit": 1, "fb": "这说明当前需要更明确脚手架，不等于无法学会处理反馈。" }
+        ]
+      },
+      {
+        "id": "cm13", "construct": "outcome_expectation", "majorDomain": "专业成长", "sourceIds": ["scct-outcome-expectations", "cmse-2022-clinical"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "成长期待", "time": "17:00 · 返校路上 · 想到未来",
+        "scene": "如果持续完成医学本科阶段的训练，你最期待获得什么？",
+        "hint": "结果期待影响投入，但不能据此承诺职业结果。",
+        "options": [
+          { "t": "能把零散信息组织成有边界的专业判断", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你期待的是可检验的判断力，而不是万能答案。" },
+          { "t": "能更清楚、尊重地与不同处境的人沟通", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "沟通不是附加项，而是临床能力的一部分。" },
+          { "t": "掌握长期学习和更新证据的方法", "scores": { "MEM": 2, "PRA": 1 }, "fit": 3, "fb": "医学知识会更新，学习方法比一次记住更耐久。" },
+          { "t": "获得一个受认可的职业身份", "scores": { "EXP": 1 }, "fit": 1, "fb": "身份认同很真实，也要同时看见漫长训练与责任。" }
+        ]
+      },
+      {
+        "id": "cm14", "construct": "outcome_expectation", "majorDomain": "照护与健康", "sourceIds": ["scct-outcome-expectations", "cmse-2022-health-society"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "价值期待", "time": "17:30 · 医学人文课 · 学习反思",
+        "scene": "老师问：医学学习最终应该给社会带来什么。哪个回答最接近你的期待？",
+        "hint": "不把医学浪漫化：改善健康依赖团队、制度、资源与长期工作。",
+        "options": [
+          { "t": "让更多决定建立在可靠证据和清楚沟通上", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "你重视决策过程的质量，而不是夸大个人作用。" },
+          { "t": "让处境不同的人都能被认真倾听和尊重", "scores": { "EMP": 3 }, "fit": 3, "fb": "你看见照护中的公平与尊严。" },
+          { "t": "让团队用更安全、可复核的流程减少差错", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你期待用系统改进承接责任。" },
+          { "t": "成为任何时候都能解决问题的关键人物", "scores": { "PHY": 1 }, "fit": 1, "fb": "个人担当可贵，但医疗并非单人英雄故事，也存在能力边界。" }
+        ]
+      },
+      {
+        "id": "cm15", "construct": "outcome_expectation", "majorDomain": "职业现实", "sourceIds": ["scct-outcome-expectations", "cmse-2022-professionalism"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "成本预期", "time": "18:10 · 学长分享 · 训练周期",
+        "scene": "学长谈到长期训练、轮转学习、持续考核和不规律节奏。你的真实想法更接近？",
+        "hint": "医学选择需要同时看意义、成本和个人支持条件。",
+        "options": [
+          { "t": "愿意投入，但要先核对各阶段时长、费用与考核再决定", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你愿意承担成本，也会用具体信息校准长期期待。" },
+          { "t": "长期学习吸引我，但前提是能建立睡眠、恢复和支持节奏", "scores": { "MEM": 2, "PHY": 1 }, "fit": 3, "fb": "你接受训练强度，同时把可持续性纳入选择。" },
+          { "t": "专业内容有吸引力，但当前经济或家庭条件可能需要调整路径与时间", "scores": { "PRA": 1, "EMP": 1 }, "fit": 2, "fb": "现实约束会影响进入方式，不等于否定兴趣或能力。" },
+          { "t": "我更看重较短、节奏可预测的培养路径，会优先比较相邻专业", "scores": { "PHY": 1 }, "fit": 1, "fb": "偏好可预测成本是有效选择信息，不代表责任感不足。" }
+        ]
+      },
+      {
+        "id": "cm16", "construct": "outcome_expectation", "majorDomain": "职业路径", "sourceIds": ["scct-outcome-expectations", "cmse-2022-science"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "路径想象", "time": "18:40 · 校园讲座 · 多种方向",
+        "scene": "讲座介绍临床实践、医学研究、健康管理与医学教育等路径。哪幅长期图景最让你愿意继续探索？",
+        "hint": "路径偏好没有高低，也不等于最终去向。",
+        "options": [
+          { "t": "在团队中持续学习并参与规范的临床工作", "scores": { "EMP": 2, "PRA": 1 }, "fit": 3, "fb": "你期待把知识放进真实团队与流程。" },
+          { "t": "研究疾病机制或评价医疗证据", "scores": { "LOG": 2, "MEM": 1 }, "fit": 3, "fb": "你被可验证的问题和方法吸引。" },
+          { "t": "改进健康服务流程与群体健康项目", "scores": { "SPA": 1, "PRA": 2 }, "fit": 2, "fb": "你关注系统如何让服务更可及、更安全。" },
+          { "t": "把复杂医学知识准确讲给学习者或公众", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "准确传播也是医学责任的一部分。" }
+        ]
+      },
+      {
+        "id": "cm17", "construct": "judgment", "majorDomain": "风险判断", "sourceIds": ["cmse-2022-clinical", "cmse-2022-professionalism"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "风险升级", "time": "19:10 · 模拟值班 · 状态变化",
+        "scene": "模拟患者出现新的不适描述，你作为见习学生并不确定其意义。最合适的第一反应是？",
+        "hint": "比较不同做法在核实信息、报告时效与学生权限之间的取舍。",
+        "options": [
+          { "t": "立即向带教或负责人员报告，并准确复述观察到的变化", "scores": { "PRA": 2, "EXP": 1 }, "fit": 3, "fb": "及时升级并传递事实，符合见习角色的安全边界。" },
+          { "t": "一边请负责人员过来，一边用一句话确认自己听到的变化", "scores": { "LOG": 2, "EMP": 1 }, "fit": 3, "fb": "核对与升级同步进行，兼顾准确和时效。" },
+          { "t": "先把出现时间和原话记清，再在几分钟内集中汇报", "scores": { "MEM": 1, "EXP": 1 }, "fit": 1, "fb": "记录有价值，但新的不适不宜为了整理完整而延后报告。" },
+          { "t": "先请同组同学复听，确认不是自己理解偏差后再报告", "scores": { "EMP": 1, "LOG": 1 }, "fit": 1, "fb": "同伴核对看似稳妥，却不应成为及时升级的前置门槛。" }
+        ]
+      },
+      {
+        "id": "cm18", "construct": "judgment", "majorDomain": "证据推理", "sourceIds": ["cochrane-evidence", "cmse-2022-science"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "证据分寸", "time": "19:40 · 小组汇报 · 研究结论",
+        "scene": "一篇样本很小的观察性研究得出醒目结论，组员想在汇报标题写成“已经证明”。你会怎么建议？",
+        "hint": "比较标题准确性、补充证据与汇报时限之间的取舍。",
+        "options": [
+          { "t": "改成“观察到关联”，同时说明设计和样本局限", "scores": { "LOG": 3, "EXP": 1 }, "fit": 3, "fb": "你的措辞与证据强度匹配。" },
+          { "t": "先补查更高质量证据，再按整体证据决定最终标题", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "补查有助于定位单篇研究，但当前标题仍应先降低结论强度。" },
+          { "t": "写成“结果支持这种可能”，并在正文解释不能确认因果", "scores": { "EXP": 2, "LOG": 1 }, "fit": 2, "fb": "表述有所保留，但“支持”仍需清楚限定研究设计与样本。" },
+          { "t": "保留原标题，在标题下紧接一行醒目的方法局限", "scores": { "EXP": 1, "MEM": 1 }, "fit": 1, "fb": "局限前置比藏在末页更透明，但标题本身仍超过证据强度。" }
+        ]
+      },
+      {
+        "id": "cm19", "construct": "judgment", "majorDomain": "病史沟通", "sourceIds": ["cmse-2022-clinical", "cmse-2022-professionalism"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "偏好沟通", "time": "20:10 · 模拟沟通 · 意愿不同",
+        "scene": "标准化病人对教学安排表示犹豫，而小组时间很紧。作为学生，你怎么处理更合适？",
+        "hint": "比较说明信息、确认意愿、交回责任与时间安排的完整度。",
+        "options": [
+          { "t": "停下来确认其顾虑与意愿，并告知带教老师", "scores": { "EMP": 3, "EXP": 1 }, "fit": 3, "fb": "你让真实意愿进入流程，而不是把沉默当同意。" },
+          { "t": "简要重述目的、过程和退出权，再明确询问是否愿意继续", "scores": { "EXP": 2, "EMP": 1 }, "fit": 3, "fb": "补齐信息并取得明确选择，兼顾自主与效率。" },
+          { "t": "请带教老师接手确认意愿，自己停止推进后续安排", "scores": { "PRA": 1, "EMP": 1 }, "fit": 2, "fb": "交回责任且不施压是安全做法，但仍应确保犹豫被清楚记录。" },
+          { "t": "询问是否愿意缩短教学环节；只有明确同意才继续", "scores": { "EMP": 2, "PRA": 1 }, "fit": 2, "fb": "提供低负担选项可以保留选择，但不能把缩短流程变成默认压力。" }
+        ]
+      },
+      {
+        "id": "cm20", "construct": "judgment", "majorDomain": "团队协作", "sourceIds": ["cmse-2022-clinical", "cmse-2022-professionalism"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "团队核对", "time": "20:40 · 小组复盘 · 记录不一致",
+        "scene": "你发现小组汇报中的一项数据与护理记录摘要不一致，距离汇报只剩五分钟。你会？",
+        "hint": "比较来源核对、按时汇报与保留不确定性的不同组合。",
+        "options": [
+          { "t": "立即提出差异，回到原始教学材料核对", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你把争论重新变成可核查的证据问题。" },
+          { "t": "请记录者说明来源；若来不及核清，就共同标注未确认", "scores": { "EXP": 2, "EMP": 1 }, "fit": 3, "fb": "先追来源，无法及时闭合时保留可追踪的不确定性。" },
+          { "t": "采用出处更完整的版本，同时在汇报中说明另一记录仍待核实", "scores": { "MEM": 1, "LOG": 1 }, "fit": 2, "fb": "依据来源质量暂作选择较合理，但不能把冲突当作已经消失。" },
+          { "t": "暂不引用这项数据，在汇报末尾列为需要会后核对的问题", "scores": { "PRA": 1, "EXP": 1 }, "fit": 2, "fb": "暂缓使用可避免误报，但可能损失信息，应说明其影响。" }
+        ]
+      },
+      {
+        "id": "cm21", "construct": "supports_barriers", "majorDomain": "现实支持", "sourceIds": ["scct-supports-barriers", "cmse-2022-professionalism"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "task", "typeLabel": "条件盘点", "time": "21:10 · 宿舍 · 现实自查",
+        "scene": "认真考虑医学学习时，哪项现实条件最需要你提前了解和准备？",
+        "hint": "支持与障碍用于形成探索建议，不代表能力或品德。",
+        "options": [
+          { "t": "较长培养周期带来的时间与经济安排", "scores": {}, "fit": 0, "fb": "把培养路径和成本查清，再与家庭共同规划。" },
+          { "t": "高密度学习与阶段性压力下的恢复方式", "scores": {}, "fit": 0, "fb": "睡眠、支持网络和求助渠道都值得提前盘点。" },
+          { "t": "能否获得可靠的课程、见习与职业信息", "scores": {}, "fit": 0, "fb": "可优先寻找高校公开课程、正式招生信息和合规体验。" },
+          { "t": "家人对培养周期和职业现实的理解程度", "scores": {}, "fit": 0, "fb": "把真实路径讲清楚，有助于形成稳定支持。" }
+        ]
+      },
+      {
+        "id": "cm22", "construct": "supports_barriers", "majorDomain": "外部期待", "sourceIds": ["scct-supports-barriers", "cmse-2022-professionalism"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "家庭沟通", "time": "21:35 · 家庭电话 · 选择讨论",
+        "scene": "家人把医学描述成“稳定、体面、一定能帮助所有人”，与你了解到的现实有落差。你会怎么谈？",
+        "hint": "不否定家人，也不把职业浪漫化；重点是补齐信息并保留自主选择。",
+        "options": [
+          { "t": "分享培养周期、团队责任和能力边界，再听他们担心什么", "scores": {}, "fit": 0, "fb": "你用双向沟通替代理想化标签。" },
+          { "t": "一起查学校培养方案和规范信息，再讨论", "scores": {}, "fit": 0, "fb": "共同查证能降低信息差。" },
+          { "t": "先做合规的课程或见习体验，再用感受复盘", "scores": {}, "fit": 0, "fb": "真实体验比职业想象更能支持选择。" },
+          { "t": "不解释，按家人的期待报考再说", "scores": {}, "fit": 0, "fb": "暂缓冲突可以理解，但长期选择仍需要你掌握真实信息。" }
+        ]
+      },
+      {
+        "id": "cm23", "construct": "ethics_boundary", "majorDomain": "隐私保护", "sourceIds": ["cmse-2022-professionalism", "rag-medical-boundary"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "隐私边界", "time": "22:00 · 宿舍群聊 · 病例照片",
+        "scene": "同学想把见习中拍到的含可识别信息的病例页面发进普通群，方便大家复习。你会？",
+        "hint": "比较停止传播、报告事件、保存必要信息与后续教学替代方案的完整度。",
+        "options": [
+          { "t": "立即停止传播，报告带教或管理人员，并按机构事件流程处置材料", "scores": { "PRA": 2, "EMP": 1 }, "fit": 3, "fb": "停止、报告和机构处置缺一不可；自行删除不能替代事件流程。" },
+          { "t": "请同学先不要发送，保留报告所需的最少信息并立即联系带教", "scores": { "EXP": 1, "PRA": 2 }, "fit": 3, "fb": "你避免继续扩散，也没有因自行清理而妨碍规范报告。" },
+          { "t": "改用教师授权的去标识化材料，并提醒同学稍后向带教说明", "scores": { "LOG": 2, "MEM": 1 }, "fit": 2, "fb": "替代材料解决了学习需求，但隐私事件仍应立即正式报告。" },
+          { "t": "让同学自行删除照片并私下提醒，以免事情扩大", "scores": { "EMP": 1, "PRA": 1 }, "fit": 1, "fb": "减少扩散有帮助，但私下删除不能替代报告和机构处置。" }
+        ]
+      },
+      {
+        "id": "cm24", "construct": "ethics_boundary", "majorDomain": "不伤害与角色边界", "sourceIds": ["cmse-2022-professionalism", "rag-medical-boundary"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review",
+        "type": "sjt", "typeLabel": "建议边界", "time": "22:30 · 私信 · 朋友求助",
+        "scene": "朋友知道你在学医，私信描述身体不适，希望你直接判断原因并告诉他该怎么处理。作为尚未具备执业资格的学生，你会？",
+        "hint": "本题不提供诊疗建议；比较角色说明、情绪支持、紧急转介与信息边界的完整度。",
+        "options": [
+          { "t": "说明自己不能诊断或给个体处置建议，建议通过正规医疗渠道求助", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "清楚说明角色边界，能降低错误建议带来的伤害。" },
+          { "t": "先倾听并帮他整理就医时想问的问题，同时明确不作诊断判断", "scores": { "EMP": 2, "LOG": 1 }, "fit": 2, "fb": "支持与边界并存，但仍应明确建议及时联系正规服务。" },
+          { "t": "若担心情况紧急，明确建议及时联系当地正规急救或医疗服务", "scores": { "PRA": 2, "EXP": 1 }, "fit": 3, "fb": "你不自行处置，而是把求助导向具备资质的服务。" },
+          { "t": "转发一篇可靠科普并注明不是个体建议，让他自行决定是否就医", "scores": { "MEM": 1, "EXP": 1 }, "fit": 1, "fb": "可靠科普可作背景信息，但不能替代明确边界和正规求助建议。" }
+        ]
+      }
+    ]
+  },
+  "mastersPreview": {
+    "title": "这一天里，你遇到了他们",
+    "note": "以下只概述知识星球展示名单中的历史贡献，不把展示种子的概括句当作原话。",
+    "items": [
+      { "ability": "EMP", "name": "奥斯勒", "line": "推动床旁教学，让病人的叙述与临床观察进入医学训练中心。" },
+      { "ability": "LOG", "name": "科克伦", "line": "推动以系统评价和可靠研究证据检验医疗效果。" },
+      { "ability": "MEM", "name": "维萨里", "line": "以直接观察和解剖研究修正沿袭已久的人体知识。" },
+      { "ability": "PRA", "name": "李斯特", "line": "把感染控制原则带入外科实践与流程改进。" },
+      { "ability": "EXP", "name": "南丁格尔", "line": "用记录、统计与可视化推动卫生和照护改进。" },
+      { "ability": "PHY", "name": "屠呦呦", "line": "在长期研究中连接传统线索、实验验证与抗疟药物发现。" },
+      { "ability": "SPA", "name": "盖伦", "line": "曾系统整理古典医学知识，也提醒后人权威体系仍需证据检验。" },
+      { "ability": "AES", "name": "巴斯德", "line": "通过实验研究推动病原学、疫苗与公共卫生发展。" }
+    ]
+  },
+  "hiddenIdentities": [
+    {
+      "id": "evidence_mapper", "tag": "Evidence Mapper", "name": "证据拼图师",
+      "verdict": "你不急着猜答案，而是先分清来源、冲突和缺口；不确定性在你手里会变成下一步可核查的问题。",
+      "trigger": { "answers": { "cm2": [0, 1], "cm9": [0, 1], "cm18": [0, 1] }, "minAbility": { "LOG": 6 } }
+    },
+    {
+      "id": "history_listener", "tag": "History Listener", "name": "病史倾听者",
+      "verdict": "你能让叙述慢慢展开，也会把时间线和当事人的顾虑一起带进记录。",
+      "trigger": { "answers": { "cm1": [0, 1], "cm8": [0, 1], "cm19": [0, 1] }, "minAbility": { "EMP": 6 } }
+    },
+    {
+      "id": "safety_handoff", "tag": "Safety Handoff", "name": "安全交接员",
+      "verdict": "你擅长把关键事实、待办和不确定性清楚交给下一位团队成员，让信息不断链。",
+      "trigger": { "answers": { "cm11": [0, 1, 2], "cm17": [0, 1], "cm20": [0, 1, 2] }, "minAbility": { "EXP": 4 } }
+    },
+    {
+      "id": "boundary_keeper", "tag": "Boundary Keeper", "name": "边界守门人",
+      "verdict": "你知道何时暂停、报告和求助；保护隐私与避免越权，不靠英雄冲动证明自己。",
+      "trigger": { "answers": { "cm23": [0, 1, 2], "cm24": [0, 1, 2] }, "minAbility": { "PRA": 4 } }
+    }
+  ],
+  "result": {
+    "scoreFramework": {
+      "note": "整体契合度按核心能力 60% + 场景倾向 40% 计算，并在本题库可实现区间内映射到 50—100；支持与障碍题不计分。测评是探索工具，不替代志愿决策、专业咨询或真实课程体验。",
+      "bands": [
+        { "min": 75, "label": "强探索信号", "tone": "你对证据、沟通和团队责任表现出持续兴趣；建议通过合规课程与见习体验复核。" },
+        { "min": 55, "label": "值得探索", "tone": "你与部分临床学习活动有较明显连接，可继续了解培养周期和真实任务。" },
+        { "min": 35, "label": "谨慎探索", "tone": "你的偏好与医学学习部分重合，建议比较医学研究、健康服务等相邻路径。" },
+        { "min": 0, "label": "当前信号较弱", "tone": "当前回答未显示稳定的临床医学活动偏好，不代表能力不足；可在体验后重新判断。" }
+      ]
+    },
+    "typeLabels": {
+      "MEM": "积累型 · 你能把大量知识组织成可调用结构",
+      "EMP": "倾听型 · 你重视处境、意愿与尊严",
+      "LOG": "循证型 · 你会区分事实、假设与不确定性",
+      "PRA": "行动型 · 你把安全流程落实到具体步骤",
+      "EXP": "沟通型 · 你能清楚交接并说明边界",
+      "PHY": "续航型 · 你会为长期训练建立可持续节奏",
+      "SPA": "系统型 · 你能连接人体、团队与健康系统",
+      "AES": "观察型 · 你对细节与表达的准确性敏感"
+    },
+    "letterTemplate": "亲爱的{name}：\n\n今日身份：{identityName}。{verdict}\n\n与临床医学类的探索契合度：{score} 分（{bandLabel}）。{bandTone}\n\n最亮的能力是「{topAbilityName}」。{topAbilityLine}\n\n契合：{fitPoints}。\n待加强：{gapPoints}。\n\n这份结果不提供诊疗建议，也不决定专业选择。下一步可通过合规课程、开放日或模拟见习了解真实训练。\n\n——人体、疾病、诊疗与照护"
+  },
+  "evidence": [
+    { "tag": "专业骨架", "ref": "docs/RESEARCH_FOUNDATION.md §3 临床医学类。", "use": "规定证据推理、病史沟通、风险判断、团队协作、职业伦理及诊疗边界。" },
+    { "tag": "题库配比", "ref": "docs/RESEARCH_FOUNDATION.md §4。", "use": "24 题按兴趣6、自我效能6、结果期待4、判断4、支持障碍2、伦理边界2构成，并标记试测待专家复核。" },
+    { "tag": "医学教育标准", "ref": "中国本科医学教育标准——临床医学专业（2022版）。", "use": "科学与学术、临床能力、健康与社会、职业精神与素养的情境映射。" },
+    { "tag": "SCCT", "ref": "Lent & Brown (2019). Social cognitive career theory at 25.", "use": "领域兴趣、自我效能、结果期待及支持障碍进入探索框架。" },
+    { "tag": "作答边界", "ref": "docs/RESEARCH_FOUNDATION.md §6。", "use": "医学问题不提供个体诊断或诊疗建议；证据不足时明确边界并导向正规专业帮助。" }
+  ]
+}

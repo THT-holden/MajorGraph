@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>专业契合度测评</title>
 <link rel="stylesheet" href="../shared/style.css" />
+<style>
+.opt.has-img{display:flex;align-items:center;gap:12px;text-align:left}
+.opt.has-img img{width:96px;height:64px;object-fit:cover;border-radius:8px;flex:none}
+.opt.picked{border-color:var(--gold);color:var(--gold)}
+.opt:disabled{opacity:.55;cursor:default}
+.opt.picked:disabled{opacity:1}
+.fb-toast{margin-top:14px;padding:12px 14px;border-left:2px solid var(--gold);background:rgba(216,170,91,.08);border-radius:0 10px 10px 0;font-size:14px;color:#e8d7b0;animation:fbIn .25s ease}
+@keyframes fbIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.master-card{display:flex;flex-direction:column;gap:6px}
+.master-card b{color:var(--gold)}
+.masters-block h2{margin:0 0 1.4em}
+.disclaim{font-size:12px;color:var(--sub);margin-top:14px}
+</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap">
@@ -13,7 +26,6 @@
     <a href="../index.html">首页</a>
     <a href="index.html" class="active">测评</a>
     <a href="../kg/index.html">知识星球</a>
-    <a href="../novel/index.html">未来之城</a>
   </nav>
 </div></div>
 
@@ -22,13 +34,13 @@
 
 <script src="../shared/app.js"></script>
 <script>
-let MAJOR=null, AB=null, ANSWERS={}, IDX=0, NAME="", COMMON=null, IDENT=null, SBTI=null, BOUNDARY=0, COMMON_TITLE="先认识一下你自己";
+let MAJOR=null, AB=null, ANSWERS={}, IDX=0, NAME="", COMMON=null, IDENT=null, BOUNDARY=0, COMMON_TITLE="先认识一下你自己", LOCKED=false, COMMON_REUSED=false;
+const DISCLAIM = "本测评是自我探索工具，结果仅供参考，不构成志愿填报建议。";
 
 async function boot(){
   const id = APP.qs("id") || "architecture";
   AB = (await APP.load("../data/abilities.json")).dimensions;
   IDENT = await APP.load("../data/identities.json");
-  SBTI = await APP.load("../data/sbti-types.json");
   COMMON = await APP.load("../data/common-questions.json");
   const majors = await APP.load("../data/majors.json");
   const meta = majors.categories.find(m=>m.id===id);
@@ -58,19 +70,28 @@ function renderIntro(){
       <label class="muted" style="font-size:14px">称呼（可留空）</label>
       <input id="nameInput" placeholder="小林" style="width:100%;margin-top:8px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:15px"/>
     </div>
-    <button class="btn" onclick="start()">开始（${n} 题）</button>`;
+    <button class="btn" onclick="start()">开始（${n} 题）</button>
+    <p class="disclaim">${DISCLAIM}</p>`;
 }
 
-function start(){
+function start(forceAll=false){
   NAME = (APP.$("#nameInput")||{}).value || "";
-  IDX = 0; ANSWERS = {};
+  const previous = APP.loadCommonAnswers();
+  const commonIds = COMMON.questions.map(q => q.id);
+  const canReuse = !forceAll && commonIds.length && commonIds.every(id => Number.isInteger(previous[id]));
+  ANSWERS = canReuse ? Object.fromEntries(commonIds.map(id => [id, previous[id]])) : {};
+  IDX = canReuse ? BOUNDARY : 0;
+  COMMON_REUSED = canReuse;
   renderQ();
 }
 
 function renderQ(){
+  LOCKED = false;
   const qs = MAJOR.assessment.questions;
   const q = qs[IDX];
   const app = APP.$("#app");
+  const reusedNotice = COMMON_REUSED && IDX === BOUNDARY
+    ? `<div class="fb-toast">根据之前填写答案已为您跳过通用题</div>` : "";
   app.innerHTML = `
     <div class="q-head">
       <div class="progress"><i style="width:${(IDX/qs.length)*100}%"></i></div>
@@ -83,67 +104,100 @@ function renderQ(){
     </div>
     <div class="scene">${APP.esc(q.scene)}</div>
     <div class="hintline">${APP.esc(q.hint||"")}</div>
+    ${reusedNotice}
     <div id="opts"></div>
-    ${IDX>0?'<button class="btn ghost" onclick="back()" style="margin-top:10px">上一题</button>':''}`;
+    <div id="fbSlot"></div>
+    ${IDX>0 && !(COMMON_REUSED && IDX===BOUNDARY)?'<button class="btn ghost" onclick="back()" style="margin-top:10px">上一题</button>':''}`;
   const opts = APP.$("#opts");
   q.options.forEach((o,i)=>{
-    const b = APP.el("button","opt",APP.esc(o.t));
-    b.onclick=()=>{ ANSWERS[q.id]=i; next(); };
+    const b = APP.el("button", "opt" + (o.img ? " has-img" : ""));
+    b.innerHTML = (o.img ? `<img src="${APP.esc(o.img)}" alt="" loading="lazy"/>` : "") + `<span>${APP.esc(o.t)}</span>`;
+    b.onclick = () => pick(q, i, b);
     opts.appendChild(b);
   });
 }
-function next(){ IDX++; (IDX>=MAJOR.assessment.questions.length)?renderResult():renderQ(); }
-function back(){ if(IDX>0){IDX--; renderQ();} }
 
-function persistResult(r, id, letter, sbti){
+function pick(q, i, btn){
+  if (LOCKED) return;
+  LOCKED = true;
+  ANSWERS[q.id] = i;
+  if (IDX < BOUNDARY) APP.saveCommonAnswers(ANSWERS);
+  APP.$$("#opts .opt").forEach(b=>{ b.disabled = true; });
+  btn.classList.add("picked");
+  const fb = (q.options[i] || {}).fb;
+  if (fb) {
+    APP.$("#fbSlot").innerHTML = `<div class="fb-toast">${APP.esc(fb)}</div>`;
+    setTimeout(next, 1100);
+  } else {
+    setTimeout(next, 200);
+  }
+}
+
+function next(){ IDX++; (IDX>=MAJOR.assessment.questions.length)?renderResult():renderQ(); }
+function back(){ if(IDX>0 && !LOCKED){IDX--; renderQ();} }
+
+function persistResult(r, id, letter){
   APP.saveAssessment(MAJOR.id, {
     letter,
     scorePct: r.scorePct,
     identityName: id.primary.name,
     identityTag: id.primary.tag,
-    sbtiCode: sbti.code,
-    sbtiName: sbti.name,
     name: NAME,
     bandLabel: r.band.label || "",
+    topAbilities: r.top.map(t=>t[0]),
   });
+}
+
+function mastersBlock(topIds){
+  const mp = MAJOR.mastersPreview;
+  if (!mp || !mp.items || !mp.items.length) return "";
+  const hits = mp.items.filter(m => topIds.includes(m.ability));
+  const rest = mp.items.filter(m => !topIds.includes(m.ability));
+  const picks = hits.concat(rest).slice(0, 3);
+  return `
+    <div class="sec masters-block">
+      <h2>${APP.esc(mp.title || "这一天里，你遇到了他们")}</h2>
+      <div class="grid c3">
+        ${picks.map(m=>`
+          <a class="card master-card" href="../kg/index.html?major=${APP.esc(MAJOR.id)}">
+            <b>${APP.esc(m.name)}</b>
+            <span class="muted" style="font-size:13px">${APP.esc(m.line)}</span>
+          </a>`).join("")}
+      </div>
+    </div>`;
 }
 
 function renderSavedLetter(saved){
   const app = APP.$("#app");
-  const sbtiLine = saved.sbtiCode ? `${APP.esc(saved.sbtiCode)} · ${APP.esc(saved.sbtiName || "")}` : "";
   app.innerHTML = `
     <div class="kicker">结果信</div>
     <h1 style="margin:.2em 0 .3em">${APP.esc(MAJOR.name)}</h1>
-    ${sbtiLine ? `<p class="muted">SBTI ${sbtiLine}</p>` : ""}
+    ${saved.identityName ? `<p class="muted">今日身份 · ${APP.esc(saved.identityName)}</p>` : ""}
     <p class="muted">${saved.scorePct != null ? (saved.scorePct + " 分") : ""}${saved.bandLabel ? " · " + APP.esc(saved.bandLabel) : ""}</p>
     <div class="sec"><div class="letter">${APP.esc(saved.letter)}</div></div>
+    ${mastersBlock(saved.topAbilities || [])}
     <div class="sec center">
       <a class="btn" href="../kg/index.html?major=${APP.esc(MAJOR.id)}">去知识星球</a>
-      <div style="margin-top:18px"><button class="btn ghost" onclick="renderIntro()">重新测评</button></div>
+      <div style="margin-top:18px"><button class="btn ghost" onclick="restartAll()">重新测评</button></div>
+      <p class="disclaim">${DISCLAIM}</p>
     </div>`;
 }
 
 function renderResult(){
   const r = APP.scoreAssessment(MAJOR, ANSWERS);
   const id = APP.resolveIdentity(MAJOR, r, ANSWERS, IDENT);
-  const sbti = APP.resolveSBTI(r.abilities, SBTI);
-  const letter = APP.buildLetter(MAJOR, r, NAME, AB, id, sbti);
-  persistResult(r, id, letter, sbti);
+  const letter = APP.buildLetter(MAJOR, r, NAME, AB, id);
+  persistResult(r, id, letter);
   const app = APP.$("#app");
   const P = id.primary;
   app.innerHTML = `
     <div class="kicker">测评结果</div>
     <h1 style="margin:.2em 0 .3em">${APP.esc(MAJOR.name)}</h1>
     <div class="card" style="border-color:${MAJOR.color};background:linear-gradient(135deg,#221c12,#1a1f2b)">
-      <span class="tag on" style="border-color:#e8b84a;color:#e8b84a">SBTI ${APP.esc(sbti.code)}</span>
-      <h2 style="margin:.2em 0 .15em;font-size:26px">${APP.esc(sbti.name)}</h2>
-      <p style="margin:0;font-size:15px;line-height:1.7;color:#e8dcc8">${APP.esc(sbti.tagline)}</p>
-    </div>
-    <div class="card" style="margin-top:14px">
-      ${P.hidden?'<span class="tag on">隐藏身份</span>':'<span class="tag">今日身份</span>'}
+      ${P.hidden?'<span class="tag on" style="border-color:#e8b84a;color:#e8b84a">隐藏身份</span>':'<span class="tag">今日身份</span>'}
       <div style="font-size:13px;color:${MAJOR.color};margin-top:6px">${APP.esc(P.tag)}</div>
-      <h3 style="margin:.2em 0">${APP.esc(P.name)}</h3>
-      <p class="muted" style="margin:0">${APP.esc(P.verdict)}</p>
+      <h2 style="margin:.2em 0 .15em;font-size:26px">${APP.esc(P.name)}</h2>
+      <p style="margin:0;font-size:15px;line-height:1.7;color:#e8dcc8">${APP.esc(P.verdict)}</p>
     </div>
     <div class="radar-wrap" style="margin-top:18px">
       <canvas class="radar" style="width:280px;height:280px"></canvas>
@@ -154,18 +208,28 @@ function renderResult(){
       </div>
     </div>
     <div class="sec"><h2>给你的一封信</h2><div class="letter">${APP.esc(letter)}</div></div>
+    ${mastersBlock(r.top.map(t=>t[0]))}
     <div class="sec center">
       <a class="btn" href="../kg/index.html?major=${APP.esc(MAJOR.id)}">进入知识星球</a>
-      <div style="margin-top:18px"><button class="btn ghost" onclick="renderIntro()">重新测一次</button></div>
+      <div style="margin-top:18px"><button class="btn ghost" onclick="start(true)">重新测一次</button></div>
+      <p class="disclaim">${DISCLAIM}</p>
     </div>`;
   const cv = APP.$("canvas.radar");
-  const vals={}; AB.forEach(a=>vals[a.id]=Math.max(0,(r.abilities[a.id]||0)));
+  const vals={}; AB.forEach(a=>{ const mx=r.abilityMax[a.id]||0; vals[a.id]=mx?6*Math.max(0,(r.abilities[a.id]||0))/mx:0; });
   APP.drawRadar(cv, AB, vals, 6, MAJOR.color);
+}
+function restartAll(){
+  const saved = APP.loadAssessment(MAJOR.id);
+  NAME = (saved && saved.name) || "";
+  COMMON_REUSED = false;
+  IDX = 0;
+  ANSWERS = {};
+  renderQ();
 }
 
 function renderEvidence(){
   const f = APP.$("#evi");
-  f.innerHTML = "测评设计依据： " + MAJOR.evidence.map(e=>`${APP.esc(e.tag)}（${APP.esc(e.ref)}）`).join(" ｜ ");
+  f.innerHTML = "测评设计依据： " + MAJOR.evidence.map(e=>`${APP.esc(e.tag)}（${APP.esc(e.ref)}）`).join(" ｜ ") + "<br/>" + APP.esc(DISCLAIM);
 }
 boot();
 </script>

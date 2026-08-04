@@ -1,0 +1,323 @@
+{
+  "id": "education",
+  "name": "教育学类",
+  "code": "0401",
+  "district": "学习、发展、成长",
+  "color": "#c9a8ff",
+  "intro": "教育学研究学习者发展、课程教学、学校制度与教育公平；它既关心具体学习活动，也关心证据、制度和持续改进，不等于只练上课技巧。",
+  "subMajors": [
+    { "code": "040101", "name": "教育学", "note": "研究教育原理、课程教学、学校与社会。" },
+    { "code": "040104", "name": "教育技术学", "note": "研究技术支持下的学习设计、资源与评价。" },
+    { "code": "040106", "name": "学前教育", "note": "关注幼儿发展、保育、课程与家庭协同。" },
+    { "code": "040108", "name": "特殊教育", "note": "关注不同学习需要与可及性支持。" }
+  ],
+  "coreAbilities": ["EMP", "EXP", "LOG", "MEM", "PRA"],
+  "abilityWeights": { "EMP": 3, "EXP": 2, "LOG": 2, "MEM": 2, "PRA": 2, "SPA": 1, "AES": 1, "PHY": 1 },
+  "assessment": {
+    "intro": "8 道通用题 + 24 道专项题，约 10 分钟。跟一名教育学学生过一天：观察学习、设计活动、收集证据、支持差异并反思改进。没有标准人格，凭第一直觉选。",
+    "dayTitle": "教育学学生的一天",
+    "sectionTitle": "教育学学生的一天",
+    "questions": [
+      {
+        "id": "edu1", "construct": "interest_activity", "majorDomain": "education", "sourceIds": ["scct-interest", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "学习观察",
+        "time": "07:40 · 见习教室 · 早读前", "scene": "你提前到教室，几名学生在用不同方式记同一组概念。你最想先做什么？", "hint": "观察兴趣落在学习过程，而不是给学生贴标签。",
+        "options": [
+          { "t": "记下他们各自怎么开始、在哪里停顿", "scores": { "EMP": 2, "MEM": 1 }, "fit": 3, "fb": "你先保存过程证据，不急着解释。" },
+          { "t": "问两名学生为什么选这种记法", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "你把学习者自己的解释也纳入观察。" },
+          { "t": "比较几种记法的信息结构", "scores": { "LOG": 2, "SPA": 1 }, "fit": 2, "fb": "你关注策略如何组织知识。" },
+          { "t": "先体验其中一种方法，看看操作感受", "scores": { "PRA": 2 }, "fit": 2, "fb": "你倾向从亲自试用理解学习任务。" }
+        ]
+      },
+      {
+        "id": "edu2", "construct": "interest_activity", "majorDomain": "education", "sourceIds": ["scct-interest", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "误概念探查",
+        "time": "08:30 · 课堂观察 · 科学课", "scene": "不少学生答对了题，却无法解释理由。哪件事最让你想继续追下去？", "hint": "答对不一定等于理解，观察你对学习证据的好奇点。",
+        "options": [
+          { "t": "设计一个变式问题，看知识能否迁移", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你想用新情境检验理解，而不只看答案。" },
+          { "t": "请学生画出自己的思考过程", "scores": { "SPA": 2, "EXP": 1 }, "fit": 3, "fb": "你在把不可见的思考变成可讨论的证据。" },
+          { "t": "对照教材，找出容易形成误解的表述", "scores": { "MEM": 2, "LOG": 1 }, "fit": 2, "fb": "你从知识呈现方式寻找线索。" },
+          { "t": "观察同伴讨论后答案是否变化", "scores": { "EMP": 2 }, "fit": 2, "fb": "你对互动如何改变理解很敏感。" }
+        ]
+      },
+      {
+        "id": "edu3", "construct": "interest_activity", "majorDomain": "education", "sourceIds": ["scct-interest", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "活动设计",
+        "time": "09:40 · 课程研讨 · 小组任务", "scene": "要帮助学生理解“规则如何影响合作”，你最想参与哪部分设计？", "hint": "教育活动要连接目标、经历与证据，不只是把现场做热闹。",
+        "options": [
+          { "t": "把抽象概念改写成可体验的合作挑战", "scores": { "PRA": 2, "AES": 1 }, "fit": 3, "fb": "你擅长把概念变成可经历的任务。" },
+          { "t": "预想不同规则会带来哪些行为变化", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3, "fb": "你在活动开始前先推演机制。" },
+          { "t": "设计讨论问题，让学生解释自己的选择", "scores": { "EXP": 2, "EMP": 1 }, "fit": 3, "fb": "你重视体验之后的意义建构。" },
+          { "t": "制作清楚好用的任务材料和流程卡", "scores": { "PRA": 2, "MEM": 1 }, "fit": 2, "fb": "你关注活动能否被顺畅执行。" }
+        ]
+      },
+      {
+        "id": "edu4", "construct": "interest_activity", "majorDomain": "education", "sourceIds": ["scct-interest", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "评价证据",
+        "time": "10:50 · 研究中心 · 政策数据", "scene": "一项课后服务政策已运行一年，研究组要评估它是否改善了学习机会。你最想负责哪项工作？", "hint": "教育研究与政策评估需要把问题、证据和群体差异连接起来。",
+        "options": [
+          { "t": "比较不同地区和群体参与机会的变化", "scores": { "LOG": 2, "SPA": 1 }, "fit": 3, "fb": "你愿意用分组证据检查政策是否真正扩大机会。" },
+          { "t": "访谈学生、家庭和学校，理解执行差异", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "你让多方经验进入政策评估，而不只看总量。" },
+          { "t": "核查指标口径、样本缺失和前后可比性", "scores": { "MEM": 2, "LOG": 1 }, "fit": 3, "fb": "你重视研究证据能否支持结论。" },
+          { "t": "把研究发现整理成可供管理者试行的改进方案", "scores": { "PRA": 2, "EXP": 1 }, "fit": 2, "fb": "你关注证据如何进入教育政策行动。" }
+        ]
+      },
+      {
+        "id": "edu5", "construct": "interest_activity", "majorDomain": "education", "sourceIds": ["scct-interest", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "差异支持",
+        "time": "12:30 · 学校议事会 · 支持方案", "scene": "学校准备更新特殊学习需要支持方案。你最想参与哪一部分治理工作？", "hint": "特殊教育与学校治理需要让需求、资源、程序和共同目标同时可见。",
+        "options": [
+          { "t": "和学生及家庭共同确认实际需要与选择", "scores": { "EMP": 2, "EXP": 1 }, "fit": 3, "fb": "你不替当事人定义支持，而是让其参与治理。" },
+          { "t": "梳理申请、评估、执行和申诉流程是否清楚", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "你关注支持如何通过可靠程序持续运行。" },
+          { "t": "比较人力、设备和培训投入的优先顺序", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你愿意在真实资源约束中安排支持。" },
+          { "t": "检查通用课程和校园空间能否减少额外障碍", "scores": { "PRA": 2, "AES": 1 }, "fit": 2, "fb": "你从环境设计减少对个别补救的依赖。" }
+        ]
+      },
+      {
+        "id": "edu6", "construct": "interest_activity", "majorDomain": "education", "sourceIds": ["scct-interest", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "制度视角",
+        "time": "13:20 · 幼儿园 · 数字工具试点", "scene": "幼儿园准备试用一款数字故事工具，也要照顾发展节奏、可及性和家庭数据。你最想研究什么？", "hint": "教育技术不是只看新颖程度，还要结合儿童发展、特殊需要、证据和隐私。",
+        "options": [
+          { "t": "工具是否符合幼儿注意、语言和互动特点", "scores": { "EMP": 2, "MEM": 1 }, "fit": 3, "fb": "你把儿童发展规律放在技术选择之前。" },
+          { "t": "界面能否支持不同感官、动作和表达需要", "scores": { "SPA": 2, "AES": 1 }, "fit": 3, "fb": "你关注教育技术的可及性和多样使用路径。" },
+          { "t": "怎样设计小规模试测，比较使用前后的学习证据", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你希望用研究而非新奇感判断工具价值。" },
+          { "t": "收集哪些数据才必要，家长和儿童如何知情参与", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "你让数据边界和家庭协同进入技术设计。" }
+        ]
+      },
+      {
+        "id": "edu7", "construct": "self_efficacy", "majorDomain": "education", "sourceIds": ["scct-self-efficacy", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "观察记录",
+        "time": "14:00 · 微格教室 · 第一次观察", "scene": "老师让你独立记录十分钟小组学习。你对形成可信观察记录有多大把握？", "hint": "按当前能独立完成的程度选择，不要求一开始就面面俱到。",
+        "options": [
+          { "t": "很有把握：能独立聚焦问题、记录行为并区分观察与解释", "scores": { "MEM": 3 }, "fit": 3, "fb": "你对形成可核查的观察证据已有稳定信心。" },
+          { "t": "较有把握：借助座位图和时间表能完成主要记录", "scores": { "MEM": 2 }, "fit": 2, "fb": "结构化工具能支持你覆盖关键互动。" },
+          { "t": "有些把握：先试录并与同伴核对后能继续", "scores": { "MEM": 1 }, "fit": 1, "fb": "小规模试录和核对能帮助你积累独立观察经验。" },
+          { "t": "暂时把握不大：需要看一份示范记录后再尝试", "scores": {}, "fit": 0, "fb": "从短片段和示范记录起步，是合理的训练路径。" }
+        ]
+      },
+      {
+        "id": "edu8", "construct": "self_efficacy", "majorDomain": "education", "sourceIds": ["scct-self-efficacy", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "目标对齐",
+        "time": "14:30 · 备课室 · 修改活动", "scene": "你发现有趣的游戏与学习目标联系不强。你对重新对齐目标、活动和证据有多大把握？", "hint": "选择当前能独立调整到的程度。",
+        "options": [
+          { "t": "很有把握：能独立重写目标并逐环节检查证据", "scores": { "PRA": 3 }, "fit": 3, "fb": "你对目标、活动与评价对齐已有稳定信心。" },
+          { "t": "较有把握：比较几个替代方案后能完成调整", "scores": { "PRA": 2 }, "fit": 2, "fb": "方案比较能支持你作出有依据的设计选择。" },
+          { "t": "有些把握：经过小组试做和反馈后能修改", "scores": { "PRA": 1 }, "fit": 1, "fb": "试测证据能帮助你逐步形成独立设计判断。" },
+          { "t": "暂时把握不大：需要示范如何从目标反推活动", "scores": {}, "fit": 0, "fb": "可从单一目标和一个证据点开始练习反向设计。" }
+        ]
+      },
+      {
+        "id": "edu9", "construct": "self_efficacy", "majorDomain": "education", "sourceIds": ["scct-self-efficacy", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "形成性评价",
+        "time": "15:00 · 评价设计 · 离下课五分钟", "scene": "你要设计两分钟退出条，判断学生下一步需要什么支持。你对完成这项评价设计有多大把握？", "hint": "按你能独立让评价服务后续行动的程度选择。",
+        "options": [
+          { "t": "很有把握：能独立围绕目标设计题目并预设后续支持", "scores": { "LOG": 3 }, "fit": 3, "fb": "你能把测量信息直接连接到下一步行动。" },
+          { "t": "较有把握：参考模板并按本课目标改写后能完成", "scores": { "LOG": 2 }, "fit": 2, "fb": "你能利用资源，同时保持评价的目标针对性。" },
+          { "t": "有些把握：与同伴讨论评分线索后能完成", "scores": { "LOG": 1 }, "fit": 1, "fb": "共同确认判断标准有助于建立评价设计信心。" },
+          { "t": "暂时把握不大：需要示范如何由答案决定下一步支持", "scores": {}, "fit": 0, "fb": "可先练习一题对应一种后续支持的简单设计。" }
+        ]
+      },
+      {
+        "id": "edu10", "construct": "self_efficacy", "majorDomain": "education", "sourceIds": ["scct-self-efficacy", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "差异化方案",
+        "time": "15:30 · 作业设计 · 学习差异", "scene": "要为阅读速度和表达方式不同的学生调整任务，同时保留共同标准。你有多大把握？", "hint": "按你能独立区分共同目标与可变路径的程度选择。",
+        "options": [
+          { "t": "很有把握：能独立列清共同目标、可变路径和评价标准", "scores": { "EMP": 3 }, "fit": 3, "fb": "你对设计不降低共同期待的差异化支持已有信心。" },
+          { "t": "较有把握：参考已有支架能提供多种表达路径", "scores": { "EMP": 2 }, "fit": 2, "fb": "你能借助资源减少表达媒介造成的额外障碍。" },
+          { "t": "有些把握：与学生沟通实际需要后能调整任务", "scores": { "EMP": 1 }, "fit": 1, "fb": "共同定义支持方式能帮助你形成更可靠的设计。" },
+          { "t": "暂时把握不大：需要示范如何保持共同标准", "scores": {}, "fit": 0, "fb": "可先从固定一个目标、改变一种呈现方式开始练习。" }
+        ]
+      },
+      {
+        "id": "edu11", "construct": "self_efficacy", "majorDomain": "education", "sourceIds": ["scct-self-efficacy", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "反馈沟通",
+        "time": "16:00 · 作业反馈 · 面对挫败", "scene": "一名学生看到修改意见后说“我就是学不会”。你对给出具体且保留主动性的反馈有多大把握？", "hint": "按当前能独立完成的程度选择。",
+        "options": [
+          { "t": "很有把握：能定位具体卡点、确认进展并共定下一步", "scores": { "EXP": 3 }, "fit": 3, "fb": "你能把笼统挫败转成有证据、可行动的反馈。" },
+          { "t": "较有把握：准备几个修改选项后能完成沟通", "scores": { "EXP": 2 }, "fit": 2, "fb": "选项能帮助你兼顾具体建议与学习者选择权。" },
+          { "t": "有些把握：看完整学习过程或请教同伴后能回应", "scores": { "EXP": 1 }, "fit": 1, "fb": "补充信息能提高反馈准确性，也可继续练习即时定位。" },
+          { "t": "暂时把握不大：需要示范如何回应这类挫败表达", "scores": {}, "fit": 0, "fb": "可从“事实—下一步—选择权”的反馈结构开始练习。" }
+        ]
+      },
+      {
+        "id": "edu12", "construct": "self_efficacy", "majorDomain": "education", "sourceIds": ["scct-self-efficacy", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "反思改进",
+        "time": "16:40 · 复盘会 · 活动效果一般", "scene": "你负责的活动没有出现预期讨论。你对用证据诊断并提出下一轮改进有多大把握？", "hint": "反思不是责备自己，请按当前能独立完成的程度选择。",
+        "options": [
+          { "t": "很有把握：能独立区分设计与执行问题并提出试测方案", "scores": { "PRA": 3 }, "fit": 3, "fb": "你对证据诊断和小步迭代已有完整行动框架。" },
+          { "t": "较有把握：回看关键片段后能提出一项改进", "scores": { "PRA": 2 }, "fit": 2, "fb": "聚焦关键片段能帮助你把失落转成行动。" },
+          { "t": "有些把握：比较同伴观察或学生访谈后能改进", "scores": { "PRA": 1 }, "fit": 1, "fb": "多视角证据能支持你逐步形成独立诊断能力。" },
+          { "t": "暂时把握不大：需要带着评价框架共同复盘", "scores": {}, "fit": 0, "fb": "从目标、证据、偏差三个问题开始复盘即可逐步提升。" }
+        ]
+      },
+      {
+        "id": "edu13", "construct": "outcome_expectation", "majorDomain": "education", "sourceIds": ["scct-outcome-expectations", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "专业收获",
+        "time": "17:10 · 生涯讲座 · 四年以后", "scene": "如果持续投入教育学训练四年，你预计哪项收益最可能支撑自己继续学习？", "hint": "结果期待关注你认为投入会带来什么，而不是单一职业出口。",
+        "options": [
+          { "t": "能从学习证据判断问题并设计支持", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你期待的是诊断与设计的专业循环。" },
+          { "t": "能理解不同发展阶段和学习处境", "scores": { "EMP": 2, "MEM": 1 }, "fit": 3, "fb": "你希望形成更细致的学习者视角。" },
+          { "t": "能研究课程、学校与社会制度", "scores": { "SPA": 2, "LOG": 1 }, "fit": 3, "fb": "你的视野不止停在一间教室。" },
+          { "t": "能把复杂教育问题讲清并推动协作", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "你期待成为连接研究与实践的人。" }
+        ]
+      },
+      {
+        "id": "edu14", "construct": "outcome_expectation", "majorDomain": "education", "sourceIds": ["scct-outcome-expectations", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "职业图景",
+        "time": "17:25 · 生涯讲座 · 多种去向", "scene": "如果持续接受教育学训练，你预计哪类工作收益最可能让投入变得值得？", "hint": "选择你认为专业训练较可能带来的任务结果，不保证单一路径。",
+        "options": [
+          { "t": "能长期观察学习变化并持续改进实践", "scores": { "MEM": 2, "PHY": 1 }, "fit": 3, "fb": "你重视长期反馈，而非一次表现。" },
+          { "t": "能设计让更多人获得学习机会的项目", "scores": { "EMP": 2, "PRA": 1 }, "fit": 3, "fb": "你期待把公平关切落实为方案。" },
+          { "t": "能用研究证据影响课程或制度决策", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "你希望证据进入更大尺度的改变。" },
+          { "t": "能在不同角色间迁移教育专业能力", "scores": { "SPA": 2, "MEM": 1 }, "fit": 2, "fb": "你看重专业能力的可迁移性。" }
+        ]
+      },
+      {
+        "id": "edu15", "construct": "outcome_expectation", "majorDomain": "education", "sourceIds": ["scct-outcome-expectations", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "训练预期",
+        "time": "17:40 · 课程介绍 · 真实成本", "scene": "课程包含理论阅读、研究方法、统计、观察记录和反复修改方案。你怎么看这套训练？", "hint": "教育学同时需要人文理解、研究证据与实践迭代。",
+        "options": [
+          { "t": "跨度大，但正好能连接人、证据和制度", "scores": { "SPA": 2, "MEM": 1 }, "fit": 3, "fb": "你接受教育问题需要多种方法共同解释。" },
+          { "t": "研究方法有挑战，我愿意从真实问题学起", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你愿意让方法服务问题，而不是绕开证据。" },
+          { "t": "反复修改会辛苦，但过程反馈对我有吸引力", "scores": { "PHY": 2, "PRA": 1 }, "fit": 2, "fb": "你对迭代成本有现实预期。" },
+          { "t": "我会先体验课程，再判断哪类任务适合自己", "scores": { "MEM": 1, "EMP": 1 }, "fit": 2, "fb": "用体验校准期待，比凭标签决定更稳妥。" }
+        ]
+      },
+      {
+        "id": "edu16", "construct": "outcome_expectation", "majorDomain": "education", "sourceIds": ["scct-outcome-expectations", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "改变尺度",
+        "time": "18:00 · 离开学校 · 想象未来", "scene": "如果长期参与教育研究或实践，你预计最可能留下哪类有限但可观察的改变？", "hint": "结果期待可以发生在个人、课程、组织或制度层面，也应保留不确定性。",
+        "options": [
+          { "t": "部分学习者更清楚自己的学习策略及其边界", "scores": { "EMP": 2, "MEM": 1 }, "fit": 3, "fb": "你预期专业支持能增强学习自主性，而非保证所有人同样改变。" },
+          { "t": "一套课程依据多轮证据逐步改进", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你期待留下可检验、可继续迭代的成果。" },
+          { "t": "一个组织建立更透明且可复核的支持机制", "scores": { "SPA": 2, "EMP": 1 }, "fit": 3, "fb": "你预期制度改进能稳定减少部分环境障碍。" },
+          { "t": "不同角色形成更持续的协作流程，但仍需协调分歧", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "你对跨角色协作抱有现实而有限的期待。" }
+        ]
+      },
+      {
+        "id": "edu17", "construct": "judgment", "majorDomain": "education", "sourceIds": ["research-foundation-education", "assessment-formative"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "误概念判断",
+        "time": "18:30 · 晚课研讨 · 答案都对", "scene": "学生靠口诀答对练习，但换个情境就出错。下一步最值得优先做什么？", "hint": "判断的重点是获得更有效的理解证据。",
+        "options": [
+          { "t": "让学生解释口诀适用的条件并举反例", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "你把记忆结果推进到条件理解。" },
+          { "t": "再给一组由易到难的变式任务", "scores": { "PRA": 2, "LOG": 1 }, "fit": 3, "fb": "你用任务序列定位迁移边界。" },
+          { "t": "请学生比较两种解法的差异", "scores": { "EXP": 2, "SPA": 1 }, "fit": 2, "fb": "比较能帮助学生看见方法结构。" },
+          { "t": "记录常见错误，下次集中设计讲解", "scores": { "MEM": 2, "PRA": 1 }, "fit": 2, "fb": "你为后续教学积累了模式证据。" }
+        ]
+      },
+      {
+        "id": "edu18", "construct": "judgment", "majorDomain": "education", "sourceIds": ["research-foundation-education", "differentiated-support"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "参与差异",
+        "time": "19:00 · 小组活动 · 有人沉默", "scene": "小组讨论中一名学生很少发言，但笔记完整。你首先如何判断？", "hint": "可见发言量不是参与和学习的唯一证据。",
+        "options": [
+          { "t": "先结合笔记、任务产出与本人感受再判断", "scores": { "EMP": 2, "LOG": 1 }, "fit": 3, "fb": "你避免用单一行为替代完整证据。" },
+          { "t": "提供书写、提问或总结等不同参与角色", "scores": { "EMP": 2, "PRA": 1 }, "fit": 3, "fb": "你扩展参与方式，而非强迫同一种表达。" },
+          { "t": "观察小组规则是否让部分声音更难进入", "scores": { "SPA": 2, "EMP": 1 }, "fit": 3, "fb": "你把个体现象放回互动结构中理解。" },
+          { "t": "课后询问怎样的参与方式更舒服有效", "scores": { "EXP": 2, "EMP": 1 }, "fit": 3, "fb": "你愿意与学生共同定义支持方式。" }
+        ]
+      },
+      {
+        "id": "edu19", "construct": "judgment", "majorDomain": "education", "sourceIds": ["research-foundation-education", "assessment-formative"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "证据冲突",
+        "time": "19:30 · 数据讨论 · 两种结果", "scene": "小测分数上升，但学生访谈显示很多人仍说不清核心概念。你会怎样处理？", "hint": "不同证据冲突时，不应只挑支持预期的一种。",
+        "options": [
+          { "t": "检查小测是否只测了熟悉题型和记忆", "scores": { "LOG": 3 }, "fit": 3, "fb": "你先审视测量是否覆盖目标。" },
+          { "t": "补充迁移任务，比较三类证据的关系", "scores": { "LOG": 2, "PRA": 1 }, "fit": 3, "fb": "你用新证据澄清冲突，而非仓促结论。" },
+          { "t": "按学生表现分组访谈，寻找差异模式", "scores": { "MEM": 2, "EMP": 1 }, "fit": 3, "fb": "你关注平均结果掩盖的群体差异。" },
+          { "t": "暂时保留结论，在报告中说明不确定性", "scores": { "EXP": 2, "LOG": 1 }, "fit": 2, "fb": "诚实呈现边界也是专业判断。" }
+        ]
+      },
+      {
+        "id": "edu20", "construct": "judgment", "majorDomain": "education", "sourceIds": ["research-foundation-education", "education-equity"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "公平判断",
+        "time": "20:00 · 方案评审 · 统一要求", "scene": "一项线上作业要求全员当晚提交，但部分学生家中设备或照护条件不同。最合理的改进起点是？", "hint": "公平不必等于所有人走完全相同的路径。",
+        "options": [
+          { "t": "保留共同目标，提供线下材料和弹性时段", "scores": { "EMP": 2, "PRA": 1 }, "fit": 3, "fb": "你减少条件差异造成的非目标门槛。" },
+          { "t": "先调查障碍类型，再决定支持组合", "scores": { "LOG": 2, "EMP": 1 }, "fit": 3, "fb": "你让方案响应真实需求而非想象。" },
+          { "t": "允许多种提交形式，并公开共同评价标准", "scores": { "EXP": 2, "AES": 1 }, "fit": 3, "fb": "你兼顾表达可及性与标准透明。" },
+          { "t": "安排校内可使用设备的时间与空间", "scores": { "PRA": 2, "SPA": 1 }, "fit": 3, "fb": "你从资源环境补足参与条件。" }
+        ]
+      },
+      {
+        "id": "edu21", "construct": "supports_barriers", "majorDomain": "education", "sourceIds": ["scct-supports-barriers", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "task", "typeLabel": "学习条件",
+        "time": "20:30 · 自习室 · 现实盘点", "scene": "如果开始系统学习教育学，哪项现实条件最需要你提前补足？", "hint": "支持与障碍用于生成行动建议，不把条件差异当能力高低。",
+        "options": [
+          { "t": "接触真实学习场景和观察机会", "scores": {}, "fit": 0, "fb": "可从公开课观察、志愿项目或访谈练习逐步积累。" },
+          { "t": "阅读理论与研究论文的方法", "scores": {}, "fit": 0, "fb": "从带问题的短文精读和概念卡片开始更可持续。" },
+          { "t": "统计和研究方法的基础", "scores": {}, "fit": 0, "fb": "围绕一个真实教育问题学习方法，门槛会更具体。" },
+          { "t": "能讨论、试做并互相反馈的同伴", "scores": {}, "fit": 0, "fb": "课程社群、读书会与项目小组都可成为支持来源。" }
+        ]
+      },
+      {
+        "id": "edu22", "construct": "supports_barriers", "majorDomain": "education", "sourceIds": ["scct-supports-barriers", "research-foundation-education"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "外部期待",
+        "time": "21:00 · 回宿舍路上 · 家人来电", "scene": "家人把教育学简单理解为“毕业去当老师，工作稳定”。你自己的兴趣更偏研究或课程设计。你会？", "hint": "外部支持可能伴随信息差，选择需要基于更完整的职业图景。",
+        "options": [
+          { "t": "整理课程与职业信息，再和家人具体讨论", "scores": {}, "fit": 0, "fb": "补足信息比争论标签更容易形成有效支持。" },
+          { "t": "先参加体验项目，用真实感受校准自己", "scores": {}, "fit": 0, "fb": "体验能帮助你把偏好说得更具体。" },
+          { "t": "咨询不同岗位从业者，比较真实任务", "scores": {}, "fit": 0, "fb": "多角色信息可避免把专业等同于单一职业。" },
+          { "t": "说明感谢他们的支持，但保留探索空间", "scores": {}, "fit": 0, "fb": "清楚表达边界，也能维护支持关系。" }
+        ]
+      },
+      {
+        "id": "edu23", "construct": "ethics_boundary", "majorDomain": "education", "sourceIds": ["research-foundation-education", "education-equity"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "评价边界",
+        "time": "21:30 · 作业分析 · 排名建议", "scene": "同伴建议公开全班每周排名来“激励进步”，现有数据只来自一次小测。你会怎样讨论？", "hint": "这不是品德判断，而是评价用途、证据限度与潜在影响的专业边界。",
+        "options": [
+          { "t": "暂停公开排名，先检验评价目的、测量充分性和潜在影响", "scores": { "LOG": 2, "EXP": 1 }, "fit": 3, "fb": "你完整检查用途、证据和风险，再决定是否采用评价方式。" },
+          { "t": "改为个人进步反馈，同时继续收集多次、多类学习证据", "scores": { "EMP": 2, "PRA": 1 }, "fit": 2, "fb": "替代方案降低标签化风险；还可让学生参与反馈制度设计。" },
+          { "t": "先征求学生意见；若多数接受，再匿名公布分段结果", "scores": { "EMP": 1, "EXP": 1 }, "fit": 1, "fb": "参与意见有价值，但多数同意不能弥补测量不足或少数人的标签风险。" },
+          { "t": "只在班级内部试行排名，并允许不愿公开的学生退出", "scores": { "PRA": 1, "EMP": 1 }, "fit": 0, "fb": "退出机制减轻部分风险，但仍未解决单次测量不足和同伴压力。" }
+        ]
+      },
+      {
+        "id": "edu24", "construct": "ethics_boundary", "majorDomain": "education", "sourceIds": ["research-foundation-education", "learner-data-privacy"], "version": "trial-v1", "reviewStatus": "trial_pending_expert_review", "type": "sjt", "typeLabel": "数据边界",
+        "time": "22:00 · 提交报告前 · 学习数据", "scene": "项目收集了学生日志和课堂录像，展示时很有说服力，但原同意说明没有提公开播放。你会？", "hint": "教育证据的使用要考虑知情范围、隐私与最小必要原则。",
+        "options": [
+          { "t": "不播放可识别片段，改用去标识汇总，并核对新用途是否需重新同意", "scores": { "LOG": 2, "EMP": 1 }, "fit": 3, "fb": "你同时落实最小必要、用途变更和知情范围检查。" },
+          { "t": "重新说明公开场景并征得明确同意，不同意者的材料不使用", "scores": { "EXP": 2, "EMP": 1 }, "fit": 2, "fb": "重新同意是关键步骤；还应评估权力压力和能否用更少信息替代。" },
+          { "t": "先做画面模糊和变声处理，再请项目负责人批准播放", "scores": { "PRA": 2, "MEM": 1 }, "fit": 1, "fb": "技术去标识和内部批准降低风险，但不能自动扩展原知情同意范围。" },
+          { "t": "只截取与结论直接相关的短片段，并在现场禁止录屏", "scores": { "PRA": 1, "LOG": 1 }, "fit": 0, "fb": "最小片段和禁止录屏仍无法替代对公开用途的知情选择。" }
+        ]
+      }
+    ]
+  },
+  "mastersPreview": {
+    "title": "这一天里，你会遇见这些教育思想",
+    "note": "以下均为知识星球展示库中的教育学人物；描述是主题概括，不是人物原话。",
+    "items": [
+      { "ability": "EMP", "name": "孔子", "line": "他的教育传统提醒人们关注学习者差异与教育机会。" },
+      { "ability": "SPA", "name": "夸美纽斯", "line": "他把教育放到普及学校与制度组织的尺度上思考。" },
+      { "ability": "AES", "name": "卢梭", "line": "他推动教育重新审视儿童自身的发展节奏。" },
+      { "ability": "PRA", "name": "杜威", "line": "他把经验、行动、学校与民主生活连接起来。" },
+      { "ability": "MEM", "name": "蒙台梭利", "line": "她重视环境、材料与儿童自主活动的持续观察。" },
+      { "ability": "LOG", "name": "皮亚杰", "line": "他的研究关注儿童如何主动建构并改变认知结构。" },
+      { "ability": "EXP", "name": "维果茨基", "line": "他的理论强调语言、同伴互动与学习支架。" },
+      { "ability": "PHY", "name": "陶行知", "line": "他的实践把教育、日常生活与社会行动紧密相连。" }
+    ]
+  },
+  "hiddenIdentities": [
+    {
+      "id": "learning_observer", "tag": "Learning Observer", "name": "学习现场观察员",
+      "verdict": "你不急着评价谁学得好，而是先追踪学习如何发生、证据在哪里变化。",
+      "trigger": { "answers": { "edu1": [0, 1], "edu7": [0, 1] }, "minAbility": { "MEM": 4 } }
+    },
+    {
+      "id": "activity_architect", "tag": "Activity Architect", "name": "学习活动架构师",
+      "verdict": "你能把目标、活动和证据接成一条线，让有趣的经历真正承担学习任务。",
+      "trigger": { "answers": { "edu3": [0, 1], "edu8": [0, 1, 3] }, "minAbility": { "PRA": 5 } }
+    },
+    {
+      "id": "equity_lens", "tag": "Equity Lens", "name": "教育公平透镜",
+      "verdict": "你会追问统一规则对不同处境的人意味着什么，并寻找不降低共同目标的支持路径。",
+      "trigger": { "answers": { "edu6": [0, 1], "edu20": [0, 1, 2] }, "minAbility": { "EMP": 6 } }
+    }
+  ],
+  "result": {
+    "scoreFramework": {
+      "note": "整体契合度按核心能力 60% + 场景倾向 40% 计算，并在本题库可实现区间内映射到 50—100；支持与障碍题不计分。测评是探索工具，不替代志愿决策与专业咨询。",
+      "bands": [
+        { "min": 75, "label": "强兴趣信号", "tone": "你持续关注学习过程、证据与支持设计，建议通过真实观察或课程项目继续复核。" },
+        { "min": 55, "label": "可深入探索", "tone": "你与多类教育学任务有连接，建议体验研究、课程设计和教育实践的不同侧面。" },
+        { "min": 35, "label": "选择性探索", "tone": "部分任务与你契合，可比较教育技术、心理、社会学等邻近方向后再判断。" },
+        { "min": 0, "label": "当前信号较弱", "tone": "当前回答未显示稳定的教育学任务偏好，不等于能力不足；真实体验后可能改变。" }
+      ]
+    },
+    "typeLabels": {
+      "EMP": "学习者型 · 你先理解不同人的处境与需要",
+      "EXP": "对话型 · 你能用提问和反馈促进理解",
+      "LOG": "证据型 · 你重视目标、测量与推理边界",
+      "MEM": "观察型 · 你善于积累过程记录与发展线索",
+      "PRA": "设计型 · 你愿意把判断转成可试验的支持",
+      "SPA": "制度型 · 你能看见课堂之外的结构关系",
+      "AES": "呈现型 · 你关注材料与信息的清晰可及",
+      "PHY": "迭代型 · 你能承受长期观察与反复改进"
+    },
+    "letterTemplate": "亲爱的{name}：\n\n今日身份：「{identityName}」——{verdict}\n\n与教育学类的契合度：{score} 分（{bandLabel}）。{bandTone}\n\n最亮的能力是「{topAbilityName}」。{topAbilityLine}\n\n契合：{fitPoints}。\n待加强：{gapPoints}。\n\n如果今天观察学习、设计支持、用证据反思的过程让你想继续追问，去知识星球看看教育思想如何从课堂延伸到制度与社会。\n\n——学习、发展、成长"
+  },
+  "evidence": [
+    { "tag": "SCCT", "ref": "Lent & Brown (2019). Social cognitive career theory at 25.", "use": "兴趣、自我效能、结果期待及支持障碍进入题库框架。" },
+    { "tag": "兴趣匹配边界", "ref": "de Vries, Meeter & Huizinga (2024). Educational Research Review, 100619.", "use": "兴趣一致性只作有限预测，结果采用探索性表述。" },
+    { "tag": "专业骨架", "ref": "docs/RESEARCH_FOUNDATION.md §3 教育学类、§4 题库研发与验收。", "use": "覆盖观察学习、活动设计、形成性评价、差异支持、教育公平和反思改进，并标记专家复核状态。" },
+    { "tag": "内容边界", "ref": "docs/RESEARCH_FOUNDATION.md §3 教育学类。", "use": "明确教育学研究学习者、课程、学校制度与公平，不把专业缩减为上课技巧。" },
+    { "tag": "产品声明", "ref": "docs/RESEARCH_FOUNDATION.md §2.2。", "use": "测评促进自我探索，不输出命运判决或替代专业咨询。" }
+  ]
+}
