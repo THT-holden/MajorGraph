@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>专业星图 MajorGraph</title>
+<link rel="stylesheet" href="shared/style.css" />
+<style>
+.home-hero{min-height:74vh}
+.catalog-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.catalog-strip b{font-size:32px;color:var(--warm);display:block}.catalog-strip span{font-size:13px;color:var(--sub)}
+.major-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.major-tile{min-height:210px;display:flex;flex-direction:column;justify-content:space-between}
+.major-tile h3{font-size:22px}.major-tile .experts{display:flex;gap:4px;flex-wrap:wrap;margin-top:12px}
+.major-tile .experts i{font-style:normal;font-size:11px;color:var(--sub);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:2px 7px}
+.major-tile:hover .experts i:first-child{color:var(--gold);border-color:var(--gold)}
+.source-line{color:var(--sub);font-size:13px;border-left:2px solid var(--gold);padding-left:12px;margin-top:16px}
+.source-line a{color:var(--gold)}
+@media(max-width:920px){.catalog-strip,.major-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.catalog-strip,.major-grid{grid-template-columns:1fr}.home-hero{min-height:auto}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="index.html">MajorGraph <b>专业星图</b></a>
+  <nav class="nav">
+    <a href="index.html" class="active">首页</a>
+    <a href="assessment/index.html">测评</a>
+    <a href="kg/index.html">知识星球</a>
+  </nav>
+</div></div>
+
+<header class="home-hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="kicker">MajorGraph</div>
+      <h1>专业星图</h1>
+      <p>给高中生的大学专业谱系：先做专业测评，再去知识星球认识专家、作品与原话。</p>
+      <div class="actions">
+        <a class="btn" href="assessment/index.html">开始测评</a>
+        <a class="btn ghost" href="kg/index.html">进入知识星球</a>
+        <a class="btn ghost" href="kg/chat.html?major=architecture&amp;i=1">体验文献问答</a>
+      </div>
+      <p class="source-line">依据教育部《普通高等学校本科专业目录（2026年）》：13 个门类、92 个专业类、883 种专业。
+        <a href="http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202604/t20260428_1435016.html" target="_blank" rel="noopener">看原文 →</a>
+      </p>
+    </div>
+    <div class="hero-console">
+      <div class="console-head"><span></span><span></span><span></span></div>
+      <div class="metric"><b>13</b><span>门类</span></div>
+      <div class="metric"><b>92</b><span>专业类</span></div>
+      <div class="metric"><b>883</b><span>本科专业</span></div>
+      <div class="route-line">本轮先做 9 个专业星图，每个专业 9 位专家。</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="sec">
+    <div class="section-head">
+      <div><div class="kicker">Catalog</div><h2>专业怎么分</h2></div>
+      <p class="lead">官方目录三层：门类 → 专业类 → 具体专业。我们先挑 9 个专业类当你的入口。</p>
+    </div>
+    <div class="catalog-strip">
+      <div class="card"><b>门类</b><span>哲学、经济学、法学、工学、医学等</span></div>
+      <div class="card"><b>专业类</b><span>计算机类、建筑类、临床医学类等</span></div>
+      <div class="card"><b>专业</b><span>高考志愿与大学培养的具体入口</span></div>
+      <div class="card"><b>T / K</b><span>特设专业 / 国家控制布点专业</span></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="section-head">
+      <div><div class="kicker">Nine Tracks</div><h2>9 个专业星图</h2></div>
+      <a class="btn ghost" href="kg/index.html">打开星球</a>
+    </div>
+    <div class="major-grid" id="majorGrid"></div>
+  </section>
+</main>
+<footer class="footer wrap">© MajorGraph · 专业也可以很好玩</footer>
+
+<script src="shared/app.js"></script>
+<script>
+(async () => {
+  const data = await APP.load("content/major_atlas/showcase.json");
+  const grid = document.getElementById("majorGrid");
+  data.majors.forEach((m, i) => {
+    const a = document.createElement("a");
+    a.className = "card major-tile";
+    a.href = "kg/index.html?major=" + encodeURIComponent(m.id);
+    a.innerHTML = `
+      <div>
+        <div class="num">${String(i + 1).padStart(2, "0")} · ${APP.esc(m.code)}</div>
+        <h3 style="color:${m.color}">${APP.esc(m.name)}</h3>
+        <p class="muted">${APP.esc(m.theme)}</p>
+      </div>
+      <div>
+        <p>${APP.esc(m.intro)}</p>
+        <div class="experts">${m.experts.slice(0, 5).map(e => `<i>${APP.esc(e.name)}</i>`).join("")}</div>
+      </div>`;
+    grid.appendChild(a);
+  });
+})();
+</script>
+</body>
+</html>
